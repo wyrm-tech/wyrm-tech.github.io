@@ -25,7 +25,6 @@
 .role-card { border: 1px solid var(--line); border-radius: 6px; background: #0c1b29; margin-bottom: 16px; overflow: hidden; }
 .sales-role { --role-color: var(--sales); }
 .consultancy-role { --role-color: var(--consultancy); }
-.tools-role { --role-color: var(--tools); }
 .role-card.is-selected { border-color: var(--role-color); }
 .role-card:focus-within { outline: 2px solid var(--role-color); outline-offset: 3px; }
 .role-choice { display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; align-items: start; gap: 15px; padding: 25px 24px; cursor: pointer; }
@@ -66,12 +65,9 @@
 .chart-segment { stroke: #344b5c; transition: stroke .2s; }
 .sales-segment.is-selected { stroke: var(--sales); }
 .consultancy-segment.is-selected { stroke: var(--consultancy); }
-.tools-segment.is-selected { stroke: var(--tools); }
 .operations-segment { stroke: var(--operations); }
 .chart-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 55px; text-align: center; pointer-events: none; }
 .chart-center strong { font-size: 42px; line-height: 1.1; font-weight: 500; letter-spacing: -.04em; }
-#share-extra { color: var(--tools); font-size: 13px; line-height: 1.4; margin-top: 5px; }
-#share-extra:empty { display: none; }
 .chart-caption { color: var(--muted); font-size: 12px; line-height: 1.4; margin-top: 7px; }
 .share-summary { min-height: 49px; font-size: 15px; text-align: center; line-height: 1.5; margin-bottom: 15px; }
 .share-legend { list-style: none; margin: 0; padding: 0; }
@@ -79,7 +75,6 @@
 .legend-dot { width: 9px; height: 9px; border-radius: 50%; margin-top: 7px; background: #344b5c; }
 .sales-legend.is-selected .legend-dot { background: var(--sales); }
 .consultancy-legend.is-selected .legend-dot { background: var(--consultancy); }
-.tools-legend.is-selected .legend-dot { background: var(--tools); }
 .operations-legend .legend-dot { background: var(--operations); }
 .share-legend strong { font-weight: 500; }
 .share-legend small { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; line-height: 1.4; }
