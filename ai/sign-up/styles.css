@@ -299,6 +299,28 @@
 .signup-butler-action .button {
   flex-shrink: 0;
 }
+.signup-terms {
+  margin-top: 44px;
+}
+.signup-guarantee {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.signup-guarantee strong {
+  color: var(--text);
+}
+.signup-terms h2 {
+  font-size: 26px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.signup-terms-lead {
+  max-width: 650px;
+  margin: 9px 0 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
 .signup-first-conversation {
   display: flex;
   align-items: start;
