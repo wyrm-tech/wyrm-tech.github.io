@@ -852,6 +852,10 @@ h2 {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.adviser-copy a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .inquiry-form .form-status {
   margin-top: 18px;
   font-size: 14px;
