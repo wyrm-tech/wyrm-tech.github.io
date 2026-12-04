@@ -69,7 +69,7 @@
 .signup-page .signup-choices b { font-size: 16px; color: #c3e8fa; }
 .signup-page .signup-choices .choice-action { color: #c3e8fa; font-size: 14px; margin-top: 8px; }
 .signup-page .signup-service-section + .signup-service-section { margin-top: 80px; }
-.signup-page .signup-offering, .signup-page .signup-checkout, .signup-page .signup-butler-action, .signup-page .signup-first-conversation { border-radius: 0; }
+.signup-page .signup-offering, .signup-page .signup-checkout, .signup-page .signup-action, .signup-page .signup-first-conversation { border-radius: 0; }
 .signup-page .signup-offering { border: 0; background: var(--brief-panel); padding: clamp(28px, 4vw, 48px); }
 .signup-page .signup-offering h2 { font-size: clamp(37px, 3.7vw, 52px); }
 .signup-page .signup-checkout { border: 0; }

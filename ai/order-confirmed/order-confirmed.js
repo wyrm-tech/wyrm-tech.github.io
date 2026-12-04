@@ -6,20 +6,15 @@
 
   if (!isCheckoutId) return;
 
-  const messages = {
-    advisory: {
-      lead: 'Thanks for choosing',
-      accent: 'AI Advisory.',
-      intro: 'Your AI Advisory (Steward) checkout has finished. Keep the Stripe reference below if you need help with your order.',
-      next: 'After Stripe confirms your payment, we’ll email you to arrange your first private consultation and help you access the guidance included in your plan.',
-    },
-    team: {
-      lead: 'Thanks for bringing',
-      accent: 'your team aboard.',
-      intro: 'Your AI Team Program (Guild) checkout has finished. Keep the Stripe reference below if you need help with your order.',
-      next: 'After Stripe confirms your payment, we’ll email you to arrange your first team consultation and help your group get started.',
-    },
+  // AI Advisory is sold per person, from one. Its Stripe pricing table redirects with service=team;
+  // service=advisory is accepted too, so either redirect URL shows the same copy.
+  const advisory = {
+    lead: 'Thanks for choosing',
+    accent: 'AI Advisory.',
+    intro: 'Your AI Advisory checkout has finished. Keep the Stripe reference below if you need help with your order.',
+    next: 'After Stripe confirms your payment, we’ll email you to arrange your first consultation and help you and your team get started.',
   };
+  const messages = { advisory, team: advisory };
 
   document.getElementById('order-status').textContent = 'Stripe checkout finished';
   document.getElementById('checkout-session-id').textContent = sessionId;

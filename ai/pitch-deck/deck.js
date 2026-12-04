@@ -9,8 +9,8 @@
   const notesToggle = document.getElementById("notes-toggle");
   const viewToggle = document.getElementById("view-toggle");
   const fullscreenToggle = document.getElementById("fullscreen-toggle");
-  const seatInput = document.getElementById("guild-seats");
-  const billingInput = document.getElementById("guild-billing");
+  const seatInput = document.getElementById("advisory-seats");
+  const billingInput = document.getElementById("advisory-billing");
   let currentIndex = Math.max(0, slides.findIndex((slide) => `#${slide.id}` === window.location.hash));
   let readAll = false;
 
@@ -122,21 +122,21 @@
 
   // Pricing snapshot verified against Stripe on 2026-10-21. Volume tiers apply
   // the selected per-seat rate to every seat. Annual prices are 10× monthly.
-  const guildPrices = {
+  const advisoryPrices = {
     essential: [100, 95, 90, 85, 80, 75],
     select: [300, 285, 270, 255, 240, 225],
     signature: [1000, 950, 900, 850, 800, 750],
   };
   const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
-  function updateGuild() {
+  function updateAdvisory() {
     const seats = Number(seatInput.value);
-    if (!Number.isInteger(seats) || seats < 3 || seats > 99) {
+    if (!Number.isInteger(seats) || seats < 1 || seats > 99) {
       seatInput.setAttribute("aria-invalid", "true");
-      document.getElementById("guild-tier").textContent = "Enter a whole number from 3 to 99.";
-      document.querySelectorAll("[data-guild-plan]").forEach((plan) => {
+      document.getElementById("advisory-tier").textContent = "Enter a whole number from 1 to 99.";
+      document.querySelectorAll("[data-advisory-plan]").forEach((plan) => {
         plan.querySelector("[data-total]").textContent = "—";
         plan.querySelector("[data-interval]").textContent = "";
-        plan.querySelector("[data-per-seat]").textContent = "Enter 3–99 people to see pricing.";
+        plan.querySelector("[data-per-seat]").textContent = "Enter 1–99 people to see pricing.";
         plan.querySelector("[data-savings]").textContent = "";
       });
       return;
@@ -146,36 +146,36 @@
     const yearly = billingInput.value === "year";
     const interval = yearly ? "year" : "month";
     const multiplier = yearly ? 10 : 1;
-    document.getElementById("seat-minus").disabled = seats <= 3;
+    document.getElementById("seat-minus").disabled = seats <= 1;
     document.getElementById("seat-plus").disabled = seats >= 99;
-    document.getElementById("guild-tier").textContent = `${seats} seats · ${tier ? `${tier * 5}% lower per-person rate` : "base rate"}`;
-    document.querySelectorAll("[data-guild-plan]").forEach((plan) => {
-      const perSeat = guildPrices[plan.dataset.guildPlan][tier];
+    document.getElementById("advisory-tier").textContent = `${seats} ${seats === 1 ? "seat" : "seats"} · ${tier ? `${tier * 5}% lower per-person rate` : "base rate"}`;
+    document.querySelectorAll("[data-advisory-plan]").forEach((plan) => {
+      const perSeat = advisoryPrices[plan.dataset.advisoryPlan][tier];
       const monthly = perSeat * seats;
       plan.querySelector("[data-total]").textContent = money.format(monthly * multiplier);
       plan.querySelector("[data-interval]").textContent = ` / ${interval}`;
-      plan.querySelector("[data-per-seat]").textContent = `${money.format(perSeat * multiplier)} per person / ${interval} · ${seats} people`;
+      plan.querySelector("[data-per-seat]").textContent = `${money.format(perSeat * multiplier)} per person / ${interval} · ${seats} ${seats === 1 ? "person" : "people"}`;
       plan.querySelector("[data-savings]").textContent = yearly
         ? `Billed yearly · save ${money.format(monthly * 2)}/year vs monthly`
         : `${money.format(monthly * 10)} billed yearly · save ${money.format(monthly * 2)}/year`;
     });
   }
-  seatInput.addEventListener("input", updateGuild);
+  seatInput.addEventListener("input", updateAdvisory);
   function normalizeSeats() {
     const number = Number(seatInput.value);
-    seatInput.value = String(Math.max(3, Math.min(99, Number.isFinite(number) ? Math.round(number) : 3)));
-    updateGuild();
+    seatInput.value = String(Math.max(1, Math.min(99, Number.isFinite(number) ? Math.round(number) : 1)));
+    updateAdvisory();
   }
   seatInput.addEventListener("change", normalizeSeats);
   seatInput.addEventListener("blur", normalizeSeats);
-  document.getElementById("seat-minus").addEventListener("click", () => { seatInput.value = String(Math.max(3, (Number(seatInput.value) || 3) - 1)); updateGuild(); });
-  document.getElementById("seat-plus").addEventListener("click", () => { seatInput.value = String(Math.min(99, (Number(seatInput.value) || 3) + 1)); updateGuild(); });
-  billingInput.addEventListener("change", updateGuild);
+  document.getElementById("seat-minus").addEventListener("click", () => { seatInput.value = String(Math.max(1, (Number(seatInput.value) || 1) - 1)); updateAdvisory(); });
+  document.getElementById("seat-plus").addEventListener("click", () => { seatInput.value = String(Math.min(99, (Number(seatInput.value) || 1) + 1)); updateAdvisory(); });
+  billingInput.addEventListener("change", updateAdvisory);
 
   document.body.classList.add("presentation-mode");
   document.querySelector(".deck-tools").hidden = false;
   document.querySelector(".deck-footer").hidden = false;
-  document.getElementById("guild-controls").hidden = false;
-  updateGuild();
+  document.getElementById("advisory-controls").hidden = false;
+  updateAdvisory();
   renderSlide();
 })();
