@@ -35,4 +35,6 @@ override.tf.json
 .terraformrc
 terraform.rc
 
-.impeccable
+# Impeccable: share config, design.json and surfaces; keep local state out
+.impeccable/hook.cache.json
+.impeccable/config.local.json
