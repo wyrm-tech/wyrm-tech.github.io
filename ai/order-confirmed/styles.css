@@ -1,43 +1,31 @@
-.order-title-lead {
-  color: var(--text);
-}
-
+/* Order confirmation extras. Loads after ../thank-you/styles.css. */
 .checkout-reference {
-  max-width: 530px;
-  margin: 25px auto 0;
-  padding: 15px 18px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: var(--panel);
-  color: var(--muted);
-  font-size: 13px;
+  justify-self: stretch;
+  display: grid;
+  gap: var(--wt-space-1);
+  padding: var(--wt-space-3) var(--wt-space-4);
+  border-radius: var(--wt-radius-md);
+  background: var(--wt-surface-1);
+  color: var(--wt-text-3);
+  font-size: var(--wt-text-xs);
   text-align: left;
 }
-
+.checkout-reference[hidden],
+.test-note[hidden] { display: none; }
 .checkout-reference code {
-  display: block;
-  margin-top: 5px;
-  color: var(--text);
-  font-size: 12px;
+  color: var(--wt-text);
+  font-family: var(--wt-font-code);
+  font-size: var(--wt-text-xs);
   overflow-wrap: anywhere;
   user-select: all;
 }
-
 .test-note {
-  max-width: 530px;
-  margin: 12px auto 0;
-  color: var(--blue);
-  font-size: 13px;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--wt-space-2);
+  color: var(--wt-text-2);
+  font-size: var(--wt-text-sm);
+  text-align: left;
 }
-
-.order-help {
-  margin-top: 24px;
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.order-help a {
-  color: var(--blue);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
+.test-note .wt-icon { width: 16px; height: 16px; margin-top: 3px; color: var(--wt-accent); }
+.order-help { color: var(--wt-text-3); font-size: var(--wt-text-sm); }

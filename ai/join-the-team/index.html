@@ -3,300 +3,400 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Join WyrmTech’s AI Concierge team in Sales, Consultancy, or both. Help clients through AI Advisory and AI Implementation." />
+    <meta name="description" content="Join WyrmTech’s AI Concierge team in Sales, Consultancy, or both. Help clients through the Beta Program and AI Advisory." />
     <meta name="theme-color" content="#081421" />
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="../styles.css?v=20261027-brief" />
-    <link rel="stylesheet" href="styles.css?v=20261204-advisory" />
-    <link rel="stylesheet" href="../refresh.css?v=20261027-brief" />
+    <link rel="preload" href="../../assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../../assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../design-system/tokens.css" />
+    <link rel="stylesheet" href="../design-system/components.css" />
+    <link rel="stylesheet" href="styles.css?v=20261205-system" />
     <title>Join the AI Concierge Team | WyrmTech</title>
     <script src="join.js?v=20261203-split" defer></script>
   </head>
-  <body class="join-page">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="header wrap">
-      <a class="brand" href="../../index.html" aria-label="WyrmTech home"><img src="../../world-dragon-simple.svg" alt="" width="53" height="30" />WyrmTech</a>
-      <nav class="nav" aria-label="Page navigation">
-        <a class="nav-detail" href="../">AI Concierge</a><a href="#roles">Roles &amp; earnings</a><a class="nav-contact" href="#product-deep-dive">Service deep dive</a>
-      </nav>
-    </header>
-    <main id="main">
-      <section class="join-intro wrap" aria-labelledby="page-title">
-        <div>
-
-          <h1 id="page-title">Make AI useful.<br />Together.</h1>
+  <body class="wt join-page">
+    <a class="wt-skip-link" href="#main">Skip to content</a>
+    <header class="wt-header">
+      <div class="wt-container wt-header__inner">
+        <div class="wt-lockup">
+          <a class="wt-brand" href="../../index.html" aria-label="WyrmTech home"><img src="../../world-dragon-simple.svg" alt="" width="40" height="22" /><span class="wt-brand__name">WyrmTech</span></a>
+          <a class="wt-lockup__product" href="../">AI Concierge</a>
         </div>
-        <div class="join-intro-copy">
-          <p>
-            AI Concierge is human-led support for business owners, leaders, and teams. AI Advisory guides one person or a whole team through private
-            consultations, priced per person, with training in Select and Signature plans. AI Implementation takes on the build and delivers an agreed solution.
-          </p>
-          <p>Bring that service to life by opening doors, guiding clients, or delivering solutions. You can contribute in more than one way.</p>
-          <a class="button join-contact" href="mailto:sales@wyrmtech.com?subject=Joining%20the%20AI%20Concierge%20team">Email our team <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-
-      <section class="role-section wrap" id="roles" aria-labelledby="roles-title">
-        <div class="role-heading">
-          <h2 id="roles-title">Find your place on the team.</h2>
-          <p>Select one or both to explore the work and see how the earnings are allocated.</p>
-        </div>
-        <noscript><p class="no-script-note">Enable JavaScript to explore role combinations. The role descriptions and the three allocations are shown below.</p></noscript>
-        <div class="role-layout">
-          <fieldset class="role-picker" aria-describedby="role-help">
-            <legend>How would you like to contribute?</legend>
-            <p id="role-help">Choose one or both. Your interests can overlap.</p>
-
-            <article class="role-card sales-role" id="sales-card">
-              <label class="role-choice" for="role-sales"
-                ><input id="role-sales" type="checkbox" aria-controls="sales-details" /><span class="role-label"
-                  ><strong>Sales</strong><span>Make connections. Help clients find their starting point.</span></span
-                ><span class="role-rate">25%</span></label
-              >
-              <div class="role-details" id="sales-details">
-                <h3>Match clients to the way they want to work.</h3>
-                <p class="sales-services" aria-label="AI Concierge services: AI Advisory and AI Implementation">
-                  <span>AI Advisory</span><b aria-hidden="true">·</b><span>AI Implementation</span>
-                </p>
-                <ol class="sales-options">
-                  <li>
-                    <strong>AI Advisory <span>We guide</span></strong>
-                    <p>
-                      Introduce AI Concierge as a team that understands the client’s business and helps them use AI. Recommend AI Advisory for an owner on their own or a group
-                      who want to work through their priorities in private consultations and build practical AI skills. It is priced per person, from one seat. Select and Signature plans add team training.
-                    </p>
-                  </li>
-                  <li>
-                    <strong>AI Implementation <span>We deliver</span></strong>
-                    <p>
-                      Offer AI Implementation when a client wants to put a defined project in WyrmTech’s hands. We agree on the outcome, scope, timeline, and fixed bid before building and testing the
-                      solution and training their team.
-                    </p>
-                  </li>
-                </ol>
-                <p class="role-detail-note">
-                  Clients can start with guidance or a defined project. AI Advisory conversations can lead to an AI Implementation project when the client identifies work they want us to deliver. Match the service to their goals and who will take part.
-                </p>
-                <div class="sales-resource-links">
-                  <a class="product-link" href="../pitch-deck/">Open the sales pitch deck <span aria-hidden="true">↗</span></a>
-                  <a class="product-link" href="#product-deep-dive">Explore the services, pricing &amp; benefits <span aria-hidden="true">↓</span></a>
-                </div>
-                <div class="role-payout">
-                  <h3>Your sales allocation</h3>
-                  <p>Earn 25% of contract earnings on deals you close. For longer-term engagements, this applies for up to the first 12 months of the established engagement.</p>
-                  <p>After the first 12 months, earn 5% of collected contract revenue for any renewal engagement you actively secure, paid for up to the first 12 months of the renewed term.</p>
-                </div>
-              </div>
-            </article>
-
-            <article class="role-card consultancy-role" id="consultancy-card">
-              <label class="role-choice" for="role-consultancy"
-                ><input id="role-consultancy" type="checkbox" aria-controls="consultancy-details" /><span class="role-label"
-                  ><strong>Consultancy</strong><span>Guide clients through AI Advisory and projects through AI Implementation.</span></span
-                ><span class="role-rate">50%</span></label
-              >
-              <div class="role-details" id="consultancy-details">
-                <h3>Be the people behind the concierge service</h3>
-                <p>
-                  Build a working relationship with each client: understand their goals, explain the options, and help them make progress. Through AI Advisory, lead consultations and training that help owners and teams work toward their priorities. Through AI Implementation, take responsibility for building and
-                  testing the agreed solution and training their team. Draw on our shared AI libraries as you deliver.
-                </p>
-                <div class="cadence-options">
-                  <div>
-                    <h4>AI Advisory · Guidance</h4>
-                    <p>
-                      Lead private consultations for one person or a whole team. Help participants work through their goals and build practical skills; Select and Signature plans also include team
-                      training.
-                    </p>
-                  </div>
-                  <div>
-                    <h4>AI Implementation · Project delivery</h4>
-                    <p>Deliver a defined, fixed-bid project from agreed scope through build, testing, and training. Keep the client involved in decisions and informed about progress.</p>
-                  </div>
-                </div>
-                <p class="role-detail-note">Agree on responsibilities, scope, and support with each client before the engagement begins.</p>
-                <div class="role-payout">
-                  <h3>Your consultancy allocation</h3>
-                  <p>50% of contract earnings is allocated to Consultancy for the client delivery you take on. This role can be combined with Sales.</p>
-                </div>
-              </div>
-            </article>
-          </fieldset>
-
-          <aside class="earnings-panel" aria-labelledby="earnings-title">
-            <p class="eyebrow">A shared effort. A shared return.</p>
-            <h2 id="earnings-title">Your piece of the pie.</h2>
-            <p class="earnings-intro">New and expanded client engagements have three allocations. Selected roles are highlighted below. Renewals use a separate 5% Sales incentive.</p>
-            <div class="share-chart">
-              <svg viewBox="0 0 240 240" role="img" aria-labelledby="chart-title chart-description">
-                <title id="chart-title">New and expanded contract earnings: Sales 25%, Consultancy 50%, WyrmTech 25%</title>
-                <desc id="chart-description">
-                  New and expanded work allocates Sales 25%, Consultancy 50%, and WyrmTech 25%. Renewals use a separate 5% Sales incentive. No roles selected.
-                </desc>
-                <g transform="rotate(-90 120 120)" fill="none" stroke-width="28">
-                  <circle class="chart-segment sales-segment" id="sales-segment" cx="120" cy="120" r="92" pathLength="100" stroke-dasharray="24 76" stroke-dashoffset="0" />
-                  <circle class="chart-segment consultancy-segment" id="consultancy-segment" cx="120" cy="120" r="92" pathLength="100" stroke-dasharray="49 51" stroke-dashoffset="-25" />
-                  <circle class="operations-segment" cx="120" cy="120" r="92" pathLength="100" stroke-dasharray="24 76" stroke-dashoffset="-75" />
-                </g>
-              </svg>
-              <div class="chart-center" aria-hidden="true">
-                <strong id="share-value">0%</strong><span class="chart-caption" id="share-caption">Select your roles</span>
-              </div>
-            </div>
-            <p class="share-summary" id="share-summary" role="status" aria-live="polite" aria-atomic="true">Select a role to explore your allocation.</p>
-            <ul class="share-legend" aria-label="Contract earnings allocation">
-              <li class="sales-legend" id="sales-legend">
-                <span class="legend-dot" aria-hidden="true"></span><span>Sales<small id="sales-state">Not selected</small></span
-                ><strong>25%</strong>
-              </li>
-              <li class="consultancy-legend" id="consultancy-legend">
-                <span class="legend-dot" aria-hidden="true"></span><span>Consultancy<small id="consultancy-state">Not selected</small></span
-                ><strong>50%</strong>
-              </li>
-              <li class="operations-legend">
-                <span class="legend-dot" aria-hidden="true"></span><span>WyrmTech<small>Operations, reserves &amp; growth</small></span
-                ><strong>25%</strong>
-              </li>
-            </ul>
-            <p class="allocation-note">
-              The chart illustrates new and expanded client work. Sales applies to deals you close for up to 12 months. After that, an actively secured renewal earns a separate 5% incentive for up to
-              12 months of the renewed term.
-            </p>
-          </aside>
-        </div>
-      </section>
-
-      <section class="product-deep-dive wrap" id="product-deep-dive" aria-labelledby="products-title">
-        <div class="product-section-heading">
-          <p class="eyebrow">AI Concierge service deep dive</p>
-          <h2 id="products-title">Two services.<br />Support shaped to the work.</h2>
-          <p>
-            AI Advisory guides owners and teams, and AI Implementation puts an agreed build in our hands. Each begins with the client’s goals and a clear agreement on the
-            support we’ll provide.
-          </p>
-        </div>
-        <nav class="product-jump-links" aria-label="AI Concierge services">
-          <a href="#advisory-offering"><span>01</span> AI Advisory</a>
-          <a href="#implementation-offering"><span>02</span> AI Implementation</a>
+        <nav class="wt-nav" aria-label="Page navigation">
+          <a class="wt-nav__link" href="#roles">Roles &amp; earnings</a>
+          <a class="wt-button wt-button--sm" href="#product-deep-dive">Service deep dive</a>
         </nav>
+      </div>
+    </header>
 
-        <section class="product-offering advisory-offering" id="advisory-offering" aria-labelledby="advisory-title">
-          <div class="product-offering-heading">
-            <div>
-              <p class="eyebrow">01 / We guide teams</p>
-              <h3 id="advisory-title">AI Advisory</h3>
-            </div>
-            <p>Guidance for one person or a whole team, priced per person. Private consultations give clients space to work through their priorities and build confidence using AI.</p>
+    <main id="main">
+      <section class="join-hero" aria-labelledby="page-title">
+        <div class="wt-container wt-split join-hero__inner">
+          <div>
+            <h1 class="wt-display" id="page-title">Make AI useful.<br />Together.</h1>
           </div>
-          <div class="product-tier-grid advisory-tiers">
-            <article class="product-tier-card" aria-labelledby="advisory-essential-title">
-              <h4 id="advisory-essential-title">Essential</h4>
-              <p class="product-fit">For teams that want a shared starting point and expert guidance.</p>
-              <p class="product-benefits-label">What the team gets</p>
-              <ul class="product-benefits">
-                <li>Private group consultations centered on the team’s goals.</li>
-                <li>A practical path for exploring and applying AI together.</li>
-              </ul>
-              <div class="product-takeaway">
-                <span>Client benefit</span>
-                <p>Shared priorities and a clearer way forward.</p>
-              </div>
-            </article>
-            <article class="product-tier-card" aria-labelledby="advisory-select-title">
-              <h4 id="advisory-select-title">Select</h4>
-              <p class="product-fit">For teams building a common foundation in AI.</p>
-              <p class="product-benefits-label">What the team gets</p>
-              <ul class="product-benefits">
-                <li>Private group consultations to work through priorities.</li>
-                <li>Shared training on common AI concepts.</li>
-              </ul>
-              <div class="product-takeaway">
-                <span>Client benefit</span>
-                <p>Common language and practical skills the team can use together.</p>
-              </div>
-            </article>
-            <article class="product-tier-card" aria-labelledby="advisory-signature-title">
-              <h4 id="advisory-signature-title">Signature</h4>
-              <p class="product-fit">For teams ready to go deeper on specific opportunities.</p>
-              <p class="product-benefits-label">What the team gets</p>
-              <ul class="product-benefits">
-                <li>Private group consultations focused on shared goals.</li>
-                <li>Focused training on specific AI concepts.</li>
-              </ul>
-              <div class="product-takeaway">
-                <span>Client benefit</span>
-                <p>Deeper skills connected to the work the team wants to do.</p>
-              </div>
-            </article>
+          <div class="join-hero__copy">
+            <p class="wt-lead">
+              AI Concierge is human-led support for business owners, leaders, and teams. Within 30 days each client gets its own marketplace of AI plugins, with a ready-made plugin installed. Every plan
+              then pays in monthly credits, which the client spends on the help they choose: a consultation, answers in Slack, or plugins we build for them.
+            </p>
+            <p class="wt-lead">Bring that service to life by opening doors, guiding clients, or building plugins. You can contribute in more than one way.</p>
+            <a class="wt-button wt-button--lg" href="mailto:sales@wyrmtech.com?subject=Joining%20the%20AI%20Concierge%20team"
+              >Email our team <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-arrow-up-right" /></svg
+            ></a>
           </div>
-          <p class="product-sales-note">
-            <strong>Before quoting:</strong> Confirm how many people will take part and the consultation and training needs. AI Advisory pricing is per person and varies by group size and plan;
-            <a href="../sign-up/#advisory">view the current AI Advisory plans</a> for monthly and yearly options.
-          </p>
-        </section>
-
-        <section class="product-offering implementation-offering" id="implementation-offering" aria-labelledby="implementation-title">
-          <div class="product-offering-heading">
-            <div>
-              <p class="eyebrow">02 / We deliver</p>
-              <h3 id="implementation-title">AI Implementation</h3>
-            </div>
-            <p>The delivery side of AI Concierge. Clients approve a fixed bid for an agreed project, then WyrmTech builds and tests the solution and trains their team to use it.</p>
-          </div>
-          <article class="product-tier-card project-tier" aria-labelledby="project-title">
-            <div class="project-overview">
-              <h4 id="project-title">Per engagement pricing</h4>
-              <p class="product-price-prefix">Minimum</p>
-              <p class="product-price">$10,000 <span>per engagement</span></p>
-              <p class="product-fit">One agreed price for a defined scope of work. The final quote depends on the project.</p>
-              <p class="product-term"><strong>Scope &amp; schedule</strong> Agree on deliverables and a delivery schedule before work begins.</p>
-              <div class="product-takeaway">
-                <span>Client benefit</span>
-                <p>A working solution for an agreed business task, with the build handled by WyrmTech and training to put it into use.</p>
-              </div>
-            </div>
-            <div class="project-inclusions">
-              <p class="product-benefits-label">What’s included</p>
-              <ul class="product-benefits">
-                <li>A kickoff conversation and guidance at agreed project checkpoints.</li>
-                <li>Build-out and testing of the agreed solution by the WyrmTech team.</li>
-                <li>Training to help the client’s team use the solution in their work.</li>
-                <li>A point of contact for questions while the project is in progress.</li>
-                <li>Community access to connect and learn alongside others.</li>
-              </ul>
-            </div>
-          </article>
-          <p class="product-sales-note">
-            <strong>Before quoting:</strong> Agree on the outcome, scope, deliverables, and delivery schedule with the delivery team. Quote one fixed price for the engagement, with a $10,000 minimum.
-          </p>
-        </section>
+        </div>
       </section>
 
-      <section class="program-notes wrap" aria-labelledby="program-notes-title">
-        <div>
-          <p class="eyebrow">The team behind AI Concierge</p>
-          <h2 id="program-notes-title">Bring the strengths<br />you want to use.</h2>
+      <section class="wt-section" id="roles" aria-labelledby="roles-title">
+        <div class="wt-container">
+          <div class="wt-section-head">
+            <h2 class="wt-h2" id="roles-title">Find your place on the team.</h2>
+            <p class="wt-lead">Select one or both to explore the work and see how the earnings are allocated.</p>
+          </div>
+          <noscript><p class="wt-note join-noscript">Enable JavaScript to explore role combinations. The role descriptions and the three allocations are shown below.</p></noscript>
+          <div class="join-roles">
+            <fieldset class="join-picker" aria-describedby="role-help">
+              <legend class="join-picker__legend">How would you like to contribute?</legend>
+              <p class="wt-field__hint join-picker__help" id="role-help">Choose one or both. Your interests can overlap.</p>
+
+              <article class="join-role" id="sales-card">
+                <label class="join-role__choice" for="role-sales">
+                  <input class="join-role__check" id="role-sales" type="checkbox" aria-controls="sales-details" />
+                  <span class="join-role__label"><strong class="wt-h3 join-role__name">Sales</strong><span class="join-role__summary">Make connections. Help clients find their starting point.</span></span>
+                  <span class="join-role__rate">25%</span>
+                </label>
+                <div class="join-role__details" id="sales-details">
+                  <h3 class="wt-h4">Match clients to the way they want to work.</h3>
+                  <p class="join-role__services" aria-label="AI Concierge plans: Beta Program and AI Advisory">
+                    <span class="wt-badge">Beta Program</span><span class="wt-badge">AI Advisory</span>
+                  </p>
+                  <ol class="wt-ledger join-role__ledger">
+                    <li class="wt-ledger__row">
+                      <strong class="wt-ledger__item">Beta Program</strong>
+                      <span class="wt-ledger__value">Start here</span>
+                      <p class="wt-ledger__detail">
+                        Introduce AI Concierge as a team that understands the client’s business and helps them use AI. Recommend the Beta Program to new clients, for one person or a whole team, while places last
+                        for the first 30 clients. It is from $100 per person a month on a 12-month minimum term, with 100 credits a month and a working plugin by month six, or we finish it.
+                      </p>
+                    </li>
+                    <li class="wt-ledger__row">
+                      <strong class="wt-ledger__item">AI Advisory</strong>
+                      <span class="wt-ledger__value">We guide, or build</span>
+                      <p class="wt-ledger__detail">
+                        Recommend AI Advisory for owners and teams who want AI taking routine work off their plates. Essential, Select and Signature are priced per person, from one seat, and include 300, 1,000 or
+                        4,000 credits a month per person, spent on consultations, answers in Slack, or plugins we build for them.
+                      </p>
+                    </li>
+                  </ol>
+                  <p>
+                    Every client starts the same way: a marketplace of AI plugins set up within 30 days, with a ready-made plugin installed. Match the plan to how much help they want each month and who will
+                    take part. When a client wants something built, we scope it and quote it in credits, so it stays inside their plan.
+                  </p>
+                  <div class="join-role__links">
+                    <a class="wt-link" href="../pitch-deck/">Open the sales pitch deck</a>
+                    <a class="wt-link" href="#product-deep-dive">Explore the services, pricing &amp; benefits</a>
+                  </div>
+                  <div class="join-role__payout">
+                    <h3 class="wt-h4">Your sales allocation</h3>
+                    <p>Earn 25% of contract earnings on deals you close. For longer-term engagements, this applies for up to the first 12 months of the established engagement.</p>
+                    <p>After the first 12 months, earn 5% of collected contract revenue for any renewal engagement you actively secure, paid for up to the first 12 months of the renewed term.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="join-role" id="consultancy-card">
+                <label class="join-role__choice" for="role-consultancy">
+                  <input class="join-role__check" id="role-consultancy" type="checkbox" aria-controls="consultancy-details" />
+                  <span class="join-role__label"
+                    ><strong class="wt-h3 join-role__name">Consultancy</strong><span class="join-role__summary">Guide clients, and build the plugins their credits pay for.</span></span
+                  >
+                  <span class="join-role__rate">50%</span>
+                </label>
+                <div class="join-role__details" id="consultancy-details">
+                  <h3 class="wt-h4">Be the people behind the concierge service</h3>
+                  <p>
+                    Build a working relationship with each client: understand their goals, explain the options, and help them make progress. Set up their marketplace in the first 30 days, lead consultations and
+                    training, answer questions in Slack, and connect tools, fix plugins and build new ones, all paid from the client’s credits. Draw on our shared AI libraries as you deliver.
+                  </p>
+                  <div class="wt-ledger join-role__ledger">
+                    <div class="wt-ledger__row">
+                      <h4 class="wt-ledger__item">Guidance · Consultations, Slack and training</h4>
+                      <p class="wt-ledger__detail">
+                        Lead 60-minute consultations for one person or a whole team, each with a written action plan, and answer questions in Slack within 24 hours. Essential includes training on common AI
+                        concepts; Select and Signature tailor training to the team’s workflows.
+                      </p>
+                    </div>
+                    <div class="wt-ledger__row">
+                      <h4 class="wt-ledger__item">Builds · Plugins paid in credits</h4>
+                      <p class="wt-ledger__detail">
+                        Connect tools, fix plugins and build new ones. Bigger builds get a written scope and a credit quote the client agrees to first. Keep the client involved in decisions and informed about
+                        progress.
+                      </p>
+                    </div>
+                  </div>
+                  <p>Agree on responsibilities, scope, and support with each client before the engagement begins.</p>
+                  <div class="join-role__payout">
+                    <h3 class="wt-h4">Your consultancy allocation</h3>
+                    <p>50% of contract earnings is allocated to Consultancy for the client delivery you take on. This role can be combined with Sales.</p>
+                  </div>
+                </div>
+              </article>
+            </fieldset>
+
+            <aside class="wt-panel join-earnings" aria-labelledby="earnings-title">
+              <div class="join-earnings__head">
+                <h2 class="wt-h3" id="earnings-title">Your piece of the pie.</h2>
+                <p class="wt-caption">A shared effort. A shared return.</p>
+              </div>
+              <p class="join-earnings__intro">New and expanded client engagements have three allocations. Selected roles are highlighted below. Renewals use a separate 5% Sales incentive.</p>
+              <div class="join-chart">
+                <svg viewBox="0 0 240 240" role="img" aria-labelledby="chart-title chart-description">
+                  <title id="chart-title">New and expanded contract earnings: Sales 25%, Consultancy 50%, WyrmTech 25%</title>
+                  <desc id="chart-description">New and expanded work allocates Sales 25%, Consultancy 50%, and WyrmTech 25%. Renewals use a separate 5% Sales incentive. No roles selected.</desc>
+                  <g transform="rotate(-90 120 120)" fill="none" stroke-width="28">
+                    <circle class="join-chart__segment" id="sales-segment" cx="120" cy="120" r="92" pathLength="100" stroke-dasharray="24 76" stroke-dashoffset="0" />
+                    <circle class="join-chart__segment" id="consultancy-segment" cx="120" cy="120" r="92" pathLength="100" stroke-dasharray="49 51" stroke-dashoffset="-25" />
+                    <circle class="join-chart__segment join-chart__segment--operations" cx="120" cy="120" r="92" pathLength="100" stroke-dasharray="24 76" stroke-dashoffset="-75" />
+                  </g>
+                </svg>
+                <div class="join-chart__center" aria-hidden="true">
+                  <strong class="join-chart__value" id="share-value">0%</strong><span class="join-chart__caption" id="share-caption">Select your roles</span>
+                </div>
+              </div>
+              <p class="join-earnings__summary" id="share-summary" role="status" aria-live="polite" aria-atomic="true">Select a role to explore your allocation.</p>
+              <ul class="wt-ledger join-legend" aria-label="Contract earnings allocation">
+                <li class="wt-ledger__row join-legend__row" id="sales-legend">
+                  <span class="wt-ledger__item"><span class="join-legend__dot" aria-hidden="true"></span>Sales</span><small class="wt-ledger__detail" id="sales-state">Not selected</small
+                  ><strong class="wt-ledger__value">25%</strong>
+                </li>
+                <li class="wt-ledger__row join-legend__row" id="consultancy-legend">
+                  <span class="wt-ledger__item"><span class="join-legend__dot" aria-hidden="true"></span>Consultancy</span><small class="wt-ledger__detail" id="consultancy-state">Not selected</small
+                  ><strong class="wt-ledger__value">50%</strong>
+                </li>
+                <li class="wt-ledger__row join-legend__row join-legend__row--operations">
+                  <span class="wt-ledger__item"><span class="join-legend__dot" aria-hidden="true"></span>WyrmTech</span><small class="wt-ledger__detail">Operations, reserves &amp; growth</small
+                  ><strong class="wt-ledger__value">25%</strong>
+                </li>
+              </ul>
+              <p class="wt-note">
+                The chart illustrates new and expanded client work. Sales applies to deals you close for up to 12 months. After that, an actively secured renewal earns a separate 5% incentive for up to 12
+                months of the renewed term.
+              </p>
+            </aside>
+          </div>
         </div>
-        <div class="program-notes-copy">
-          <p>
-            You might introduce a client and become their adviser, guide a client through AI Advisory, or deliver a project through AI Implementation. Multiple roles
-            can contribute to the same engagement.
-          </p>
-          <p>
-            For new and expanded work, Sales carries a 25% allocation and Consultancy carries 50%. Sales earns 5% of collected contract
-            revenue when they actively secure a renewal engagement.
-          </p>
-          <p>
-            WyrmTech retains 25% to support the business behind each engagement. This covers payment processing, AI tools and licensing, program administration, and building the shared AI libraries consultants draw on. Funds remaining after expenses
-            support financial reserves, reinvestment in the program, and company profit.
-          </p>
-          <p class="pending-note">We’ll work through role responsibilities and payout details together before you take on an engagement. The library contribution method is still being developed.</p>
+      </section>
+
+      <section class="wt-section" id="product-deep-dive" aria-labelledby="products-title">
+        <div class="wt-container">
+          <div class="wt-section-head">
+            <h2 class="wt-h2" id="products-title">Two ways to start.<br />Credits for every kind of help.</h2>
+            <p class="wt-caption">AI Concierge service deep dive</p>
+            <p class="wt-lead">
+              The Beta Program is where new clients start, and AI Advisory carries them further. Both begin with a marketplace of AI plugins set up within 30 days, and both pay in monthly credits that
+              clients spend on a consultation, answers in Slack, or plugins we build for them.
+            </p>
+            <nav class="join-jump" aria-label="AI Concierge plans">
+              <a class="wt-button wt-button--secondary" href="#beta-offering"><span class="join-jump__number">01</span> Beta Program</a>
+              <a class="wt-button wt-button--secondary" href="#advisory-offering"><span class="join-jump__number">02</span> AI Advisory</a>
+            </nav>
+          </div>
+
+          <section class="join-offering" id="beta-offering" aria-labelledby="beta-title">
+            <div class="join-offering__head">
+              <div class="join-offering__title">
+                <h3 class="wt-h3" id="beta-title">Beta Program</h3>
+                <p class="wt-caption">01 / Start here</p>
+              </div>
+              <p class="join-offering__intro">Our starting plan, for one person or a whole team, offered for a limited time to our first 30 clients. Clients build their first AI plugin with us beside them.</p>
+            </div>
+            <article class="wt-panel join-project" aria-labelledby="beta-pricing-title">
+              <div class="join-project__overview">
+                <h4 class="wt-h4" id="beta-pricing-title">Per person pricing</h4>
+                <p class="join-project__prefix">From</p>
+                <p class="wt-price">$100 <span class="wt-price__unit">per person / month</span></p>
+                <p class="join-project__fit">A 12-month minimum term, with 100 credits a month per person.</p>
+                <p class="join-project__term"><strong>Our commitment</strong> A working plugin by month six, or we finish it at no extra charge, using none of the client’s credits.</p>
+                <div class="join-benefit">
+                  <span class="join-benefit__label">Client benefit</span>
+                  <p>A first plugin the client built themselves, in use in their business.</p>
+                </div>
+              </div>
+              <div class="join-project__inclusions">
+                <p class="wt-plan__lead">What’s included</p>
+                <ul class="wt-checklist">
+                  <li>A plugin marketplace set up within 30 days, with introductory lessons.</li>
+                  <li>A ready-made plugin matched to the business, installed in the first month.</li>
+                  <li>A free 60-minute consultation and a written action plan.</li>
+                  <li>Guidance while they build their own plugin: questions in Slack, answered within 24 hours.</li>
+                  <li>Free check-ins at one, three, and six months.</li>
+                </ul>
+              </div>
+            </article>
+            <div class="wt-callout join-offering__note">
+              <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-alert" /></svg>
+              <p class="wt-callout__body">
+                <strong>Before quoting:</strong> Confirm there is still a place among the first 30 clients and that the client can commit to the 12-month minimum term.
+                <a class="wt-link" href="../sign-up/#beta">View the Beta Program on the plans page</a>.
+              </p>
+            </div>
+          </section>
+
+          <section class="join-offering" id="advisory-offering" aria-labelledby="advisory-title">
+            <div class="join-offering__head">
+              <div class="join-offering__title">
+                <h3 class="wt-h3" id="advisory-title">AI Advisory</h3>
+                <p class="wt-caption">02 / We guide, or build</p>
+              </div>
+              <p class="join-offering__intro">
+                For owners and teams who want AI taking routine work off their plates. Priced per person, from one seat, and the rate falls as the team grows. Each plan includes credits every month, shared
+                across the team.
+              </p>
+            </div>
+            <div class="join-tiers">
+              <article class="wt-plan join-tier" aria-labelledby="advisory-essential-title">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark join-tier__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-essential" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h4 class="wt-plan__name" id="advisory-essential-title">Essential</h4>
+                  <p class="wt-plan__tagline">We guide the team, or build for them, with shared training on common AI concepts.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $250</p>
+                  <p class="wt-plan__price-note">per person / month, billed yearly. $300 if billed monthly.</p>
+                </div>
+                <div class="join-tier__features">
+                  <p class="wt-plan__lead">What the team gets</p>
+                  <ul class="wt-checklist">
+                    <li><strong>300 credits</strong> a month per person, shared across the team.</li>
+                    <li>A free first consultation, then 800 credits per person attending.</li>
+                    <li>Training on common AI concepts.</li>
+                  </ul>
+                </div>
+                <div class="join-benefit">
+                  <span class="join-benefit__label">Client benefit</span>
+                  <p>Shared priorities and a clearer way forward.</p>
+                </div>
+              </article>
+              <article class="wt-plan join-tier" aria-labelledby="advisory-select-title">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark join-tier__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-select" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h4 class="wt-plan__name" id="advisory-select-title">Select</h4>
+                  <p class="wt-plan__tagline">Room for a consultation most months, with training tailored to the team’s workflows.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $833</p>
+                  <p class="wt-plan__price-note">per person / month, billed yearly. $1,000 if billed monthly.</p>
+                </div>
+                <div class="join-tier__features">
+                  <p class="wt-plan__lead">What the team gets</p>
+                  <ul class="wt-checklist">
+                    <li><strong>1,000 credits</strong> a month per person, shared across the team.</li>
+                    <li>About one consultation a month per person, or a new plugin about every four months.</li>
+                    <li>Training tailored to the team’s workflows.</li>
+                  </ul>
+                </div>
+                <div class="join-benefit">
+                  <span class="join-benefit__label">Client benefit</span>
+                  <p>Common language and practical skills the team can use together.</p>
+                </div>
+              </article>
+              <article class="wt-plan join-tier" aria-labelledby="advisory-signature-title">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark join-tier__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-signature" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h4 class="wt-plan__name" id="advisory-signature-title">Signature</h4>
+                  <p class="wt-plan__tagline">We build for the team every month, with training tailored to their workflows.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $3,333</p>
+                  <p class="wt-plan__price-note">per person / month, billed yearly. $4,000 if billed monthly.</p>
+                </div>
+                <div class="join-tier__features">
+                  <p class="wt-plan__lead">What the team gets</p>
+                  <ul class="wt-checklist">
+                    <li><strong>4,000 credits</strong> a month per person, shared across the team.</li>
+                    <li>About one new plugin built a month per person, or a larger workflow build about every six weeks.</li>
+                    <li>Training tailored to the team’s workflows.</li>
+                  </ul>
+                </div>
+                <div class="join-benefit">
+                  <span class="join-benefit__label">Client benefit</span>
+                  <p>New plugins every month, connected to the work the team wants to do.</p>
+                </div>
+              </article>
+            </div>
+
+            <article class="wt-panel join-project join-builds" aria-labelledby="builds-title">
+              <div class="join-project__overview">
+                <h4 class="wt-h4" id="builds-title">Builds, paid in credits</h4>
+                <p class="join-project__fit">
+                  Building plugins is part of AI Advisory, not a separate project. We scope each build with the client and quote it in credits before work starts. Yearly billing costs 10 monthly payments,
+                  and credits still arrive every month.
+                </p>
+                <p class="join-project__term">
+                  <strong>Our commitment</strong> We keep working at no extra charge, and without using more of the client’s credits, until the build does what its written scope says.
+                </p>
+                <div class="join-benefit">
+                  <span class="join-benefit__label">Client benefit</span>
+                  <p>A working plugin for an agreed business task, built by WyrmTech and paid for by the plan the client already has.</p>
+                </div>
+              </div>
+              <div class="join-project__inclusions">
+                <p class="wt-plan__lead">What credits pay for</p>
+                <ul class="wt-checklist">
+                  <li>Consultations: 60 minutes with a written action plan, 800 credits per person attending.</li>
+                  <li>Answers in Slack within 24 hours: quick questions, how-tos, and fixes.</li>
+                  <li>Connecting the tools the client already uses, such as Google Drive or Microsoft 365.</li>
+                  <li>Fixes and changes to plugins the client already has.</li>
+                  <li>Training sessions, priced per person attending.</li>
+                  <li>New plugins, from a single plugin to larger workflow automation.</li>
+                </ul>
+              </div>
+            </article>
+            <div class="wt-callout join-offering__note">
+              <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-alert" /></svg>
+              <p class="wt-callout__body">
+                <strong>Before quoting:</strong> Confirm how many people will take part, how much help they want each month, and anything they want built. AI Advisory pricing is per person and the rate
+                falls as the group grows; <a class="wt-link" href="../sign-up/#advisory">view the current AI Advisory plans</a> for monthly and yearly options. Quote any build in credits before work starts.
+              </p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="wt-section" aria-labelledby="program-notes-title">
+        <div class="wt-container wt-split">
+          <div>
+            <h2 class="wt-h2" id="program-notes-title">Bring the strengths<br />you want to use.</h2>
+            <p class="wt-caption">The team behind AI Concierge</p>
+          </div>
+          <div class="join-notes">
+            <p>
+              You might introduce a client and become their adviser, guide a client through the Beta Program or AI Advisory, or build the plugins their credits pay for. Multiple roles can contribute to the
+              same engagement.
+            </p>
+            <p>For new and expanded work, Sales carries a 25% allocation and Consultancy carries 50%. Sales earns 5% of collected contract revenue when they actively secure a renewal engagement.</p>
+            <p>
+              WyrmTech retains 25% to support the business behind each engagement. This covers payment processing, AI tools and licensing, program administration, and building the shared AI libraries
+              consultants draw on. Funds remaining after expenses support financial reserves, reinvestment in the program, and company profit.
+            </p>
+            <p class="wt-note">We’ll work through role responsibilities and payout details together before you take on an engagement. The library contribution method is still being developed.</p>
+          </div>
         </div>
       </section>
     </main>
-    <footer class="footer wrap">
-      <span>WyrmTech · AI Concierge. Shared progress.</span>
-      <div class="footer-links"><a href="../">AI Concierge</a><a href="../../index.html">Home</a><a href="../../privacy/">Privacy</a></div>
+
+    <footer class="wt-footer">
+      <div class="wt-container wt-footer__inner">
+        <p>WyrmTech · AI Concierge. Shared progress.</p>
+        <nav class="wt-footer__links" aria-label="Footer"><a href="../">AI Concierge</a><a href="../../index.html">Home</a><a href="../../privacy/">Privacy</a></nav>
+      </div>
     </footer>
   </body>
 </html>

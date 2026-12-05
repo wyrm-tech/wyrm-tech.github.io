@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="The WyrmTech AI Concierge design system: colour, type, spacing and components for every AI Concierge page." />
+    <title>Design System | WyrmTech AI Concierge</title>
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../../assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../../assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="components.css" />
+    <link rel="stylesheet" href="specimen.css" />
+    <script src="components.js" defer></script>
+  </head>
+  <body class="wt">
+    <a class="wt-skip-link" href="#main">Skip to content</a>
+
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <symbol id="wt-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5" /></symbol>
+      <symbol id="wt-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></symbol>
+      <symbol id="wt-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></symbol>
+      <symbol id="wt-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4 4" /></symbol>
+      <symbol id="wt-shield" viewBox="0 0 24 24"><path d="M12 3.2 19 6v5.6c0 4.4-2.9 7.9-7 9.2-4.1-1.3-7-4.8-7-9.2V6l7-2.8Z" /><path d="m9 12.2 2.1 2.1L15.2 10" /></symbol>
+      <symbol id="wt-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.8v5M12 16.2v.1" /></symbol>
+      <symbol id="wt-mark-beta" viewBox="0 0 48 48">
+        <path d="M24 5C16.2 5 10 18 10 28c0 8.3 6.3 15 14 15s14-6.7 14-15C38 18 31.8 5 24 5Z" />
+        <path d="m10.4 25.5 5.4-2.9 4.2 4 4.8-4.8 4.3 4 4.1-3 4.4 2.3" />
+      </symbol>
+      <symbol id="wt-mark-essential" viewBox="0 0 48 48">
+        <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M10.5 9.5Q24 4.85 37.5 9.5Q37.5 32 24 42.5Q10.5 32 10.5 9.5Z" /><path d="M24 16.7V29.9" />
+      </symbol>
+      <symbol id="wt-mark-select" viewBox="0 0 48 48">
+        <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M15 18Q24 14.9 33 18Q33 33 24 40Q15 33 15 18Z" /><path d="M24 22.8V31.6" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M6 7Q15 3.9 24 7Q24 22 15 29Q6 22 6 7Z" /><path d="M15 11.8V20.6" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M24 7Q33 3.9 42 7Q42 22 33 29Q24 22 24 7Z" /><path d="M33 11.8V20.6" />
+      </symbol>
+      <symbol id="wt-mark-signature" viewBox="0 0 48 48">
+        <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M17 24Q24 21.6 31 24Q31 35.6 24 41Q17 35.6 17 24Z" /><path d="M24 27.7V34.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M10 15Q17 12.6 24 15Q24 26.6 17 32Q10 26.6 10 15Z" /><path d="M17 18.7V25.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M24 15Q31 12.6 38 15Q38 26.6 31 32Q24 26.6 24 15Z" /><path d="M31 18.7V25.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M3 6Q10 3.6 17 6Q17 17.6 10 23Q3 17.6 3 6Z" /><path d="M10 9.7V16.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M17 6Q24 3.6 31 6Q31 17.6 24 23Q17 17.6 17 6Z" /><path d="M24 9.7V16.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M31 6Q38 3.6 45 6Q45 17.6 38 23Q31 17.6 31 6Z" /><path d="M38 9.7V16.5" />
+      </symbol>
+    </svg>
+
+    <header class="wt-header">
+      <div class="wt-container wt-header__inner">
+        <a class="wt-brand" href="../"><img src="../../world-dragon-simple.svg" alt="" width="40" height="22" />WyrmTech</a>
+        <nav class="wt-nav" aria-label="Design system">
+          <a class="wt-nav__link" href="#pattern">Pricing pattern</a>
+          <a class="wt-nav__link" href="#foundations">Foundations</a>
+          <a class="wt-nav__link" href="#components">Components</a>
+          <a class="wt-button wt-button--sm" href="../sign-up/">Open the sign-up page</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Part 1: the pricing pattern, assembled from the system -->
+      <section id="pattern" aria-labelledby="page-title">
+        <div class="wt-container">
+          <div class="wt-title-block">
+            <h1 class="wt-display" id="page-title">AI Concierge design system</h1>
+            <p class="wt-lead">Colours, type and components for every AI Concierge page, starting with pricing.</p>
+            <div class="wt-segmented" role="tablist" aria-label="Pricing view" data-wt-tabs>
+              <button class="wt-segmented__option" role="tab" id="tab-plans" aria-selected="true" aria-controls="panel-plans" type="button">Plans</button>
+              <button class="wt-segmented__option" role="tab" id="tab-credits" aria-selected="false" aria-controls="panel-credits" type="button">Credits</button>
+            </div>
+          </div>
+
+          <div class="wt-tabpanel" id="panel-plans" role="tabpanel" aria-labelledby="tab-plans">
+            <div class="wt-plan-grid">
+              <article class="wt-plan" aria-labelledby="plan-beta">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" style="stroke-width: 1.5" aria-hidden="true"><use href="#wt-mark-beta" /></svg>
+                  <span class="wt-badge wt-badge--highlight">First 30 clients</span>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="plan-beta">Beta</h2>
+                  <p class="wt-plan__tagline">Build your first AI plugin, with us beside you.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $100</p>
+                  <p class="wt-plan__price-note">Per person / month, with a 12-month minimum term.</p>
+                </div>
+                <div class="wt-plan__action">
+                  <a class="wt-button wt-button--block" href="../sign-up/">Apply for the beta</a>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">What you get:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>100 credits</strong> a month per person</li>
+                    <li>Your plugin marketplace set up within 30 days, with introductory lessons</li>
+                    <li>A ready-made plugin matched to your business, installed in your first month</li>
+                    <li>A free 60-minute consultation and a written action plan</li>
+                    <li>Guidance in Slack while you build your own plugin, with a response within 24 hours</li>
+                    <li>Free check-ins at one, three, and six months</li>
+                    <li>A working plugin by month six, or we finish it for you</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="wt-plan" aria-labelledby="plan-essential">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" style="stroke-width: 1.5" aria-hidden="true"><use href="#wt-mark-essential" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="plan-essential">Essential</h2>
+                  <p class="wt-plan__tagline">We guide you, or build for you, with shared training on common AI concepts.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $250</p>
+                  <p class="wt-plan__price-note">Per person / month, billed yearly ($3,000 up front). $300 if billed monthly.</p>
+                </div>
+                <div class="wt-plan__action">
+                  <a class="wt-button wt-button--block" href="../sign-up/">Get Essential yearly</a>
+                  <a class="wt-plan__alt" href="../sign-up/">Or pay monthly</a>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">What you get:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>300 credits</strong> a month per person, shared across your team</li>
+                    <li>Your plugin marketplace set up within 30 days, and a ready-made plugin installed</li>
+                    <li>A free first consultation, then a 60-minute consultation any month, 800 credits per person attending</li>
+                    <li>Answers in Slack within 24 hours, paid from your credits</li>
+                    <li>Tools connected, plugins fixed, and new ones built for you, priced in credits</li>
+                    <li>Training on common AI concepts</li>
+                    <li>Yours to keep: you own the plugins you build</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="wt-plan" aria-labelledby="plan-select">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" style="stroke-width: 1.5" aria-hidden="true"><use href="#wt-mark-select" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="plan-select">Select</h2>
+                  <p class="wt-plan__tagline">Room for a consultation most months, with training tailored to your workflows.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $833</p>
+                  <p class="wt-plan__price-note">Per person / month, billed yearly ($10,000 up front). $1,000 if billed monthly.</p>
+                </div>
+                <div class="wt-plan__action">
+                  <a class="wt-button wt-button--block" href="../sign-up/">Get Select yearly</a>
+                  <a class="wt-plan__alt" href="../sign-up/">Or pay monthly</a>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">Everything in Essential, plus:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>1,000 credits</strong> a month per person, shared across your team</li>
+                    <li>Each person’s credits cover about one consultation a month</li>
+                    <li>Or a new plugin built for you about every four months</li>
+                    <li>Training tailored to your workflows</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="wt-plan" aria-labelledby="plan-signature">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" style="stroke-width: 1.5" aria-hidden="true"><use href="#wt-mark-signature" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="plan-signature">Signature</h2>
+                  <p class="wt-plan__tagline">We build for you every month, with training tailored to your workflows.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $3,333</p>
+                  <p class="wt-plan__price-note">Per person / month, billed yearly ($40,000 up front). $4,000 if billed monthly.</p>
+                </div>
+                <div class="wt-plan__action">
+                  <a class="wt-button wt-button--block" href="../sign-up/">Get Signature yearly</a>
+                  <a class="wt-plan__alt" href="../sign-up/">Or pay monthly</a>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">Everything in Select, plus:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>4,000 credits</strong> a month per person, shared across your team</li>
+                    <li>Each person’s credits cover about one new plugin built for you a month</li>
+                    <li>Or a larger workflow build about every six weeks</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <div class="ds-pattern-foot">
+              <div class="wt-callout">
+                <svg class="wt-icon" aria-hidden="true"><use href="#wt-shield" /></svg>
+                <div>
+                  <p class="wt-callout__title">Our guarantee</p>
+                  <p class="wt-callout__body">Within your first 30 days your marketplace is set up and ready to use, and a ready-made plugin matched to your business is installed. If not, your next month is free.</p>
+                </div>
+              </div>
+              <p class="wt-note">Prices are per person, from one person. On a team, every seat gets the rate for its size band, so the rate falls as your group grows. Yearly billing costs 10 monthly payments, and your credits still arrive every month. Secure checkout powered by Stripe.</p>
+            </div>
+
+            <div class="wt-compare ds-after" data-wt-compare aria-labelledby="compare-title">
+              <div class="ds-compare-head">
+                <h2 class="wt-h2" id="compare-title">Compare plans</h2>
+                <div>
+                  <label class="wt-sr-only" for="compare-search">Find a feature</label>
+                  <div class="wt-search">
+                    <svg class="wt-icon" aria-hidden="true"><use href="#wt-search" /></svg>
+                    <input class="wt-input" id="compare-search" type="search" placeholder="Find a feature" autocomplete="off" data-wt-compare-search />
+                  </div>
+                  <p class="wt-caption ds-compare-status" role="status" data-wt-compare-status></p>
+                </div>
+              </div>
+              <div class="wt-compare__scroll">
+                <table class="wt-table">
+                  <caption class="wt-sr-only">What each plan includes</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col"><span class="wt-sr-only">Feature</span></th>
+                      <th scope="col"><div class="wt-table__plan"><span class="wt-table__plan-name">Beta</span><a class="wt-button wt-button--sm" href="../sign-up/">Apply</a></div></th>
+                      <th scope="col"><div class="wt-table__plan"><span class="wt-table__plan-name">Essential</span><a class="wt-button wt-button--sm" href="../sign-up/">Get Essential</a></div></th>
+                      <th scope="col"><div class="wt-table__plan"><span class="wt-table__plan-name">Select</span><a class="wt-button wt-button--sm" href="../sign-up/">Get Select</a></div></th>
+                      <th scope="col"><div class="wt-table__plan"><span class="wt-table__plan-name">Signature</span><a class="wt-button wt-button--sm" href="../sign-up/">Get Signature</a></div></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="wt-table__group"><th colspan="5" scope="colgroup"><button class="wt-table__toggle" type="button" aria-expanded="true">Getting started</button></th></tr>
+                    <tr><th scope="row">Plugin marketplace set up within 30 days</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Ready-made plugin installed in your first month</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Free first consultation with a written action plan</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Next month free if we miss 30 days</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                  </tbody>
+                  <tbody>
+                    <tr class="wt-table__group"><th colspan="5" scope="colgroup"><button class="wt-table__toggle" type="button" aria-expanded="true">Credits and help</button></th></tr>
+                    <tr><th scope="row">Credits a month, per person</th><td>100</td><td>300</td><td>1,000</td><td>4,000</td></tr>
+                    <tr><th scope="row">60-minute consultation after the first, per person attending</th><td>800 credits</td><td>800 credits</td><td>800 credits</td><td>800 credits</td></tr>
+                    <tr><th scope="row">Answers in Slack within 24 hours</th><td>With credits</td><td>With credits</td><td>With credits</td><td>With credits</td></tr>
+                    <tr><th scope="row">Check-ins at one, three, and six months</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td></tr>
+                  </tbody>
+                  <tbody>
+                    <tr class="wt-table__group"><th colspan="5" scope="colgroup"><button class="wt-table__toggle" type="button" aria-expanded="true">Training</button></th></tr>
+                    <tr><th scope="row">Training on common AI concepts</th><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Training tailored to your workflows</th><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                  </tbody>
+                  <tbody>
+                    <tr class="wt-table__group"><th colspan="5" scope="colgroup"><button class="wt-table__toggle" type="button" aria-expanded="true">Billing and terms</button></th></tr>
+                    <tr><th scope="row">Price per person, per month</th><td>From $100</td><td>From $250 yearly, $300 monthly</td><td>From $833 yearly, $1,000 monthly</td><td>From $3,333 yearly, $4,000 monthly</td></tr>
+                    <tr><th scope="row">Yearly billing, two months free</th><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Minimum term</th><td>12 months</td><td>No minimum</td><td>No minimum</td><td>No minimum</td></tr>
+                    <tr><th scope="row">You own the plugins you build</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                  </tbody>
+                  <tbody>
+                    <tr class="wt-table__empty" hidden><td colspan="5">No features match “<span data-wt-compare-query></span>”. Try a shorter word, such as “credits” or “training”.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="wt-tabpanel ds-after" id="panel-credits" role="tabpanel" aria-labelledby="tab-credits" hidden>
+            <div class="wt-split">
+              <div>
+                <h2 class="wt-h2">Credits with every plan</h2>
+                <p class="wt-lead">Each month your plan adds credits to one shared balance for your team. Spend them on the help you need: a consultation one month, a new plugin the next.</p>
+                <ul class="wt-ledger ds-amounts" aria-label="Credits a month per person">
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Beta</span><span class="wt-ledger__value">100</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Essential</span><span class="wt-ledger__value">300</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Select</span><span class="wt-ledger__value">1,000</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Signature</span><span class="wt-ledger__value">4,000</span></li>
+                </ul>
+                <p class="wt-caption">Credits a month, per person.</p>
+              </div>
+              <div>
+                <h3 class="wt-h4">What to spend them on</h3>
+                <ul class="wt-ledger" style="margin-top: var(--wt-space-4)">
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Consultations</span><span class="wt-ledger__detail">A 60-minute session with a written action plan for what to hand to AI next.</span><span class="wt-ledger__value">800 credits<small>per person attending</small></span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Answers in Slack</span><span class="wt-ledger__detail">Quick questions, how-tos, and fixes walked through with you.</span><span class="wt-ledger__value">Priced in credits</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Connecting your tools</span><span class="wt-ledger__detail">Google Drive, Microsoft 365, and the other tools you already use.</span><span class="wt-ledger__value">Priced in credits</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Plugins built for you</span><span class="wt-ledger__detail">From a single new plugin to larger workflow automation.</span><span class="wt-ledger__value">Quoted before work starts</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="ds-rules">
+              <div><h3>If you run out</h3><p>Buy a top-up any time. Until you do, new requests pause, and we still reply in Slack within 24 hours. Your marketplace and plugins keep working.</p></div>
+              <div><h3>How long they last</h3><p>Included credits last six months, so you can save toward a consultation. Top-up credits last as long as your subscription is active.</p></div>
+              <div><h3>Which go first</h3><p>We use your oldest included credits first.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <section class="wt-section" aria-labelledby="faq-title">
+          <div class="wt-container wt-container--narrow wt-faq">
+            <div class="wt-section-head wt-section-head--center" style="margin-bottom: 0">
+              <span class="wt-faq__mark" aria-hidden="true"></span>
+              <h2 class="wt-h2" id="faq-title">Frequently asked questions</h2>
+              <div class="wt-segmented" role="tablist" aria-label="Question topics" data-wt-tabs>
+                <button class="wt-segmented__option" role="tab" id="tab-faq-plans" aria-selected="true" aria-controls="faq-plans" type="button">Plans</button>
+                <button class="wt-segmented__option" role="tab" id="tab-faq-beta" aria-selected="false" aria-controls="faq-beta" type="button">Beta Program</button>
+                <button class="wt-segmented__option" role="tab" id="tab-faq-billing" aria-selected="false" aria-controls="faq-billing" type="button">Billing</button>
+              </div>
+            </div>
+            <div class="wt-tabpanel wt-faq__group" id="faq-plans" role="tabpanel" aria-labelledby="tab-faq-plans">
+              <div class="wt-accordion">
+                <details>
+                  <summary>Which plan should I start with?</summary>
+                  <div class="wt-accordion__body"><p>New here? The Beta Program is the place to start. It’s our starting plan, for one person or a whole team, offered for a limited time to our first 30 clients.</p><p>AI Advisory is for owners and teams who want AI taking routine work off their plates, with private guidance tied to their own work.</p></div>
+                </details>
+                <details>
+                  <summary>What happens in my first 30 days?</summary>
+                  <div class="wt-accordion__body"><p>We set up your company’s own marketplace of AI plugins so it’s ready to use, with introductory lessons that show your company how to use it. In your first month we also pick a ready-made plugin that suits your business and help you install it, so you have something working right away.</p></div>
+                </details>
+                <details>
+                  <summary>What does a consultation include?</summary>
+                  <div class="wt-accordion__body"><p>Each consultation defines your next plugin and updates the roadmap for your company, and you get the action plan in writing afterwards. Your first one is free. After that, each costs 800 credits for each person attending.</p></div>
+                </details>
+              </div>
+            </div>
+            <div class="wt-tabpanel wt-faq__group" id="faq-beta" role="tabpanel" aria-labelledby="tab-faq-beta" hidden>
+              <div class="wt-accordion">
+                <details>
+                  <summary>What if my plugin isn’t working by month six?</summary>
+                  <div class="wt-accordion__body"><p>If the plugin you’re building isn’t working by month six, and you’ve joined the check-ins and followed the steps in your action plan, we finish it for you at no extra charge, and it uses none of your credits.</p></div>
+                </details>
+                <details>
+                  <summary>How do you measure my results?</summary>
+                  <div class="wt-accordion__body"><p>We record how long your work takes before your plugin and after it, so you can see what changed. We may publish those results, without your name or your company’s name.</p></div>
+                </details>
+                <details>
+                  <summary>What is the term?</summary>
+                  <div class="wt-accordion__body"><p>The beta is open to our first 30 clients, for a limited time, and runs for a minimum of 12 months. The full terms are in your beta agreement, which we walk you through before you sign.</p></div>
+                </details>
+              </div>
+            </div>
+            <div class="wt-tabpanel wt-faq__group" id="faq-billing" role="tabpanel" aria-labelledby="tab-faq-billing" hidden>
+              <div class="wt-accordion">
+                <details>
+                  <summary>How does pricing work for a team?</summary>
+                  <div class="wt-accordion__body"><p>Prices are per person, starting from one. Every seat receives the rate for its size band, so the per-person rate falls as your group grows. Each person’s monthly credits go into one shared balance for your team.</p></div>
+                </details>
+                <details>
+                  <summary>How does yearly billing work?</summary>
+                  <div class="wt-accordion__body"><p>Yearly billing costs 10 monthly payments, saving two months, and your credits still arrive every month. Your subscription renews at the selected billing interval.</p></div>
+                </details>
+                <details>
+                  <summary>What isn’t included in the price?</summary>
+                  <div class="wt-accordion__body"><p>Third-party software fees, including your AI assistant subscription, are scoped separately.</p></div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="wt-scheme-paper wt-section--band" aria-labelledby="proof-title">
+          <div class="wt-container wt-split">
+            <div>
+              <h2 class="wt-h2" id="proof-title">What we’ve helped make possible.</h2>
+              <p class="wt-lead">Practical examples of how WyrmTech has put AI to work across finance, technology, and product planning.</p>
+            </div>
+            <ul class="wt-ledger">
+              <li class="wt-ledger__row"><span class="wt-ledger__item">Profit and loss report generation</span><span class="wt-ledger__detail">Finance. AI connected to QuickBooks Online, answering questions about the accounts in everyday language.</span><span class="wt-ledger__value">Under a minute</span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item">Invoice creation</span><span class="wt-ledger__detail">Finance. Previously around half an hour.</span><span class="wt-ledger__value">A couple of minutes</span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item">Cloud deployment</span><span class="wt-ledger__detail">Technology. The step that takes a finished application and makes it available to use. Previously more than a week.</span><span class="wt-ledger__value">Under an hour</span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item">Product planning</span><span class="wt-ledger__detail">Business and product. AI shaped a product vision and strategy into functional requirements, then technical requirements for the development team.</span><span class="wt-ledger__value">Vision to handoff</span></li>
+            </ul>
+          </div>
+        </section>
+      </section>
+
+      <!-- Part 2: foundations -->
+      <section class="wt-section" id="foundations" aria-labelledby="foundations-title">
+        <div class="wt-container ds-part">
+          <div class="ds-part__head">
+            <h2 class="wt-h2" id="foundations-title">Foundations</h2>
+            <p class="wt-lead">Every value lives in <code>tokens.css</code> as a <code>--wt-</code> custom property. Use the role names (surface, text, accent), never the raw palette, so the paper scheme can swap them.</p>
+          </div>
+
+          <div class="ds-topic" aria-labelledby="colour-title">
+            <div class="ds-topic__head">
+              <h3 class="wt-h3" id="colour-title">Colour</h3>
+              <p>Night navy carries the page. Four navy surfaces stack toward the reader, hairline borders separate them, and one sky accent marks what you can press and what a plan includes. Gold appears only for limited availability.</p>
+            </div>
+            <h4 class="wt-h4">Surfaces and lines</h4>
+            <div class="ds-swatches">
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-bg)"></div><div class="ds-swatch__meta"><strong>Page</strong><code>--wt-bg</code><span>#081421</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-surface-1)"></div><div class="ds-swatch__meta"><strong>Surface 1</strong><code>--wt-surface-1</code><span>#0c1a29 · tracks, inputs</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-surface-2)"></div><div class="ds-swatch__meta"><strong>Surface 2</strong><code>--wt-surface-2</code><span>#0f2132 · cards, panels</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-surface-3)"></div><div class="ds-swatch__meta"><strong>Surface 3</strong><code>--wt-surface-3</code><span>#152a3d · hover, selected</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-surface-4)"></div><div class="ds-swatch__meta"><strong>Surface 4</strong><code>--wt-surface-4</code><span>#1c344a · badges, pressed</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-border)"></div><div class="ds-swatch__meta"><strong>Border</strong><code>--wt-border</code><span>#24394d · card edges, rules</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-border-strong)"></div><div class="ds-swatch__meta"><strong>Border strong</strong><code>--wt-border-strong</code><span>#395164 · outlines, group rules</span></div></div>
+            </div>
+            <h4 class="wt-h4">Text</h4>
+            <div class="ds-swatches">
+              <div class="ds-swatch"><div class="ds-swatch__chip ds-swatch__chip--text" style="--chip: var(--wt-surface-2); color: var(--wt-text)">Aa</div><div class="ds-swatch__meta"><strong>Text</strong><code>--wt-text</code><span>#f3f7fa · 15.2:1 on cards</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip ds-swatch__chip--text" style="--chip: var(--wt-surface-2); color: var(--wt-text-2)">Aa</div><div class="ds-swatch__meta"><strong>Text 2</strong><code>--wt-text-2</code><span>#c6d4de · 10.8:1 · supporting copy</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip ds-swatch__chip--text" style="--chip: var(--wt-surface-2); color: var(--wt-text-3)">Aa</div><div class="ds-swatch__meta"><strong>Text 3</strong><code>--wt-text-3</code><span>#9db0c0 · 7.3:1 · notes, captions</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip ds-swatch__chip--text" style="--chip: var(--wt-surface-2); color: var(--wt-text-4)">Aa</div><div class="ds-swatch__meta"><strong>Text 4</strong><code>--wt-text-4</code><span>#7f93a5 · 5.2:1 · placeholders only</span></div></div>
+            </div>
+            <h4 class="wt-h4">Accent and status</h4>
+            <div class="ds-swatches">
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-accent)"></div><div class="ds-swatch__meta"><strong>Accent</strong><code>--wt-accent</code><span>#a9dbf4 · actions, checks, focus</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-accent-hover)"></div><div class="ds-swatch__meta"><strong>Accent hover</strong><code>--wt-accent-hover</code><span>#c3e8fa</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-highlight)"></div><div class="ds-swatch__meta"><strong>Highlight</strong><code>--wt-highlight</code><span>#dfc497 · limited availability</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-success)"></div><div class="ds-swatch__meta"><strong>Success</strong><code>--wt-success</code><span>#b0d9cc</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-danger)"></div><div class="ds-swatch__meta"><strong>Danger</strong><code>--wt-danger</code><span>#f2a99c · errors</span></div></div>
+            </div>
+            <h4 class="wt-h4">Paper scheme</h4>
+            <p class="wt-note">Add <code>.wt-scheme-paper</code> to a section and every role switches to its light value, as in the results band above. Primary buttons turn navy and the accent darkens to #2f6585 so it still passes 4.5:1.</p>
+            <div class="ds-swatches wt-scheme-paper" style="padding: var(--wt-space-5); border-radius: var(--wt-radius-lg)">
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-bg)"></div><div class="ds-swatch__meta"><strong>Page</strong><code>--wt-bg</code><span>#eef4f7</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-surface-2)"></div><div class="ds-swatch__meta"><strong>Surface 2</strong><code>--wt-surface-2</code><span>#ffffff</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-text)"></div><div class="ds-swatch__meta"><strong>Text</strong><code>--wt-text</code><span>#081421</span></div></div>
+              <div class="ds-swatch"><div class="ds-swatch__chip" style="--chip: var(--wt-accent)"></div><div class="ds-swatch__meta"><strong>Accent</strong><code>--wt-accent</code><span>#2f6585 · 5.7:1</span></div></div>
+            </div>
+          </div>
+
+          <div class="ds-topic" aria-labelledby="type-title">
+            <div class="ds-topic__head">
+              <h3 class="wt-h3" id="type-title">Type</h3>
+              <p>A serif at weight 500 speaks the headings, and a grotesque does the work. Both are self-hosted under the SIL Open Font License. Prices and tables use tabular numerals.</p>
+            </div>
+            <div class="ds-faces">
+              <div class="wt-panel ds-face">
+                <p class="ds-face__glyphs ds-face__glyphs--serif" aria-hidden="true">Aa Gg 30</p>
+                <p><strong>Source Serif 4</strong></p>
+                <p class="wt-caption"><code>--wt-font-display</code> · titles, plan names, group headings</p>
+              </div>
+              <div class="wt-panel ds-face">
+                <p class="ds-face__glyphs ds-face__glyphs--sans" aria-hidden="true">Aa Gg 30</p>
+                <p><strong>Hanken Grotesk</strong></p>
+                <p class="wt-caption"><code>--wt-font-ui</code> · body, prices, controls, tables</p>
+              </div>
+            </div>
+            <div class="ds-type">
+              <div class="ds-type__row"><div class="ds-type__meta"><strong>Display</strong><code>--wt-text-display</code><span>44–64px · 1.08 · serif 500</span></div><p class="ds-type__sample wt-display" aria-hidden="true">Make AI useful.</p></div>
+              <div class="ds-type__row"><div class="ds-type__meta"><strong>Section</strong><code>--wt-text-h2</code><span>34–52px · 1.15 · serif 500</span></div><p class="ds-type__sample wt-h2" aria-hidden="true">Compare plans</p></div>
+              <div class="ds-type__row"><div class="ds-type__meta"><strong>Plan name</strong><code>--wt-text-h3</code><span>28–32px · 1.1 · serif 500</span></div><p class="ds-type__sample wt-h3" aria-hidden="true">Signature</p></div>
+              <div class="ds-type__row"><div class="ds-type__meta"><strong>Group heading</strong><code>--wt-text-h4</code><span>22–25px · 1.35 · serif 500</span></div><p class="ds-type__sample wt-h4" aria-hidden="true">Credits and help</p></div>
+              <div class="ds-type__row"><div class="ds-type__meta"><strong>Price</strong><code>--wt-text-price</code><span>24px · 1.3 · sans 600, tabular</span></div><p class="ds-type__sample wt-price" aria-hidden="true">$3,333</p></div>
+              <div class="ds-type__row"><div class="ds-type__meta"><strong>Lead</strong><code>--wt-text-lead</code><span>18px · 1.55 · sans 400</span></div><p class="ds-type__sample wt-lead" aria-hidden="true">Spend less time on the work you don’t want to do.</p></div>
+              <div class="ds-type__row"><div class="ds-type__meta"><strong>Body</strong><code>--wt-text-body</code><span>16px · 1.55 · sans 400</span></div><p class="ds-type__sample" aria-hidden="true">A real team sets AI up for your business and guides your people.</p></div>
+              <div class="ds-type__row"><div class="ds-type__meta"><strong>Small</strong><code>--wt-text-sm</code><span>15px · 1.5 · lists, tables, buttons</span></div><p class="ds-type__sample" style="font-size: var(--wt-text-sm); color: var(--wt-text-2)" aria-hidden="true">Answers in Slack within 24 hours, paid from your credits.</p></div>
+              <div class="ds-type__row"><div class="ds-type__meta"><strong>Caption</strong><code>--wt-text-xs</code><span>13px · 1.45 · notes, badges, tabs</span></div><p class="ds-type__sample wt-caption" aria-hidden="true">Billed yearly ($10,000 up front). $1,000 if billed monthly.</p></div>
+            </div>
+          </div>
+
+          <div class="ds-topic" aria-labelledby="space-title">
+            <div class="ds-topic__head">
+              <h3 class="wt-h3" id="space-title">Space and layout</h3>
+              <p>A 4px base. Items inside a group sit 8 to 24px apart, cards sit 24px apart, and sections are 64 to 128px apart. A heading always has more space above it than below. Pages are 1296px wide at most, with gutters of 20 to 72px.</p>
+            </div>
+            <div class="ds-scale">
+              <div class="ds-scale__row"><code>--wt-space-1</code><span>4px</span><span class="ds-scale__bar" style="--size: 4px"></span></div>
+              <div class="ds-scale__row"><code>--wt-space-2</code><span>8px</span><span class="ds-scale__bar" style="--size: 8px"></span></div>
+              <div class="ds-scale__row"><code>--wt-space-3</code><span>12px</span><span class="ds-scale__bar" style="--size: 12px"></span></div>
+              <div class="ds-scale__row"><code>--wt-space-4</code><span>16px</span><span class="ds-scale__bar" style="--size: 16px"></span></div>
+              <div class="ds-scale__row"><code>--wt-space-5</code><span>24px</span><span class="ds-scale__bar" style="--size: 24px"></span></div>
+              <div class="ds-scale__row"><code>--wt-space-6</code><span>32px</span><span class="ds-scale__bar" style="--size: 32px"></span></div>
+              <div class="ds-scale__row"><code>--wt-space-7</code><span>48px</span><span class="ds-scale__bar" style="--size: 48px"></span></div>
+              <div class="ds-scale__row"><code>--wt-space-8</code><span>64px</span><span class="ds-scale__bar" style="--size: 64px"></span></div>
+              <div class="ds-scale__row"><code>--wt-space-9</code><span>96px</span><span class="ds-scale__bar" style="--size: 96px"></span></div>
+              <div class="ds-scale__row"><code>--wt-space-10</code><span>128px</span><span class="ds-scale__bar" style="--size: 128px"></span></div>
+            </div>
+          </div>
+
+          <div class="ds-topic" aria-labelledby="radius-title">
+            <div class="ds-topic__head">
+              <h3 class="wt-h3" id="radius-title">Corners and depth</h3>
+              <p>Corners get rounder as things get bigger. Surfaces are flat and separated by tone and a hairline border. Only things that float over content, such as menus, take <code>--wt-shadow-float</code>.</p>
+            </div>
+            <div class="ds-radii">
+              <div class="ds-radius"><div class="ds-radius__tile" style="--r: var(--wt-radius-xs)"></div><code>--wt-radius-xs</code><span>6px · badges</span></div>
+              <div class="ds-radius"><div class="ds-radius__tile" style="--r: var(--wt-radius-sm)"></div><code>--wt-radius-sm</code><span>8px · buttons</span></div>
+              <div class="ds-radius"><div class="ds-radius__tile" style="--r: var(--wt-radius-md)"></div><code>--wt-radius-md</code><span>12px · inputs, tabs</span></div>
+              <div class="ds-radius"><div class="ds-radius__tile" style="--r: var(--wt-radius-lg)"></div><code>--wt-radius-lg</code><span>16px · callouts</span></div>
+              <div class="ds-radius"><div class="ds-radius__tile" style="--r: var(--wt-radius-xl)"></div><code>--wt-radius-xl</code><span>24px · plan cards</span></div>
+            </div>
+          </div>
+
+          <div class="ds-topic" aria-labelledby="motion-title">
+            <div class="ds-topic__head">
+              <h3 class="wt-h3" id="motion-title">Motion</h3>
+              <p>The system has one signature movement. When you switch Plans and Credits, the segmented control’s highlight glides to the new option and the new panel comes into focus from a soft blur. Everything else changes colour quickly and quietly. With reduced motion turned on, all of it is instant.</p>
+            </div>
+            <ul class="wt-ledger">
+              <li class="wt-ledger__row"><span class="wt-ledger__item"><code>--wt-ease-out</code></span><span class="wt-ledger__detail">Exponential ease-out for anything arriving or settling.</span><span class="wt-ledger__value">cubic-bezier(0.16, 1, 0.3, 1)</span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item"><code>--wt-duration-fast</code></span><span class="wt-ledger__detail">Hover and colour changes.</span><span class="wt-ledger__value">140ms</span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item"><code>--wt-duration-base</code></span><span class="wt-ledger__detail">Icons turning, the skip link.</span><span class="wt-ledger__value">240ms</span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item"><code>--wt-duration-slow</code></span><span class="wt-ledger__detail">The segmented highlight, panel entrances, accordions opening.</span><span class="wt-ledger__value">420ms</span></li>
+            </ul>
+          </div>
+
+          <div class="ds-topic" aria-labelledby="marks-title">
+            <div class="ds-topic__head">
+              <h3 class="wt-h3" id="marks-title">Tier marks and icons</h3>
+              <p>Each plan has a line-drawn mark that grows with the tier, from an egg to a field of dragon scales. Icons are drawn on a 24px grid with a 1.75 stroke and round ends. Never use text characters such as arrows or ticks as icons.</p>
+            </div>
+            <div class="ds-tiers">
+              <div class="ds-tier"><svg class="wt-icon ds-tier__mark" aria-hidden="true"><use href="#wt-mark-beta" /></svg><strong>Beta</strong><code>#wt-mark-beta</code></div>
+              <div class="ds-tier"><svg class="wt-icon ds-tier__mark" aria-hidden="true"><use href="#wt-mark-essential" /></svg><strong>Essential</strong><code>#wt-mark-essential</code></div>
+              <div class="ds-tier"><svg class="wt-icon ds-tier__mark" aria-hidden="true"><use href="#wt-mark-select" /></svg><strong>Select</strong><code>#wt-mark-select</code></div>
+              <div class="ds-tier"><svg class="wt-icon ds-tier__mark" aria-hidden="true"><use href="#wt-mark-signature" /></svg><strong>Signature</strong><code>#wt-mark-signature</code></div>
+            </div>
+            <ul class="ds-icons">
+              <li><svg class="wt-icon" aria-hidden="true"><use href="#wt-check" /></svg><span>Included</span><code>#wt-check</code></li>
+              <li><svg class="wt-icon" aria-hidden="true"><use href="#wt-arrow-up-right" /></svg><span>Leaves the site</span><code>#wt-arrow-up-right</code></li>
+              <li><svg class="wt-icon" aria-hidden="true"><use href="#wt-search" /></svg><span>Search</span><code>#wt-search</code></li>
+              <li><svg class="wt-icon" aria-hidden="true"><use href="#wt-shield" /></svg><span>Guarantee</span><code>#wt-shield</code></li>
+              <li><svg class="wt-icon" aria-hidden="true"><use href="#wt-alert" /></svg><span>Problem</span><code>#wt-alert</code></li>
+              <li><svg class="wt-icon" aria-hidden="true"><use href="#wt-plus" /></svg><span>Expand</span><code>#wt-plus</code></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Part 3: components -->
+      <section class="wt-section" id="components" aria-labelledby="components-title">
+        <div class="wt-container ds-part" style="gap: 0">
+          <div class="ds-part__head" style="margin-bottom: var(--wt-space-7)">
+            <h2 class="wt-h2" id="components-title">Components</h2>
+            <p class="wt-lead">Add <code>components.css</code> after the tokens, put <code>class="wt"</code> on the body, and include <code>components.js</code> for tabs and the compare table.</p>
+          </div>
+
+          <div class="ds-block">
+            <div class="ds-block__about">
+              <h3 class="wt-h4">Buttons</h3>
+              <p>Primary is the one action that moves someone forward, and a card or section gets at most one. Secondary sits beside it. Quiet is for low-stakes actions inside a dense area. Use the arrow icon only when the link leaves WyrmTech.</p>
+              <div class="ds-block__classes"><code>.wt-button</code><code>--secondary</code><code>--quiet</code><code>--sm</code><code>--lg</code><code>--block</code></div>
+            </div>
+            <div class="ds-stage">
+              <a class="wt-button wt-button--lg" href="../sign-up/">Apply for the beta</a>
+              <a class="wt-button" href="../sign-up/">Get Essential yearly</a>
+              <a class="wt-button wt-button--secondary" href="../#contact">Ask a question</a>
+              <button class="wt-button wt-button--quiet" type="button">Or pay monthly</button>
+              <a class="wt-button wt-button--secondary" href="https://stripe.com/" rel="noopener">Stripe <svg class="wt-icon" aria-hidden="true"><use href="#wt-arrow-up-right" /></svg></a>
+              <a class="wt-button wt-button--sm" href="../sign-up/">Apply</a>
+              <button class="wt-button" type="button" disabled>Plan full</button>
+              <button class="wt-button" type="button" data-ds-busy>Get Select yearly</button>
+            </div>
+          </div>
+
+          <div class="ds-block">
+            <div class="ds-block__about">
+              <h3 class="wt-h4">Segmented control</h3>
+              <p>Switches between two to four views of the same thing. It works as tabs: arrow keys, Home and End move between options. The highlight glides to the chosen option, which is the system’s one signature movement.</p>
+              <div class="ds-block__classes"><code>.wt-segmented</code><code>.wt-segmented__option</code><code>.wt-tabpanel</code><code>[data-wt-tabs]</code></div>
+            </div>
+            <div class="ds-stage ds-stage--stack">
+              <div class="wt-segmented" role="tablist" aria-label="Credit types" data-wt-tabs style="justify-self: start">
+                <button class="wt-segmented__option" role="tab" id="tab-included" aria-selected="true" aria-controls="panel-included" type="button">Included credits</button>
+                <button class="wt-segmented__option" role="tab" id="tab-topup" aria-selected="false" aria-controls="panel-topup" type="button">Top-ups</button>
+              </div>
+              <p class="wt-tabpanel" id="panel-included" role="tabpanel" aria-labelledby="tab-included" style="color: var(--wt-text-2)">Included credits last six months, so you can save toward a consultation.</p>
+              <p class="wt-tabpanel" id="panel-topup" role="tabpanel" aria-labelledby="tab-topup" style="color: var(--wt-text-2)" hidden>Credits you buy as a top-up last as long as your subscription is active.</p>
+            </div>
+          </div>
+
+          <div class="ds-block">
+            <div class="ds-block__about">
+              <h3 class="wt-h4">Badges</h3>
+              <p>Short facts attached to something else. The highlight badge is kept for limited availability. Never put a badge above a heading as a label.</p>
+              <div class="ds-block__classes"><code>.wt-badge</code><code>--highlight</code><code>--accent</code></div>
+            </div>
+            <div class="ds-stage">
+              <span class="wt-badge">Beta Program</span>
+              <span class="wt-badge wt-badge--highlight">First 30 clients</span>
+              <span class="wt-badge wt-badge--accent">Free first consultation</span>
+            </div>
+          </div>
+
+          <div class="ds-block">
+            <div class="ds-block__about">
+              <h3 class="wt-h4">Fields</h3>
+              <p>A visible label above every field and a hint where the answer isn’t obvious. Errors say what went wrong and how to fix it, in the danger colour with an icon, never by colour alone.</p>
+              <div class="ds-block__classes"><code>.wt-field</code><code>.wt-label</code><code>.wt-input</code><code>.wt-field__hint</code><code>.wt-field__error</code><code>.wt-search</code></div>
+            </div>
+            <div class="ds-stage ds-stage--fields">
+              <div class="wt-field">
+                <label class="wt-label" for="ds-email">Work email</label>
+                <input class="wt-input" id="ds-email" type="email" placeholder="you@yourbusiness.com" aria-describedby="ds-email-hint" />
+                <p class="wt-field__hint" id="ds-email-hint">We’ll send your action plan here.</p>
+              </div>
+              <div class="wt-field">
+                <label class="wt-label" for="ds-people">Number of people</label>
+                <input class="wt-input" id="ds-people" type="number" value="0" min="1" aria-invalid="true" aria-describedby="ds-people-error" />
+                <p class="wt-field__error" id="ds-people-error"><svg class="wt-icon" aria-hidden="true"><use href="#wt-alert" /></svg>Choose at least one person.</p>
+              </div>
+              <div class="wt-field">
+                <label class="wt-label" for="ds-plan">Plan</label>
+                <input class="wt-input" id="ds-plan" type="text" value="Beta Program" disabled />
+                <p class="wt-field__hint">Set by the plan you chose.</p>
+              </div>
+              <div class="wt-field">
+                <label class="wt-label" for="ds-search">Search</label>
+                <div class="wt-search" style="max-width: none">
+                  <svg class="wt-icon" aria-hidden="true"><use href="#wt-search" /></svg>
+                  <input class="wt-input" id="ds-search" type="search" placeholder="Find a feature" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ds-block">
+            <div class="ds-block__about">
+              <h3 class="wt-h4">Checklist and callout</h3>
+              <p>A checklist says what something includes, with drawn checks in the accent colour. A callout holds one promise or rule that must not be missed, with a leading icon and a full border.</p>
+              <div class="ds-block__classes"><code>.wt-checklist</code><code>.wt-callout</code><code>.wt-callout__title</code><code>.wt-callout__body</code></div>
+            </div>
+            <div class="ds-stage ds-stage--stack ds-stage--bare">
+              <ul class="wt-checklist">
+                <li><strong>300 credits</strong> a month per person, shared across your team</li>
+                <li>Answers in Slack within 24 hours, paid from your credits</li>
+                <li>Yours to keep: you own the plugins you build</li>
+              </ul>
+              <div class="wt-callout">
+                <svg class="wt-icon" aria-hidden="true"><use href="#wt-shield" /></svg>
+                <div>
+                  <p class="wt-callout__title">If you cancel</p>
+                  <p class="wt-callout__body">Your marketplace keeps working as it is. Updates from WyrmTech stop, and you’re free to have someone else maintain it.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ds-block">
+            <div class="ds-block__about">
+              <h3 class="wt-h4">Larger patterns</h3>
+              <p>These are built from the pieces above, and each one is live in the pricing pattern at the top of this page.</p>
+            </div>
+            <ul class="wt-ledger">
+              <li class="wt-ledger__row"><span class="wt-ledger__item"><a class="wt-link" href="#panel-plans">Plan card</a></span><span class="wt-ledger__detail">Five rows (top, header, price, action, features) that line up across cards through subgrid.</span><span class="wt-ledger__value"><code>.wt-plan-grid</code> <code>.wt-plan</code></span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item"><a class="wt-link" href="#compare-title">Compare table</a></span><span class="wt-ledger__detail">A sticky plan row, collapsible groups, feature search with an empty state, and a sticky first column on phones.</span><span class="wt-ledger__value"><code>.wt-table</code> <code>[data-wt-compare]</code></span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item"><a class="wt-link" href="#faq-title">Questions</a></span><span class="wt-ledger__detail">A narrow centred column with topic tabs and an accordion that opens smoothly.</span><span class="wt-ledger__value"><code>.wt-faq</code> <code>.wt-accordion</code></span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item"><a class="wt-link" href="#proof-title">Ledger</a></span><span class="wt-ledger__detail">Items with a value on the right, for credits, results and anything you’d otherwise put in small cards.</span><span class="wt-ledger__value"><code>.wt-ledger</code></span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item"><a class="wt-link" href="#proof-title">Paper band</a></span><span class="wt-ledger__detail">A light section for proof. Every component inside it switches roles automatically.</span><span class="wt-ledger__value"><code>.wt-scheme-paper</code></span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wt-footer">
+      <div class="wt-container wt-footer__inner">
+        <p>WyrmTech AI Concierge design system, version 1, December 2026.</p>
+        <p>Type: Source Serif 4 and Hanken Grotesk, SIL Open Font License. <a class="wt-link" href="../">Back to AI Concierge</a></p>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelectorAll("[data-ds-busy]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          if (button.getAttribute("aria-busy") === "true") return;
+          button.setAttribute("aria-busy", "true");
+          setTimeout(function () { button.removeAttribute("aria-busy"); }, 1600);
+        });
+      });
+    </script>
+  </body>
+</html>

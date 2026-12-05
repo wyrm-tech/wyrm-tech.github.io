@@ -4,7 +4,7 @@ The AI Concierge pricing table can redirect here after a customer finishes Strip
 
 - AI Advisory: `https://wyrmtech.com/ai/order-confirmed/?service=team&session_id={CHECKOUT_SESSION_ID}`
 
-`service=advisory` shows the same AI Advisory copy, so either value works. AI Advisory is sold per person, from one person up; the separate owner plan is no longer offered. Stripe product names use only Essential Beta Program, AI Advisory, and AI Implementation.
+`service=advisory` shows the same AI Advisory copy, so either value works. AI Advisory is sold per person, from one person up; the separate owner plan is no longer offered. The active Stripe products are the Beta Program and AI Advisory Essential, Select, and Signature (checked December 4, 2026); AI Implementation is no longer sold separately.
 
 Keep `{CHECKOUT_SESSION_ID}` exactly as written; Stripe replaces it during the redirect. Publish this page before setting the URL in Stripe.
 

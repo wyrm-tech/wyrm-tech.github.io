@@ -17,406 +17,544 @@
     <meta name="description" content="Spend less time on the work you don’t want to do. Compare WyrmTech AI Concierge: the Beta Program and AI Advisory, for one person or a whole team, with monthly credits for consultations, answers in Slack, and plugins we build for you." />
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
     <title>Choose Your AI Concierge Service | WyrmTech</title>
-    <link rel="stylesheet" href="../styles.css?v=20261027-brief" />
-    <link rel="stylesheet" href="styles.css?v=20261205-prices" />
-    <link rel="stylesheet" href="../refresh.css?v=20261204-advisory" />
+    <link rel="preload" href="../../assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../../assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../design-system/tokens.css" />
+    <link rel="stylesheet" href="../design-system/components.css" />
+    <link rel="stylesheet" href="styles.css?v=20261205-system" />
+    <script src="../design-system/components.js" defer></script>
   </head>
-  <body class="signup-page pricing-page">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="header wrap">
-      <a class="brand" href="../../index.html" aria-label="WyrmTech home"><img src="../../world-dragon-simple.svg" alt="" width="53" height="30" />WyrmTech</a>
-      <nav class="nav" aria-label="Page navigation">
-        <a class="nav-detail" href="../">AI Concierge</a>
-        <a class="nav-contact" href="../#contact">Ask a question <span aria-hidden="true">↗</span></a>
-      </nav>
+  <body class="wt signup-page">
+    <a class="wt-skip-link" href="#main">Skip to content</a>
+
+    <header class="wt-header">
+      <div class="wt-container wt-header__inner">
+        <div class="wt-lockup">
+          <a class="wt-brand" href="../../index.html" aria-label="WyrmTech home"><img src="../../world-dragon-simple.svg" alt="" width="40" height="22" /><span class="wt-brand__name">WyrmTech</span></a>
+          <a class="wt-lockup__product" href="../">AI Concierge</a>
+        </div>
+        <nav class="wt-nav" aria-label="Page navigation">
+          <a class="wt-button wt-button--sm" href="../#contact">Ask a question</a>
+        </nav>
+      </div>
     </header>
 
-    <main class="wrap signup-main" id="main">
-      <section class="pricing-intro" aria-labelledby="page-title">
-        <h1 id="page-title">Spend less time on the work<br />you don’t want to do.</h1>
-        <p class="signup-lead">
-          Every service works toward the same result: AI takes on the work you’d rather hand off, so you and your people have more time for the work you want to do. No technical background needed. We
-          get you there with your company’s own marketplace of AI plugins, set up for you and ready to use within 30 days. Every plan also includes credits each month, which you spend on the help you choose: a consultation, answers in
-          Slack, or plugins we build for you. New here? The Beta Program is the place to start.
-        </p>
-
-        <div class="pricing-tabs-wrap"><div class="pricing-tabs" role="tablist" aria-label="Plans or credits">
-          <a href="#plans" role="tab" id="tab-plans" aria-controls="plans" aria-selected="true">Plans</a>
-          <a href="#credits" role="tab" id="tab-credits" aria-controls="credits-panel" aria-selected="false">Credits</a>
-        </div></div>
-      </section>
-
-      <!-- PLANS -->
-      <section class="pricing-panel" id="plans" role="tabpanel" aria-labelledby="tab-plans">
-        <div class="pricing-toolbar">
-          <p>Prices are per person, from one person. On a team, every seat gets the rate for its size band, so the rate falls as your group grows.</p>
-        </div>
-
-        <div class="plan-grid">
-          <article class="plan-card" id="beta" aria-labelledby="beta-name">
-            <p class="plan-family">Beta Program <span class="plan-badge">First 30 clients</span></p>
-            <h2 id="beta-name">Beta</h2>
-            <p class="plan-tagline">Build your first AI plugin, with us beside you.</p>
-            <p class="plan-price"><span class="plan-from">From</span> <b>$100</b></p>
-            <p class="plan-billing">per person / month, 12-month minimum term</p>
-            <a class="button plan-cta" href="../#contact">Apply for the beta <span aria-hidden="true">↗</span></a>
-            <span class="plan-cta-alt plan-cta-spacer" aria-hidden="true"></span>
-            <p class="plan-list-lead">What you get:</p>
-            <ul class="plan-list">
-              <li>100 credits a month per person</li>
-              <li>Your plugin marketplace set up within 30 days, with introductory lessons</li>
-              <li>A ready-made plugin matched to your business, installed in your first month</li>
-              <li>A free 60-minute consultation and a written action plan</li>
-              <li>Guidance while you build your own plugin: ask in Slack, response within 24 hours</li>
-              <li>Free check-ins at one, three, and six months</li>
-              <li>A working plugin by month six, or we finish it for you</li>
-            </ul>
-          </article>
-
-          <article class="plan-card" id="advisory" aria-labelledby="essential-name">
-            <p class="plan-family">AI Advisory</p>
-            <h2 id="essential-name">Essential</h2>
-            <p class="plan-tagline">We guide you, or build for you, with shared training on common AI concepts.</p>
-            <p class="plan-price"><span class="plan-from">From</span> <b>$250</b></p>
-            <p class="plan-billing">per person / month, billed yearly ($3,000 up front). <span class="plan-billing-alt">$300 if billed monthly.</span></p>
-            <a class="button plan-cta" href="https://buy.stripe.com/cNibJ11e1cdAbAwfMp5kk01">Get Essential yearly <span aria-hidden="true">↗</span></a>
-            <a class="plan-cta-alt" href="https://buy.stripe.com/4gM9ATf4Rb9w6gc43H5kk00">Or pay monthly <span aria-hidden="true">↗</span></a>
-            <p class="plan-list-lead">What you get:</p>
-            <ul class="plan-list">
-              <li>300 credits a month per person, shared across your team</li>
-              <li>Your plugin marketplace set up within 30 days, and a ready-made plugin installed</li>
-              <li>A free first consultation, then a 60-minute consultation any month, 800 credits per person attending</li>
-              <li>Answers in Slack within 24 hours, paid from your credits</li>
-              <li>Tools connected, plugins fixed, and new ones built for you, priced in credits</li>
-              <li>Training on common AI concepts</li>
-              <li>Yours to keep: you own the plugins you build</li>
-            </ul>
-          </article>
-
-          <article class="plan-card" aria-labelledby="select-name">
-            <p class="plan-family">AI Advisory</p>
-            <h2 id="select-name">Select</h2>
-            <p class="plan-tagline">Room for a consultation most months, with training tailored to your workflows.</p>
-            <p class="plan-price"><span class="plan-from">From</span> <b>$833</b></p>
-            <p class="plan-billing">per person / month, billed yearly ($10,000 up front). <span class="plan-billing-alt">$1,000 if billed monthly.</span></p>
-            <a class="button plan-cta" href="https://buy.stripe.com/7sYaEX4qda5scEAdEh5kk03">Get Select yearly <span aria-hidden="true">↗</span></a>
-            <a class="plan-cta-alt" href="https://buy.stripe.com/28E5kD3m991odIEcAd5kk02">Or pay monthly <span aria-hidden="true">↗</span></a>
-            <p class="plan-list-lead">Everything in Essential, plus:</p>
-            <ul class="plan-list">
-              <li>1,000 credits a month per person, shared across your team</li>
-              <li>Each person’s credits cover about one consultation a month</li>
-              <li>Or a new plugin built for you about every four months</li>
-              <li>Training tailored to your workflows</li>
-            </ul>
-          </article>
-
-          <article class="plan-card" aria-labelledby="signature-name">
-            <p class="plan-family">AI Advisory</p>
-            <h2 id="signature-name">Signature</h2>
-            <p class="plan-tagline">We build for you every month, with training tailored to your workflows.</p>
-            <p class="plan-price"><span class="plan-from">From</span> <b>$3,333</b></p>
-            <p class="plan-billing">per person / month, billed yearly ($40,000 up front). <span class="plan-billing-alt">$4,000 if billed monthly.</span></p>
-            <a class="button plan-cta" href="https://buy.stripe.com/8x200j1e1b9wcEA2ZD5kk05">Get Signature yearly <span aria-hidden="true">↗</span></a>
-            <a class="plan-cta-alt" href="https://buy.stripe.com/7sY7sL5uhelIgUQas55kk04">Or pay monthly <span aria-hidden="true">↗</span></a>
-            <p class="plan-list-lead">Everything in Select, plus:</p>
-            <ul class="plan-list">
-              <li>4,000 credits a month per person, shared across your team</li>
-              <li>Each person’s credits cover about one new plugin built for you a month</li>
-              <li>Or a larger workflow build about every six weeks</li>
-            </ul>
-          </article>
-        </div>
-
-        <p class="pricing-footnote">
-          <strong>Our guarantee:</strong> within your first 30 days your marketplace is set up and ready to use, and a ready-made plugin matched to your business is installed. If not, your
-          next month is free. Yearly billing costs 10 monthly payments, saving two months, and your credits still arrive every month.
-        </p>
-        <div class="checkout-note">
-          <p class="signup-payment-note">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <rect x="5" y="10" width="14" height="11" rx="2" />
-              <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3" /></svg
-            >Secure checkout powered by Stripe. Choose how many people at checkout.
-          </p>
-          <p class="signup-billing-note">Your subscription renews at the billing period you chose. Review the number of people, plan, and payment details at checkout.</p>
-          <a class="signup-text-link" href="../#contact">Need help choosing? Let’s talk <span aria-hidden="true">↗</span></a>
-        </div>
-
-        <section class="compare" aria-labelledby="compare-title">
-          <h2 id="compare-title">Compare plans</h2>
-          <div class="compare-scroll">
-            <table class="compare-table">
-              <thead>
-                <tr>
-                  <th scope="col"><span class="sr-only">Feature</span></th>
-                  <th scope="col">Beta<a href="../#contact">Apply</a></th>
-                  <th scope="col">Essential<a href="https://buy.stripe.com/cNibJ11e1cdAbAwfMp5kk01">Get Essential</a></th>
-                  <th scope="col">Select<a href="https://buy.stripe.com/7sYaEX4qda5scEAdEh5kk03">Get Select</a></th>
-                  <th scope="col">Signature<a href="https://buy.stripe.com/8x200j1e1b9wcEA2ZD5kk05">Get Signature</a></th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr class="compare-group"><th scope="rowgroup" colspan="5">Getting started</th></tr>
-                <tr><th scope="row">Plugin marketplace set up within 30 days</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><th scope="row">Ready-made plugin installed in your first month</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><th scope="row">Introductory lessons for your people</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><th scope="row">Help choosing your AI assistant</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><th scope="row">Free first consultation with a written action plan</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><th scope="row">Next month free if we miss 30 days</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
-
-                <tr class="compare-group"><th scope="rowgroup" colspan="5">Credits and help</th></tr>
-                <tr><th scope="row">Credits a month, per person</th><td>100</td><td>300</td><td>1,000</td><td>4,000</td></tr>
-                <tr><th scope="row">60-minute consultation after the first</th><td colspan="4" class="compare-span">800 credits per person attending</td></tr>
-                <tr><th scope="row">Answers in Slack within 24 hours</th><td>With credits</td><td>With credits</td><td>With credits</td><td>With credits</td></tr>
-                <tr><th scope="row">Tools connected and plugins built for you</th><td>With credits</td><td>With credits</td><td>With credits</td><td>With credits</td></tr>
-                <tr><th scope="row">Check-ins at one, three, and six months</th><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
-                <tr><th scope="row">Working plugin by month six, or we finish it</th><td>✓</td><td>–</td><td>–</td><td>–</td></tr>
-
-                <tr class="compare-group"><th scope="rowgroup" colspan="5">Training</th></tr>
-                <tr><th scope="row">Training on common AI concepts</th><td>–</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><th scope="row">Training tailored to your workflows</th><td>–</td><td>–</td><td>✓</td><td>✓</td></tr>
-
-                <tr class="compare-group"><th scope="rowgroup" colspan="5">Billing and terms</th></tr>
-                <tr><th scope="row">Price per person, per month</th><td>From $100</td><td>From $250 yearly, $300 monthly</td><td>From $833 yearly, $1,000 monthly</td><td>From $3,333 yearly, $4,000 monthly</td></tr>
-                <tr><th scope="row">Rate falls as your group grows</th><td>–</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><th scope="row">Yearly billing, two months free</th><td>–</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><th scope="row">Minimum term</th><td>12 months</td><td>–</td><td>–</td><td>–</td></tr>
-                <tr><th scope="row">One shared credit balance for your team</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><th scope="row">You own the plugins you build</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
-              </tbody>
-            </table>
+    <main id="main">
+      <section class="signup-pricing" aria-labelledby="page-title">
+        <div class="wt-container">
+          <div class="wt-title-block">
+            <h1 class="wt-display signup-title" id="page-title">Spend less time on the work <br />you don’t want to do.</h1>
+            <p class="wt-lead">Every service works toward the same result: AI takes on the work you’d rather hand off, so you and your people have more time for the work you want to do. No technical background needed.</p>
+            <p class="signup-intro">
+              We get you there with your company’s own marketplace of AI plugins, set up for you and ready to use within 30 days. Every plan also includes credits each month, which you spend on the help you
+              choose: a consultation, answers in Slack, or plugins we build for you. New here? The Beta Program is the place to start.
+            </p>
+            <div class="wt-segmented signup-tabs" role="tablist" aria-label="Plans or credits" data-wt-tabs>
+              <a class="wt-segmented__option" href="#plans" role="tab" id="tab-plans" aria-controls="plans" aria-selected="true">Plans</a>
+              <a class="wt-segmented__option" href="#credits" role="tab" id="tab-credits" aria-controls="credits-panel" aria-selected="false">Credits</a>
+            </div>
           </div>
-        </section>
-      </section>
 
-      <!-- CREDITS -->
-      <section class="pricing-panel" id="credits-panel" role="tabpanel" aria-labelledby="tab-credits">
-        <div class="credits-head">
-          <h2 id="credits">Credits with every plan</h2>
-          <p class="signup-offering-promise">Use your credits on the help that matters most to you.</p>
-          <p class="signup-offering-copy">
-            When you choose a plan, you get credits each month to spend on whatever help you need: a consultation one month, a new plugin the next. If you need more, buy a top-up any
-            time from your dashboard.
-          </p>
-        </div>
+          <!-- PLANS -->
+          <div class="wt-tabpanel" id="plans" role="tabpanel" aria-labelledby="tab-plans">
+            <div class="wt-plan-grid">
+              <article class="wt-plan" id="beta" aria-labelledby="beta-name">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-beta" /></svg>
+                  <span class="wt-badge wt-badge--highlight">First 30 clients</span>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="beta-name">Beta</h2>
+                  <p class="wt-caption signup-plan-family">Beta Program</p>
+                  <p class="wt-plan__tagline">Build your first AI plugin, with us beside you.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $100</p>
+                  <p class="wt-plan__price-note">per person / month, 12-month minimum term</p>
+                </div>
+                <div class="wt-plan__action">
+                  <a class="wt-button wt-button--block" href="../#contact">Apply for the beta</a>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">What you get:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>100 credits</strong> a month per person</li>
+                    <li>Your plugin marketplace set up within 30 days, with introductory lessons</li>
+                    <li>A ready-made plugin matched to your business, installed in your first month</li>
+                    <li>A free 60-minute consultation and a written action plan</li>
+                    <li>Guidance while you build your own plugin: ask in Slack, response within 24 hours</li>
+                    <li>Free check-ins at one, three, and six months</li>
+                    <li>A working plugin by month six, or we finish it for you</li>
+                  </ul>
+                </div>
+              </article>
 
-        <h3 class="credits-subhead">What to spend them on</h3>
-        <div class="credit-grid">
-          <article><h4>Consultations</h4><p>A 60-minute session with a written action plan for what to hand to AI next, priced per person attending</p></article>
-          <article><h4>Answers in Slack</h4><p>Quick questions, how-tos, and fixes walked through with you</p></article>
-          <article><h4>Connecting your tools</h4><p>Google Drive, Microsoft 365, and the other tools you already use</p></article>
-          <article><h4>Improving your plugins</h4><p>Fixes and changes to plugins you already have</p></article>
-          <article><h4>Training</h4><p>Sessions for you and your team, priced per person attending</p></article>
-          <article><h4>Plugins built for you</h4><p>From a single new plugin to larger workflow automation</p></article>
-        </div>
+              <article class="wt-plan" id="advisory" aria-labelledby="essential-name">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-essential" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="essential-name">Essential</h2>
+                  <p class="wt-caption signup-plan-family">AI Advisory</p>
+                  <p class="wt-plan__tagline">We guide you, or build for you, with shared training on common AI concepts.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $250</p>
+                  <p class="wt-plan__price-note">per person / month, billed yearly ($3,000 up front). <span class="signup-price-alt">$300 if billed monthly.</span></p>
+                </div>
+                <div class="wt-plan__action">
+                  <a class="wt-button wt-button--block" href="https://buy.stripe.com/cNibJ11e1cdAbAwfMp5kk01">Get Essential yearly <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-arrow-up-right" /></svg></a>
+                  <a class="wt-plan__alt" href="https://buy.stripe.com/4gM9ATf4Rb9w6gc43H5kk00">Or pay monthly <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-arrow-up-right" /></svg></a>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">What you get:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>300 credits</strong> a month per person, shared across your team</li>
+                    <li>Your plugin marketplace set up within 30 days, and a ready-made plugin installed</li>
+                    <li>A free first consultation, then a 60-minute consultation any month, 800 credits per person attending</li>
+                    <li>Answers in Slack within 24 hours, paid from your credits</li>
+                    <li>Tools connected, plugins fixed, and new ones built for you, priced in credits</li>
+                    <li>Training on common AI concepts</li>
+                    <li>Yours to keep: you own the plugins you build</li>
+                  </ul>
+                </div>
+              </article>
 
-        <div class="signup-scope credit-rules">
-          <p><strong>How many you get</strong> Each plan includes a set number of credits a month per person, shown with each plan. On a team, everyone’s credits go into one shared balance.</p>
-          <p>
-            <strong>If you run out</strong> Buy a top-up any time. Until you do, new requests pause, and we still reply in Slack within 24 hours to let you know. Your marketplace and plugins
-            keep working.
-          </p>
-          <p>
-            <strong>How long they last</strong> Included credits last six months, so you can save toward a consultation. Credits you buy as a top-up last as long as your subscription
-            is active. We use your oldest included credits first.
-          </p>
-        </div>
+              <article class="wt-plan" aria-labelledby="select-name">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-select" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="select-name">Select</h2>
+                  <p class="wt-caption signup-plan-family">AI Advisory</p>
+                  <p class="wt-plan__tagline">Room for a consultation most months, with training tailored to your workflows.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $833</p>
+                  <p class="wt-plan__price-note">per person / month, billed yearly ($10,000 up front). <span class="signup-price-alt">$1,000 if billed monthly.</span></p>
+                </div>
+                <div class="wt-plan__action">
+                  <a class="wt-button wt-button--block" href="https://buy.stripe.com/7sYaEX4qda5scEAdEh5kk03">Get Select yearly <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-arrow-up-right" /></svg></a>
+                  <a class="wt-plan__alt" href="https://buy.stripe.com/28E5kD3m991odIEcAd5kk02">Or pay monthly <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-arrow-up-right" /></svg></a>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">Everything in Essential, plus:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>1,000 credits</strong> a month per person, shared across your team</li>
+                    <li>Each person’s credits cover about one consultation a month</li>
+                    <li>Or a new plugin built for you about every four months</li>
+                    <li>Training tailored to your workflows</li>
+                  </ul>
+                </div>
+              </article>
 
-        <div class="signup-action">
-          <div>
-            <p class="eyebrow">Start with the workflow</p>
-            <h3>Tell us what work you want to make easier.</h3>
-            <p>We’ll scope it with you and quote it in credits before any work starts.</p>
+              <article class="wt-plan" aria-labelledby="signature-name">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-signature" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="signature-name">Signature</h2>
+                  <p class="wt-caption signup-plan-family">AI Advisory</p>
+                  <p class="wt-plan__tagline">We build for you every month, with training tailored to your workflows.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price"><span class="wt-price__unit">From</span> $3,333</p>
+                  <p class="wt-plan__price-note">per person / month, billed yearly ($40,000 up front). <span class="signup-price-alt">$4,000 if billed monthly.</span></p>
+                </div>
+                <div class="wt-plan__action">
+                  <a class="wt-button wt-button--block" href="https://buy.stripe.com/8x200j1e1b9wcEA2ZD5kk05">Get Signature yearly <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-arrow-up-right" /></svg></a>
+                  <a class="wt-plan__alt" href="https://buy.stripe.com/7sY7sL5uhelIgUQas55kk04">Or pay monthly <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-arrow-up-right" /></svg></a>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">Everything in Select, plus:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>4,000 credits</strong> a month per person, shared across your team</li>
+                    <li>Each person’s credits cover about one new plugin built for you a month</li>
+                    <li>Or a larger workflow build about every six weeks</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <div class="signup-plans-foot">
+              <div class="wt-callout">
+                <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-shield" /></svg>
+                <div>
+                  <p class="wt-callout__title">Our guarantee</p>
+                  <p class="wt-callout__body">Within your first 30 days your marketplace is set up and ready to use, and a ready-made plugin matched to your business is installed. If not, your next month is free.</p>
+                </div>
+              </div>
+              <div class="signup-notes">
+                <p class="wt-note">Prices are per person, from one person. On a team, every seat gets the rate for its size band, so the rate falls as your group grows. Yearly billing costs 10 monthly payments, saving two months, and your credits still arrive every month.</p>
+                <p class="wt-note">Secure checkout powered by Stripe. Choose how many people at checkout. Your subscription renews at the billing period you chose. Review the number of people, plan, and payment details at checkout.</p>
+                <p class="wt-note"><a class="wt-link" href="../#contact">Need help choosing? Let’s talk</a></p>
+              </div>
+            </div>
+
+            <section class="wt-compare signup-after" aria-labelledby="compare-title" data-wt-compare>
+              <div class="signup-compare-head">
+                <h2 class="wt-h2" id="compare-title">Compare plans</h2>
+                <div class="signup-compare-find">
+                  <label class="wt-sr-only" for="compare-search">Find a feature</label>
+                  <div class="wt-search">
+                    <svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-search" /></svg>
+                    <input class="wt-input" id="compare-search" type="search" placeholder="Find a feature" autocomplete="off" data-wt-compare-search />
+                  </div>
+                  <p class="wt-caption signup-compare-status" role="status" data-wt-compare-status></p>
+                </div>
+              </div>
+              <div class="wt-compare__scroll">
+                <table class="wt-table">
+                  <caption class="wt-sr-only">What each plan includes</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col"><span class="wt-sr-only">Feature</span></th>
+                      <th scope="col"><div class="wt-table__plan"><span class="wt-table__plan-name">Beta</span><a class="wt-button wt-button--sm" href="../#contact">Apply</a></div></th>
+                      <th scope="col"><div class="wt-table__plan"><span class="wt-table__plan-name">Essential</span><a class="wt-button wt-button--sm" href="https://buy.stripe.com/cNibJ11e1cdAbAwfMp5kk01">Get Essential</a></div></th>
+                      <th scope="col"><div class="wt-table__plan"><span class="wt-table__plan-name">Select</span><a class="wt-button wt-button--sm" href="https://buy.stripe.com/7sYaEX4qda5scEAdEh5kk03">Get Select</a></div></th>
+                      <th scope="col"><div class="wt-table__plan"><span class="wt-table__plan-name">Signature</span><a class="wt-button wt-button--sm" href="https://buy.stripe.com/8x200j1e1b9wcEA2ZD5kk05">Get Signature</a></div></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="wt-table__group"><th colspan="5" scope="rowgroup"><button class="wt-table__toggle" type="button" aria-expanded="true">Getting started</button></th></tr>
+                    <tr><th scope="row">Plugin marketplace set up within 30 days</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Ready-made plugin installed in your first month</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Introductory lessons for your people</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Help choosing your AI assistant</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Free first consultation with a written action plan</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Next month free if we miss 30 days</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                  </tbody>
+                  <tbody>
+                    <tr class="wt-table__group"><th colspan="5" scope="rowgroup"><button class="wt-table__toggle" type="button" aria-expanded="true">Credits and help</button></th></tr>
+                    <tr><th scope="row">Credits a month, per person</th><td>100</td><td>300</td><td>1,000</td><td>4,000</td></tr>
+                    <tr><th scope="row">60-minute consultation after the first</th><td class="signup-compare-span" colspan="4">800 credits per person attending</td></tr>
+                    <tr><th scope="row">Answers in Slack within 24 hours</th><td>With credits</td><td>With credits</td><td>With credits</td><td>With credits</td></tr>
+                    <tr><th scope="row">Tools connected and plugins built for you</th><td>With credits</td><td>With credits</td><td>With credits</td><td>With credits</td></tr>
+                    <tr><th scope="row">Check-ins at one, three, and six months</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td></tr>
+                    <tr><th scope="row">Working plugin by month six, or we finish it</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td></tr>
+                  </tbody>
+                  <tbody>
+                    <tr class="wt-table__group"><th colspan="5" scope="rowgroup"><button class="wt-table__toggle" type="button" aria-expanded="true">Training</button></th></tr>
+                    <tr><th scope="row">Training on common AI concepts</th><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Training tailored to your workflows</th><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                  </tbody>
+                  <tbody>
+                    <tr class="wt-table__group"><th colspan="5" scope="rowgroup"><button class="wt-table__toggle" type="button" aria-expanded="true">Billing and terms</button></th></tr>
+                    <tr><th scope="row">Price per person, per month</th><td>From $100</td><td>From $250 yearly, $300 monthly</td><td>From $833 yearly, $1,000 monthly</td><td>From $3,333 yearly, $4,000 monthly</td></tr>
+                    <tr><th scope="row">Rate falls as your group grows</th><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Yearly billing, two months free</th><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">Minimum term</th><td>12 months</td><td><span class="wt-mark-no"></span><span class="wt-sr-only">No minimum</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">No minimum</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">No minimum</span></td></tr>
+                    <tr><th scope="row">One shared credit balance for your team</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                    <tr><th scope="row">You own the plugins you build</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td></tr>
+                  </tbody>
+                  <tbody>
+                    <tr class="wt-table__empty" hidden><td colspan="5">No features match “<span data-wt-compare-query></span>”. Try a shorter word, such as “credits” or “training”.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
           </div>
-          <a class="button" href="../#contact">Scope a build <span aria-hidden="true">↗</span></a>
+
+          <!-- CREDITS -->
+          <div class="wt-tabpanel" id="credits-panel" role="tabpanel" aria-labelledby="tab-credits">
+            <div class="wt-split">
+              <div>
+                <h2 class="wt-h2" id="credits">Credits with every plan</h2>
+                <p class="wt-lead">Use your credits on the help that matters most to you.</p>
+                <p class="signup-copy">
+                  When you choose a plan, you get credits each month to spend on whatever help you need: a consultation one month, a new plugin the next. If you need more, buy a top-up any
+                  time from your dashboard.
+                </p>
+              </div>
+              <div>
+                <h3 class="wt-h4">What to spend them on</h3>
+                <ul class="wt-ledger signup-spend">
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Consultations</span><span class="wt-ledger__detail">A 60-minute session with a written action plan for what to hand to AI next, priced per person attending</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Answers in Slack</span><span class="wt-ledger__detail">Quick questions, how-tos, and fixes walked through with you</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Connecting your tools</span><span class="wt-ledger__detail">Google Drive, Microsoft 365, and the other tools you already use</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Improving your plugins</span><span class="wt-ledger__detail">Fixes and changes to plugins you already have</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Training</span><span class="wt-ledger__detail">Sessions for you and your team, priced per person attending</span></li>
+                  <li class="wt-ledger__row"><span class="wt-ledger__item">Plugins built for you</span><span class="wt-ledger__detail">From a single new plugin to larger workflow automation</span></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="signup-rules">
+              <p><strong>How many you get</strong> Each plan includes a set number of credits a month per person, shown with each plan. On a team, everyone’s credits go into one shared balance.</p>
+              <p>
+                <strong>If you run out</strong> Buy a top-up any time. Until you do, new requests pause, and we still reply in Slack within 24 hours to let you know. Your marketplace and plugins
+                keep working.
+              </p>
+              <p>
+                <strong>How long they last</strong> Included credits last six months, so you can save toward a consultation. Credits you buy as a top-up last as long as your subscription
+                is active. We use your oldest included credits first.
+              </p>
+            </div>
+
+            <div class="wt-panel signup-action">
+              <div>
+                <h3 class="wt-h3">Tell us what work you want to make easier.</h3>
+                <p>We’ll scope it with you and quote it in credits before any work starts.</p>
+              </div>
+              <a class="wt-button wt-button--lg" href="../#contact">Scope a build</a>
+            </div>
+          </div>
         </div>
       </section>
 
       <!-- FAQ -->
-      <section class="faq" aria-labelledby="faq-title">
-        <h2 id="faq-title">Frequently asked questions</h2>
+      <section class="wt-section" aria-labelledby="faq-title">
+        <div class="wt-container wt-container--narrow wt-faq">
+          <div class="wt-section-head wt-section-head--center signup-faq-head">
+            <span class="wt-faq__mark" aria-hidden="true"></span>
+            <h2 class="wt-h2" id="faq-title">Frequently asked questions</h2>
+            <div class="wt-segmented signup-tabs" role="tablist" aria-label="Question topics" data-wt-tabs>
+              <button class="wt-segmented__option" role="tab" id="tab-faq-plans" aria-selected="true" aria-controls="faq-plans" type="button">Plans</button>
+              <button class="wt-segmented__option" role="tab" id="tab-faq-beta" aria-selected="false" aria-controls="faq-beta" type="button">Beta Program</button>
+              <button class="wt-segmented__option" role="tab" id="tab-faq-billing" aria-selected="false" aria-controls="faq-billing" type="button">Billing</button>
+            </div>
+          </div>
 
-        <div class="faq-group">
-          <h3>Plans</h3>
-          <details>
-            <summary>Which plan should I start with?</summary>
-            <p>New here? The Beta Program is the place to start. It’s our starting plan, for one person or a whole team, offered for a limited time to our first 30 clients.</p>
-            <p>
-              AI Advisory is for owners and teams who want AI taking routine work off their plates, with private guidance tied to their own work. Essential includes 300 credits a month per
-              person and shared training on common concepts. Select includes 1,000 credits and Signature 4,000, each a month per person, with training tailored to your workflows.
-            </p>
-          </details>
-          <details>
-            <summary>What happens in my first 30 days?</summary>
-            <p>
-              We set up your company’s own marketplace of AI plugins so it’s ready to use, with introductory lessons that show your company how to use it. In your first month we also pick a
-              ready-made plugin that suits your business and help you install it, so you have something working right away, and we help you choose the AI assistant that fits, so you don’t
-              need one in place to begin.
-            </p>
-          </details>
-          <details>
-            <summary>What does a consultation include?</summary>
-            <p>
-              Each consultation defines your next plugin and updates the roadmap for your company, and you get the action plan in writing afterwards. Your first one is free. After that, each
-              costs 800 credits for each person attending, and you decide month by month. Save your monthly credits toward one, or top up any time.
-            </p>
-          </details>
-          <details>
-            <summary>Will you build plugins for me?</summary>
-            <p>
-              Yes. Our team connects your tools, fixes your plugins, and builds new ones for you, priced in credits. Bigger builds get a written scope and a credit quote you agree to first,
-              and we keep working at no extra charge until the build does what its scope says.
-            </p>
-          </details>
-          <details>
-            <summary>Do I need a technical background?</summary>
-            <p>No. You can build your first plugin yourself, no technical background needed, and you can ask questions in Slack and get a response within 24 hours, paid from your credits.</p>
-          </details>
-        </div>
+          <div class="wt-tabpanel wt-faq__group" id="faq-plans" role="tabpanel" aria-labelledby="tab-faq-plans">
+            <h3 class="wt-h4 signup-faq-topic">Plans</h3>
+            <div class="wt-accordion">
+              <details>
+                <summary>Which plan should I start with?</summary>
+                <div class="wt-accordion__body">
+                  <p>New here? The Beta Program is the place to start. It’s our starting plan, for one person or a whole team, offered for a limited time to our first 30 clients.</p>
+                  <p>
+                    AI Advisory is for owners and teams who want AI taking routine work off their plates, with private guidance tied to their own work. Essential includes 300 credits a month per
+                    person and shared training on common concepts. Select includes 1,000 credits and Signature 4,000, each a month per person, with training tailored to your workflows.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>What happens in my first 30 days?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    We set up your company’s own marketplace of AI plugins so it’s ready to use, with introductory lessons that show your company how to use it. In your first month we also pick a
+                    ready-made plugin that suits your business and help you install it, so you have something working right away, and we help you choose the AI assistant that fits, so you don’t
+                    need one in place to begin.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>What does a consultation include?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    Each consultation defines your next plugin and updates the roadmap for your company, and you get the action plan in writing afterwards. Your first one is free. After that, each
+                    costs 800 credits for each person attending, and you decide month by month. Save your monthly credits toward one, or top up any time.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>Will you build plugins for me?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    Yes. Our team connects your tools, fixes your plugins, and builds new ones for you, priced in credits. Bigger builds get a written scope and a credit quote you agree to first,
+                    and we keep working at no extra charge until the build does what its scope says.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>Do I need a technical background?</summary>
+                <div class="wt-accordion__body">
+                  <p>No. You can build your first plugin yourself, no technical background needed, and you can ask questions in Slack and get a response within 24 hours, paid from your credits.</p>
+                </div>
+              </details>
+            </div>
+          </div>
 
-        <div class="faq-group">
-          <h3>Beta Program</h3>
-          <details>
-            <summary>What if my plugin isn’t working by month six?</summary>
-            <p>
-              If the plugin you’re building isn’t working by month six, and you’ve joined the check-ins and followed the steps in your action plan, we finish it for you at no extra charge,
-              and it uses none of your credits.
-            </p>
-          </details>
-          <details>
-            <summary>How do you measure my results?</summary>
-            <p>
-              We record how long your work takes before your plugin and after it, so you can see what changed. We may publish those results, without your name or your company’s name.
-            </p>
-          </details>
-          <details>
-            <summary>How will you judge the beta?</summary>
-            <p>
-              We’ve set ourselves a pass mark: within three months of joining, at least 15 of our first 30 beta clients, or half if fewer join, have a plugin they built themselves, rolled
-              out, and in use, and at least five of those had never built anything with AI before. The first results are due by 30 April 2027.
-            </p>
-          </details>
-          <details>
-            <summary>What is the term?</summary>
-            <p>
-              The beta is open to our first 30 clients, for a limited time, and runs for a minimum of 12 months. The full terms are in your beta agreement, which we walk you through before
-              you sign.
-            </p>
-          </details>
-        </div>
+          <div class="wt-tabpanel wt-faq__group" id="faq-beta" role="tabpanel" aria-labelledby="tab-faq-beta">
+            <h3 class="wt-h4 signup-faq-topic">Beta Program</h3>
+            <div class="wt-accordion">
+              <details>
+                <summary>What if my plugin isn’t working by month six?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    If the plugin you’re building isn’t working by month six, and you’ve joined the check-ins and followed the steps in your action plan, we finish it for you at no extra charge,
+                    and it uses none of your credits.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>How do you measure my results?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    We record how long your work takes before your plugin and after it, so you can see what changed. We may publish those results, without your name or your company’s name.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>How will you judge the beta?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    We’ve set ourselves a pass mark: within three months of joining, at least 15 of our first 30 beta clients, or half if fewer join, have a plugin they built themselves, rolled
+                    out, and in use, and at least five of those had never built anything with AI before. The first results are due by 30 April 2027.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>What is the term?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    The beta is open to our first 30 clients, for a limited time, and runs for a minimum of 12 months. The full terms are in your beta agreement, which we walk you through before
+                    you sign.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
 
-        <div class="faq-group">
-          <h3>Billing</h3>
-          <details>
-            <summary>How does pricing work for a team?</summary>
-            <p>
-              Prices are per person, starting from one. Every seat receives the rate for its size band, so the per-person rate falls as your group grows. Each person’s monthly credits go into
-              one shared balance for your team.
-            </p>
-          </details>
-          <details>
-            <summary>How does yearly billing work?</summary>
-            <p>Yearly billing costs 10 monthly payments, saving two months, and your credits still arrive every month. Your subscription renews at the selected billing interval.</p>
-          </details>
-          <details>
-            <summary>What isn’t included in the price?</summary>
-            <p>Third-party software fees, including your AI assistant subscription, are scoped separately.</p>
-          </details>
-        </div>
+          <div class="wt-tabpanel wt-faq__group" id="faq-billing" role="tabpanel" aria-labelledby="tab-faq-billing">
+            <h3 class="wt-h4 signup-faq-topic">Billing</h3>
+            <div class="wt-accordion">
+              <details>
+                <summary>How does pricing work for a team?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    Prices are per person, starting from one. Every seat receives the rate for its size band, so the per-person rate falls as your group grows. Each person’s monthly credits go into
+                    one shared balance for your team.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>How does yearly billing work?</summary>
+                <div class="wt-accordion__body">
+                  <p>Yearly billing costs 10 monthly payments, saving two months, and your credits still arrive every month. Your subscription renews at the selected billing interval.</p>
+                </div>
+              </details>
+              <details>
+                <summary>What isn’t included in the price?</summary>
+                <div class="wt-accordion__body">
+                  <p>Third-party software fees, including your AI assistant subscription, are scoped separately.</p>
+                </div>
+              </details>
+            </div>
+          </div>
 
-        <div class="faq-group" id="terms-title">
-          <h3>What we promise, and what’s yours</h3>
-          <p class="faq-note">These apply to every service. The full terms are in your agreement, and we’re glad to walk you through them before you sign.</p>
-          <details>
-            <summary>What do you guarantee?</summary>
-            <p>
-              On AI Advisory and Beta Program plans, within your first 30 days your marketplace is set up and ready to use, and a ready-made plugin matched to your business is installed. If
-              not, your next month is free. On builds we do for you, we keep working at no extra charge, and without using your credits, until the build does what its written scope says.
-            </p>
-          </details>
-          <details>
-            <summary>Can you connect the tools we already use?</summary>
-            <p>
-              We help you connect the tools you already use, such as Google Drive or Microsoft 365. That can take longer, depending on your accounts and approvals, so it isn’t part of the
-              30-day guarantee.
-            </p>
-          </details>
-          <details>
-            <summary>Who owns the plugins?</summary>
-            <p>Plugins your own people build with our guidance belong to you outright.</p>
-            <p>We keep the right to reuse the plugins we build, which is why you begin with ready-made plugins and not a blank page.</p>
-          </details>
-          <details>
-            <summary>What happens if I cancel?</summary>
-            <p>
-              Your marketplace keeps working as it is. Updates from WyrmTech stop, and you’re free to have someone else maintain it. The marketplace is licensed for use in your business, not
-              for resale.
-            </p>
-          </details>
-          <details>
-            <summary>What happens to my information?</summary>
-            <p>
-              Confidential information is never built into a plugin. A plugin only works with your information while it runs, and we check every plugin before reusing it anywhere else.
-            </p>
-          </details>
+          <div class="wt-faq__group" id="terms-title">
+            <h3 class="wt-h4">What we promise, and what’s yours</h3>
+            <p class="wt-note signup-faq-note">These apply to every service. The full terms are in your agreement, and we’re glad to walk you through them before you sign.</p>
+            <div class="wt-accordion">
+              <details>
+                <summary>What do you guarantee?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    On AI Advisory and Beta Program plans, within your first 30 days your marketplace is set up and ready to use, and a ready-made plugin matched to your business is installed. If
+                    not, your next month is free. On builds we do for you, we keep working at no extra charge, and without using your credits, until the build does what its written scope says.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>Can you connect the tools we already use?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    We help you connect the tools you already use, such as Google Drive or Microsoft 365. That can take longer, depending on your accounts and approvals, so it isn’t part of the
+                    30-day guarantee.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>Who owns the plugins?</summary>
+                <div class="wt-accordion__body">
+                  <p>Plugins your own people build with our guidance belong to you outright.</p>
+                  <p>We keep the right to reuse the plugins we build, which is why you begin with ready-made plugins and not a blank page.</p>
+                </div>
+              </details>
+              <details>
+                <summary>What happens if I cancel?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    Your marketplace keeps working as it is. Updates from WyrmTech stop, and you’re free to have someone else maintain it. The marketplace is licensed for use in your business, not
+                    for resale.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>What happens to my information?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    Confidential information is never built into a plugin. A plugin only works with your information while it runs, and we check every plugin before reusing it anywhere else.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
         </div>
       </section>
 
-      <aside class="signup-first-conversation" aria-labelledby="first-conversation-title">
-        <span class="signup-small-mark" aria-hidden="true">↗</span>
-        <div>
-          <h2 id="first-conversation-title">Start with the work you’d like to make easier.</h2>
-          <p>
-            Share the workflow, who does it today, and what a better result would look like. We’ll help you choose a plan and show you what your credits will cover. You don’t need a
-            technical background to begin.
-          </p>
-          <div class="closing-actions">
-            <a class="button" href="../#contact">Apply for the beta <span aria-hidden="true">↗</span></a>
-            <a class="signup-text-link" href="#plans">Choose an AI Advisory plan <span aria-hidden="true">↑</span></a>
+      <aside class="wt-section" aria-labelledby="first-conversation-title">
+        <div class="wt-container">
+          <div class="wt-panel wt-split signup-closing">
+            <h2 class="wt-h2" id="first-conversation-title">Start with the work you’d like to make easier.</h2>
+            <div class="signup-closing__body">
+              <p>
+                Share the workflow, who does it today, and what a better result would look like. We’ll help you choose a plan and show you what your credits will cover. You don’t need a
+                technical background to begin.
+              </p>
+              <div class="signup-actions">
+                <a class="wt-button wt-button--lg" href="../#contact">Apply for the beta</a>
+                <a class="wt-button wt-button--lg wt-button--secondary" href="#plans">Choose an AI Advisory plan</a>
+              </div>
+            </div>
           </div>
         </div>
       </aside>
     </main>
 
-    <footer class="footer wrap">
-      <span>WyrmTech · AI Concierge. At your service.</span>
-      <div class="footer-links"><a href="../">AI Concierge</a><a href="../../privacy/">Privacy</a></div>
+    <footer class="wt-footer">
+      <div class="wt-container wt-footer__inner">
+        <p>WyrmTech · AI Concierge. At your service.</p>
+        <nav class="wt-footer__links" aria-label="Footer"><a href="../">AI Concierge</a><a href="../../privacy/">Privacy</a></nav>
+      </div>
     </footer>
     <script>
+      /*
+        Tabs: components.js (deferred) handles clicks, arrow keys and the sliding highlight.
+        This script runs first. It hides the panels that aren't selected, opens the panel the address points to
+        (#credits, #credits-panel, #plans, #advisory, #beta), and keeps the address in step with the Plans/Credits tabs.
+        Without JavaScript the tabs stay hidden and every panel shows.
+      */
       {
-        const tabs = [...document.querySelectorAll('.pricing-tabs [role="tab"]')];
-        const panels = { plans: document.getElementById("plans"), credits: document.getElementById("credits-panel") };
-        const creditIds = ["credits", "credits-panel"];
         document.documentElement.classList.add("tabs-ready");
+        const tabFor = (panel) => document.querySelector('[role="tab"][aria-controls="' + panel.id + '"]');
+        const tabForTarget = (id) => {
+          const target = id && document.getElementById(id);
+          const panel = target && target.closest('[role="tabpanel"]');
+          return panel ? tabFor(panel) : null;
+        };
+        const pricingTabs = [document.getElementById("tab-plans"), document.getElementById("tab-credits")];
+        let following = false;
 
-        function show(name, focusTab) {
-          tabs.forEach((t) => {
-            const on = t.id === "tab-" + name;
-            t.setAttribute("aria-selected", on);
-            t.tabIndex = on ? 0 : -1;
-            if (on && focusTab) t.focus();
-          });
-          Object.entries(panels).forEach(([k, p]) => (p.hidden = k !== name));
+        const initial = tabForTarget(decodeURIComponent(location.hash.slice(1)));
+        if (initial) {
+          initial.closest('[role="tablist"]').querySelectorAll('[role="tab"]').forEach((t) => t.setAttribute("aria-selected", t === initial ? "true" : "false"));
         }
-        function fromHash() {
-          const id = location.hash.slice(1);
-          show(creditIds.includes(id) ? "credits" : "plans");
-        }
-        tabs.forEach((t, i) => {
-          t.addEventListener("click", (e) => {
-            e.preventDefault();
-            const name = t.id.replace("tab-", "");
-            show(name);
-            history.replaceState(null, "", name === "credits" ? "#credits" : "#plans");
-          });
-          t.addEventListener("keydown", (e) => {
-            if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-            const next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
-            show(next.id.replace("tab-", ""), true);
+        document.querySelectorAll('[role="tab"]').forEach((t) => {
+          const panel = document.getElementById(t.getAttribute("aria-controls"));
+          if (panel) panel.hidden = t.getAttribute("aria-selected") !== "true";
+        });
+
+        pricingTabs.forEach((t) => {
+          t.addEventListener("click", () => {
+            if (!following) history.replaceState(null, "", t.id === "tab-credits" ? "#credits" : "#plans");
           });
         });
-        window.addEventListener("hashchange", fromHash);
-        fromHash();
+        window.addEventListener("hashchange", () => {
+          const id = decodeURIComponent(location.hash.slice(1));
+          const tab = id ? tabForTarget(id) : pricingTabs[0];
+          if (!tab || tab.getAttribute("aria-selected") === "true") return;
+          following = true;
+          tab.click();
+          following = false;
+          const target = id && document.getElementById(id);
+          if (target) {
+            // A link jumps straight to its target, so the panel appears in place rather than sliding up.
+            document.getElementById(tab.getAttribute("aria-controls")).classList.remove("is-entering");
+            target.scrollIntoView();
+          }
+        });
       }
     </script>
   </body>

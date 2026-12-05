@@ -17,153 +17,149 @@
     <meta name="theme-color" content="#081421" />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <title>AI Concierge for Your Business | WyrmTech</title>
-    <link rel="stylesheet" href="styles.css?v=20261203-marketplace" />
-    <link rel="stylesheet" href="refresh.css?v=20261027-flow" />
+    <link rel="stylesheet" href="design-system/tokens.css?v=20261205-system" />
+    <link rel="stylesheet" href="design-system/components.css?v=20261205-system" />
+    <link rel="stylesheet" href="home.css?v=20261205-system" />
   </head>
-  <body class="main-page">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="header wrap">
-      <a class="brand" href="../index.html" aria-label="WyrmTech home"><img src="../world-dragon-simple.svg" alt="" width="53" height="30" />WyrmTech</a>
-      <nav class="nav" aria-label="Page navigation">
-        <a class="nav-detail" href="#possibilities">Everyday work</a>
-        <a class="nav-detail" href="#our-work">Our work</a>
-        <a class="nav-detail" href="#case-studies">Case studies</a>
-        <a class="nav-detail" href="sign-up/">Services &amp; pricing</a>
-        <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
-      </nav>
+  <body class="wt home-page">
+    <a class="wt-skip-link" href="#main">Skip to content</a>
+    <header class="wt-header">
+      <div class="wt-container wt-header__inner">
+        <div class="wt-lockup">
+          <a class="wt-brand" href="../index.html" aria-label="WyrmTech home"><img src="../world-dragon-simple.svg" alt="" width="40" height="22" /><span class="wt-brand__name">WyrmTech</span></a>
+          <span class="wt-lockup__product">AI Concierge</span>
+        </div>
+        <nav class="wt-nav" aria-label="Page navigation">
+          <a class="wt-nav__link" href="#possibilities">Everyday work</a>
+          <a class="wt-nav__link" href="#our-work">Our work</a>
+          <a class="wt-nav__link" href="#case-studies">Case studies</a>
+          <a class="wt-nav__link" href="sign-up/">Services &amp; pricing</a>
+          <a class="wt-button wt-button--sm" href="#contact">Get in touch</a>
+        </nav>
+      </div>
     </header>
     <main id="main">
-      <section class="hero wrap" aria-labelledby="page-title">
-        <div class="hero-intro">
-          <p class="hero-identity">WyrmTech AI Concierge</p>
-          <h1 id="page-title">Make AI useful<br />for your business.</h1>
-          <p class="hero-copy">Spend less time on the work you don’t want to do, and more on the work you do. A real team sets AI up for your business and guides your people. No technical background needed.</p>
-          <div class="hero-actions">
-            <a class="button" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
-            <a class="hero-secondary" href="sign-up/">Explore services &amp; pricing <span aria-hidden="true">↗</span></a>
-          </div>
-          <p class="hero-note">Start with the work you want to make easier.</p>
-        </div>
-        <div class="hero-brief" id="services" aria-label="The AI Concierge approach">
-          <p class="brief-heading">A practical path, shaped around you.</p>
-          <div class="brief-line"><strong>Understand</strong><span>We start with your business and the work that matters.</span></div>
-          <div class="brief-line"><strong>Choose</strong><span>Together, we pick the work to hand to AI first, and the AI assistant that fits.</span></div>
-          <div class="brief-line"><strong>Apply</strong><span>We set up your own marketplace of AI plugins within 30 days. Grow it with us, or have us build and maintain it.</span></div>
-          <p class="brief-signoff">Real people. Practical progress.</p>
-        </div>
-      </section>
-
-      <section class="possibilities" id="possibilities" aria-labelledby="possibilities-title">
-        <div class="wrap possibilities-inner">
-          <h2 id="possibilities-title">Start with everyday work.</h2>
-          <div class="examples">
-            <article class="example">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 3H5v18h14V8zm0 0v5h5M8 12h8M8 16h6" /></svg>
-              <div>
-                <h3>Get to a first draft faster.</h3>
-                <p>Turn your ideas and notes into proposals, presentations, or customer updates you can refine.</p>
-              </div>
-            </article>
-            <article class="example">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <circle cx="10.5" cy="10.5" r="6.5" />
-                <path d="m15.5 15.5 5 5M8 8h5M8 11h4" />
-              </svg>
-              <div>
-                <h3>Find the useful information.</h3>
-                <p>Pull key points from long documents and turn meeting notes into clear next steps.</p>
-              </div>
-            </article>
-            <article class="example">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 8a8 8 0 0 0-14-1M5 3v4h4M5 16a8 8 0 0 0 14 1m0 4v-4h-4" /></svg>
-              <div>
-                <h3>Lighten the routine work.</h3>
-                <p>Explore ways to simplify recurring reports, follow-ups, and everyday administration.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="work wrap" id="our-work" aria-labelledby="work-title">
-        <div class="work-heading">
-
-          <h2 id="work-title">What we’ve helped<br />make possible.</h2>
-          <p>Practical examples of how WyrmTech has put AI to work across finance, technology, and product planning.</p>
-        </div>
-        <article class="work-example" aria-labelledby="finance-example-title">
-          <p class="work-category">Finance</p>
-          <div class="work-copy">
-            <h3 id="finance-example-title">Less time on reports.<br />Faster answers about the business.</h3>
-            <p>We connected AI to QuickBooks Online to generate profit and loss reports, create invoices, and answer questions about financial accounts in everyday language.</p>
-          </div>
-          <div class="work-result" aria-label="Finance results from this work">
-            <div class="result-metric">
-              <p class="result-label">Profit and loss report generation</p>
-              <strong class="result-value">Under a minute</strong>
+      <section class="wt-section home-hero" aria-labelledby="page-title">
+        <div class="wt-container home-hero__inner">
+          <div class="home-hero__intro">
+            <h1 class="wt-display" id="page-title">Make AI useful<br />for your business.</h1>
+            <p class="wt-lead home-hero__lead">Spend less time on the work you don’t want to do, and more on the work you do. A real team sets AI up for your business and guides your people. No technical background needed.</p>
+            <div class="home-hero__actions">
+              <a class="wt-button wt-button--lg" href="#contact">Start a conversation</a>
+              <a class="wt-button wt-button--secondary wt-button--lg" href="sign-up/">Explore services &amp; pricing</a>
             </div>
-            <div class="result-metric">
-              <p class="result-label">Invoice creation</p>
-              <strong class="result-value">A couple of minutes</strong>
-              <p class="result-detail">Previously around half an hour.</p>
-            </div>
+            <p class="wt-caption">Start with the work you want to make easier.</p>
           </div>
-        </article>
-        <article class="work-example" aria-labelledby="cloud-example-title">
-          <p class="work-category">Technology</p>
-          <div class="work-copy">
-            <h3 id="cloud-example-title">Get finished applications<br />into the cloud sooner.</h3>
-            <p>
-              We streamlined infrastructure rollout so fully developed applications can be deployed to the cloud in less than an hour. This is the step that takes a completed application and makes it
-              available to use.
-            </p>
-          </div>
-          <div class="work-result" aria-label="Cloud deployment results from this work">
-            <p class="result-label">Cloud deployment time</p>
-            <strong class="result-value">Under an hour</strong>
-            <p class="result-detail">Previously more than a week.</p>
-          </div>
-        </article>
-        <article class="work-example" aria-labelledby="product-example-title">
-          <p class="work-category">Business &amp; product</p>
-          <div class="work-copy">
-            <h3 id="product-example-title">Turn a product vision<br />into a plan a team can build.</h3>
-            <p>
-              We used AI to shape product vision and strategy, turn them into functional requirements that describe what the product needs to do, and then define technical requirements for the
-              development team.
-            </p>
-          </div>
-          <div class="work-result">
-            <ol class="product-flow" aria-label="From product vision to development handoff">
-              <li>Product vision &amp; strategy</li>
-              <li>Functional requirements</li>
-              <li>Technical requirements</li>
-              <li>Development handoff</li>
+          <section class="wt-panel home-brief" id="services" aria-labelledby="brief-title">
+            <h2 class="wt-h4" id="brief-title">A practical path, shaped around you.</h2>
+            <ol class="wt-ledger home-brief__steps">
+              <li class="wt-ledger__row"><span class="wt-ledger__item">Understand</span><span class="wt-ledger__detail">We start with your business and the work that matters.</span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item">Choose</span><span class="wt-ledger__detail">Together, we pick the work to hand to AI first, and the AI assistant that fits.</span></li>
+              <li class="wt-ledger__row"><span class="wt-ledger__item">Apply</span><span class="wt-ledger__detail">We set up your own marketplace of AI plugins within 30 days. Grow it with us, or have us build and maintain it.</span></li>
             </ol>
-          </div>
-        </article>
+            <p class="wt-caption">Real people. Practical progress.</p>
+          </section>
+        </div>
       </section>
 
-      <section class="case-studies" id="case-studies" aria-labelledby="case-studies-title">
-        <!-- Keep existing links to the former engagement section working. -->
-        <div class="wrap" id="engagements">
-          <div class="case-section-top">
-            <div>
-
-              <h2 id="case-studies-title">Less busywork.<br />More room to grow.</h2>
-            </div>
-            <p class="case-section-intro">These examples reflect the kinds of AI solutions we’ve helped clients implement. See how similar approaches could help your business win more work, reach more customers, and free up time.</p>
+      <section class="wt-section--band home-everyday" id="possibilities" aria-labelledby="possibilities-title">
+        <div class="wt-container">
+          <h2 class="wt-h2" id="possibilities-title">Start with everyday work.</h2>
+          <div class="home-everyday__grid">
+            <article class="home-everyday__item">
+              <svg class="home-everyday__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 3H5v18h14V8zm0 0v5h5M8 12h8M8 16h6" /></svg>
+              <h3>Get to a first draft faster.</h3>
+              <p>Turn your ideas and notes into proposals, presentations, or customer updates you can refine.</p>
+            </article>
+            <article class="home-everyday__item">
+              <svg class="home-everyday__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5M8 8h5M8 11h4" /></svg>
+              <h3>Find the useful information.</h3>
+              <p>Pull key points from long documents and turn meeting notes into clear next steps.</p>
+            </article>
+            <article class="home-everyday__item">
+              <svg class="home-everyday__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 8a8 8 0 0 0-14-1M5 3v4h4M5 16a8 8 0 0 0 14 1m0 4v-4h-4" /></svg>
+              <h3>Lighten the routine work.</h3>
+              <p>Explore ways to simplify recurring reports, follow-ups, and everyday administration.</p>
+            </article>
           </div>
-          <p class="case-context">These five scenarios use illustrative business details and sample calculations rather than reproducing individual client projects or their results. Open an example and replace the sample assumptions with your own numbers.</p>
+        </div>
+      </section>
+
+      <section class="wt-section--band wt-scheme-paper home-work" id="our-work" aria-labelledby="work-title">
+        <div class="wt-container">
+          <div class="wt-section-head">
+            <h2 class="wt-h2" id="work-title">What we’ve helped<br />make possible.</h2>
+            <p class="wt-lead">Practical examples of how WyrmTech has put AI to work across finance, technology, and product planning.</p>
+          </div>
+          <div class="home-work__list">
+            <article class="home-work__item" aria-labelledby="finance-example-title">
+              <p class="home-work__category">Finance</p>
+              <div class="home-work__copy">
+                <h3 class="wt-h4" id="finance-example-title">Less time on reports.<br />Faster answers about the business.</h3>
+                <p>We connected AI to QuickBooks Online to generate profit and loss reports, create invoices, and answer questions about financial accounts in everyday language.</p>
+              </div>
+              <div class="home-work__results" aria-label="Finance results from this work">
+                <div class="home-result">
+                  <p class="home-result__label">Profit and loss report generation</p>
+                  <p class="home-result__value">Under a minute</p>
+                </div>
+                <div class="home-result">
+                  <p class="home-result__label">Invoice creation</p>
+                  <p class="home-result__value">A couple of minutes</p>
+                  <p class="home-result__detail">Previously around half an hour.</p>
+                </div>
+              </div>
+            </article>
+            <article class="home-work__item" aria-labelledby="cloud-example-title">
+              <p class="home-work__category">Technology</p>
+              <div class="home-work__copy">
+                <h3 class="wt-h4" id="cloud-example-title">Get finished applications<br />into the cloud sooner.</h3>
+                <p>We streamlined infrastructure rollout so fully developed applications can be deployed to the cloud in less than an hour. This is the step that takes a completed application and makes it available to use.</p>
+              </div>
+              <div class="home-work__results" aria-label="Cloud deployment results from this work">
+                <div class="home-result">
+                  <p class="home-result__label">Cloud deployment time</p>
+                  <p class="home-result__value">Under an hour</p>
+                  <p class="home-result__detail">Previously more than a week.</p>
+                </div>
+              </div>
+            </article>
+            <article class="home-work__item" aria-labelledby="product-example-title">
+              <p class="home-work__category">Business &amp; product</p>
+              <div class="home-work__copy">
+                <h3 class="wt-h4" id="product-example-title">Turn a product vision<br />into a plan a team can build.</h3>
+                <p>We used AI to shape product vision and strategy, turn them into functional requirements that describe what the product needs to do, and then define technical requirements for the development team.</p>
+              </div>
+              <div class="home-work__results">
+                <ol class="home-flow" aria-label="From product vision to development handoff">
+                  <li>Product vision &amp; strategy</li>
+                  <li>Functional requirements</li>
+                  <li>Technical requirements</li>
+                  <li>Development handoff</li>
+                </ol>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="wt-section home-cases" id="case-studies" aria-labelledby="case-studies-title">
+        <!-- Keep existing links to the former engagement section working. -->
+        <div class="wt-container" id="engagements">
+          <div class="case-section-top">
+            <h2 class="wt-h2" id="case-studies-title">Less busywork.<br />More room to grow.</h2>
+            <p class="wt-lead case-section-intro">These examples reflect the kinds of AI solutions we’ve helped clients implement. See how similar approaches could help your business win more work, reach more customers, and free up time.</p>
+          </div>
+          <p class="wt-note case-context">These five scenarios use illustrative business details and sample calculations rather than reproducing individual client projects or their results. Open an example and replace the sample assumptions with your own numbers.</p>
 
           <div class="case-list">
             <details class="case-study" id="lead-follow-up">
               <summary>
                 <div class="case-summary-grid">
                   <div class="case-heading-copy">
-                    <span class="case-category">Lead follow-up · Home services</span>
-                    <h3 class="case-title">Give every new lead a next step.</h3>
+                    <h3 class="wt-h4 case-title">Give every new lead a next step.</h3>
                     <span class="case-preview">For the contractor whose slow replies let ready-to-buy leads choose someone else.</span>
+                    <span class="case-category">Lead follow-up · Home services</span>
                   </div>
                   <div class="case-estimate"><span data-roi-preview-label>Illustrative added revenue</span>
                     <span class="case-estimate-amount"><strong data-roi-preview>$3,000</strong><span data-roi-preview-unit> / month</span></span>
@@ -198,10 +194,10 @@
                 <section class="case-roi" data-roi data-roi-model="conversion" data-unit="completed jobs" data-source-unit="inquiries" data-sale-unit="completed job" aria-labelledby="lead-follow-up-roi-title">
                   <div class="roi-heading">
                     <div>
-                      <p class="roi-kicker">Illustrative projection · USD</p>
                       <h4 id="lead-follow-up-roi-title">What could faster lead follow-up add to sales?</h4>
+                      <p class="wt-caption roi-kicker">Illustrative projection · USD</p>
                     </div>
-                    <button class="roi-reset" type="button" hidden>Reset example</button>
+                    <button class="wt-button wt-button--secondary wt-button--sm roi-reset" type="button" hidden>Reset example</button>
                   </div>
                   <p class="roi-intro">Model the sales impact if a higher share of inquiries becomes completed jobs. The sample rate change is illustrative, not a forecast.</p>
                   <div class="roi-layout">
@@ -210,24 +206,24 @@
                         <legend>1. Adjust the sales assumptions</legend>
                         <div class="roi-fields roi-fields-revenue">
                           <div>
-                            <label for="lead-follow-up-volume">Inquiries per month</label>
-                            <input id="lead-follow-up-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="80" inputmode="decimal" />
+                            <label class="wt-label" for="lead-follow-up-volume">Inquiries per month</label>
+                            <input class="wt-input" id="lead-follow-up-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="80" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="lead-follow-up-baseRate">Current inquiry-to-job rate (%)</label>
-                            <input id="lead-follow-up-baseRate" data-roi-input="baseRate" type="number" min="0" max="100" step="0.01" value="20" inputmode="decimal" />
+                            <label class="wt-label" for="lead-follow-up-baseRate">Current inquiry-to-job rate (%)</label>
+                            <input class="wt-input" id="lead-follow-up-baseRate" data-roi-input="baseRate" type="number" min="0" max="100" step="0.01" value="20" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="lead-follow-up-targetRate">Possible inquiry-to-job rate (%)</label>
-                            <input id="lead-follow-up-targetRate" data-roi-input="targetRate" type="number" min="0" max="100" step="0.01" value="25" inputmode="decimal" />
+                            <label class="wt-label" for="lead-follow-up-targetRate">Possible inquiry-to-job rate (%)</label>
+                            <input class="wt-input" id="lead-follow-up-targetRate" data-roi-input="targetRate" type="number" min="0" max="100" step="0.01" value="25" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="lead-follow-up-avgSale">Average revenue per completed job ($)</label>
-                            <input id="lead-follow-up-avgSale" data-roi-input="avgSale" type="number" min="0" max="1000000000" step="0.01" value="750" inputmode="decimal" />
+                            <label class="wt-label" for="lead-follow-up-avgSale">Average revenue per completed job ($)</label>
+                            <input class="wt-input" id="lead-follow-up-avgSale" data-roi-input="avgSale" type="number" min="0" max="1000000000" step="0.01" value="750" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="lead-follow-up-margin">Gross margin on added sales (%)</label>
-                            <input id="lead-follow-up-margin" data-roi-input="margin" type="number" min="0" max="100" step="0.01" value="30" inputmode="decimal" />
+                            <label class="wt-label" for="lead-follow-up-margin">Gross margin on added sales (%)</label>
+                            <input class="wt-input" id="lead-follow-up-margin" data-roi-input="margin" type="number" min="0" max="100" step="0.01" value="30" inputmode="decimal" />
                           </div>
                         </div>
                         <p class="roi-field-note">Use your actual conversion rates, sale value, and margin when available. Gross margin is the share of sales left after direct delivery costs.</p>
@@ -236,15 +232,15 @@
                         <legend>2. Add your expected costs</legend>
                         <div class="roi-fields">
                           <div>
-                            <label for="lead-follow-up-monthly-cost">Ongoing cost / month ($)</label>
-                            <input id="lead-follow-up-monthly-cost" data-roi-input="monthlyCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="lead-follow-up-cost-note" />
+                            <label class="wt-label" for="lead-follow-up-monthly-cost">Ongoing cost / month ($)</label>
+                            <input class="wt-input" id="lead-follow-up-monthly-cost" data-roi-input="monthlyCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="lead-follow-up-cost-note" />
                           </div>
                           <div>
-                            <label for="lead-follow-up-setup-cost">One-time setup cost ($)</label>
-                            <input id="lead-follow-up-setup-cost" data-roi-input="setupCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="lead-follow-up-cost-note" />
+                            <label class="wt-label" for="lead-follow-up-setup-cost">One-time setup cost ($)</label>
+                            <input class="wt-input" id="lead-follow-up-setup-cost" data-roi-input="setupCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="lead-follow-up-cost-note" />
                           </div>
                         </div>
-                        <p class="roi-field-note" id="lead-follow-up-cost-note">Include service, software, and other project costs. Enter 0 for a cost you do not expect. <a href="sign-up/">View service pricing ↗</a></p>
+                        <p class="roi-field-note" id="lead-follow-up-cost-note">Include service, software, and other project costs. Enter 0 for a cost you do not expect. <a class="wt-link" href="sign-up/">View service pricing</a></p>
                       </fieldset>
                     </div>
                     <div class="roi-results" aria-live="polite" aria-atomic="true">
@@ -272,9 +268,9 @@
               <summary>
                 <div class="case-summary-grid">
                   <div class="case-heading-copy">
-                    <span class="case-category">Proposals &amp; estimates · Professional services</span>
-                    <h3 class="case-title">Turn a good sales call into a proposal.</h3>
+                    <h3 class="wt-h4 case-title">Turn a good sales call into a proposal.</h3>
                     <span class="case-preview">For the small agency that loses warm prospects while proposals sit unfinished.</span>
+                    <span class="case-category">Proposals &amp; estimates · Professional services</span>
                   </div>
                   <div class="case-estimate"><span data-roi-preview-label>Illustrative added revenue</span>
                     <span class="case-estimate-amount"><strong data-roi-preview>$3,000</strong><span data-roi-preview-unit> / month</span></span>
@@ -310,10 +306,10 @@
                 <section class="case-roi" data-roi data-roi-model="conversion" data-unit="won projects" data-source-unit="proposals" data-sale-unit="won project" aria-labelledby="faster-proposals-roi-title">
                   <div class="roi-heading">
                     <div>
-                      <p class="roi-kicker">Illustrative projection · USD</p>
                       <h4 id="faster-proposals-roi-title">What could more accepted proposals add to sales?</h4>
+                      <p class="wt-caption roi-kicker">Illustrative projection · USD</p>
                     </div>
-                    <button class="roi-reset" type="button" hidden>Reset example</button>
+                    <button class="wt-button wt-button--secondary wt-button--sm roi-reset" type="button" hidden>Reset example</button>
                   </div>
                   <p class="roi-intro">Model the sales impact if timely, relevant proposals improve your win rate. The sample rate change is illustrative, not a forecast.</p>
                   <div class="roi-layout">
@@ -322,24 +318,24 @@
                         <legend>1. Adjust the sales assumptions</legend>
                         <div class="roi-fields roi-fields-revenue">
                           <div>
-                            <label for="faster-proposals-volume">Proposals sent per month</label>
-                            <input id="faster-proposals-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="12" inputmode="decimal" />
+                            <label class="wt-label" for="faster-proposals-volume">Proposals sent per month</label>
+                            <input class="wt-input" id="faster-proposals-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="12" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="faster-proposals-baseRate">Current proposal win rate (%)</label>
-                            <input id="faster-proposals-baseRate" data-roi-input="baseRate" type="number" min="0" max="100" step="0.01" value="20" inputmode="decimal" />
+                            <label class="wt-label" for="faster-proposals-baseRate">Current proposal win rate (%)</label>
+                            <input class="wt-input" id="faster-proposals-baseRate" data-roi-input="baseRate" type="number" min="0" max="100" step="0.01" value="20" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="faster-proposals-targetRate">Possible proposal win rate (%)</label>
-                            <input id="faster-proposals-targetRate" data-roi-input="targetRate" type="number" min="0" max="100" step="0.01" value="30" inputmode="decimal" />
+                            <label class="wt-label" for="faster-proposals-targetRate">Possible proposal win rate (%)</label>
+                            <input class="wt-input" id="faster-proposals-targetRate" data-roi-input="targetRate" type="number" min="0" max="100" step="0.01" value="30" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="faster-proposals-avgSale">Average revenue per won project ($)</label>
-                            <input id="faster-proposals-avgSale" data-roi-input="avgSale" type="number" min="0" max="1000000000" step="0.01" value="2500" inputmode="decimal" />
+                            <label class="wt-label" for="faster-proposals-avgSale">Average revenue per won project ($)</label>
+                            <input class="wt-input" id="faster-proposals-avgSale" data-roi-input="avgSale" type="number" min="0" max="1000000000" step="0.01" value="2500" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="faster-proposals-margin">Gross margin on added sales (%)</label>
-                            <input id="faster-proposals-margin" data-roi-input="margin" type="number" min="0" max="100" step="0.01" value="40" inputmode="decimal" />
+                            <label class="wt-label" for="faster-proposals-margin">Gross margin on added sales (%)</label>
+                            <input class="wt-input" id="faster-proposals-margin" data-roi-input="margin" type="number" min="0" max="100" step="0.01" value="40" inputmode="decimal" />
                           </div>
                         </div>
                         <p class="roi-field-note">Use your actual conversion rates, sale value, and margin when available. Gross margin is the share of sales left after direct delivery costs.</p>
@@ -348,15 +344,15 @@
                         <legend>2. Add your expected costs</legend>
                         <div class="roi-fields">
                           <div>
-                            <label for="faster-proposals-monthly-cost">Ongoing cost / month ($)</label>
-                            <input id="faster-proposals-monthly-cost" data-roi-input="monthlyCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="faster-proposals-cost-note" />
+                            <label class="wt-label" for="faster-proposals-monthly-cost">Ongoing cost / month ($)</label>
+                            <input class="wt-input" id="faster-proposals-monthly-cost" data-roi-input="monthlyCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="faster-proposals-cost-note" />
                           </div>
                           <div>
-                            <label for="faster-proposals-setup-cost">One-time setup cost ($)</label>
-                            <input id="faster-proposals-setup-cost" data-roi-input="setupCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="faster-proposals-cost-note" />
+                            <label class="wt-label" for="faster-proposals-setup-cost">One-time setup cost ($)</label>
+                            <input class="wt-input" id="faster-proposals-setup-cost" data-roi-input="setupCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="faster-proposals-cost-note" />
                           </div>
                         </div>
-                        <p class="roi-field-note" id="faster-proposals-cost-note">Include service, software, and other project costs. Enter 0 for a cost you do not expect. <a href="sign-up/">View service pricing ↗</a></p>
+                        <p class="roi-field-note" id="faster-proposals-cost-note">Include service, software, and other project costs. Enter 0 for a cost you do not expect. <a class="wt-link" href="sign-up/">View service pricing</a></p>
                       </fieldset>
                     </div>
                     <div class="roi-results" aria-live="polite" aria-atomic="true">
@@ -384,9 +380,9 @@
               <summary>
                 <div class="case-summary-grid">
                   <div class="case-heading-copy">
-                    <span class="case-category">Customer support · Retail &amp; online shops</span>
-                    <h3 class="case-title">Answer the repeat questions. Focus on the exceptions.</h3>
+                    <h3 class="wt-h4 case-title">Answer the repeat questions. Focus on the exceptions.</h3>
                     <span class="case-preview">For the shop where the same product and returns questions interrupt the day.</span>
+                    <span class="case-category">Customer support · Retail &amp; online shops</span>
                   </div>
                   <div class="case-estimate"><span data-roi-preview-label>Projected time value</span>
                     <span class="case-estimate-amount"><strong data-roi-preview>$400</strong><span data-roi-preview-unit> / month</span></span>
@@ -421,10 +417,10 @@
                 <section class="case-roi" data-roi data-unit="questions" aria-labelledby="customer-support-roi-title">
                   <div class="roi-heading">
                     <div>
-                      <p class="roi-kicker">Illustrative projection · USD</p>
                       <h4 id="customer-support-roi-title">What could this be worth to you?</h4>
+                      <p class="wt-caption roi-kicker">Illustrative projection · USD</p>
                     </div>
-                    <button class="roi-reset" type="button" hidden>Reset example</button>
+                    <button class="wt-button wt-button--secondary wt-button--sm roi-reset" type="button" hidden>Reset example</button>
                   </div>
                   <p class="roi-intro">These sample assumptions are a starting point. Use time saved after reviewing and correcting AI’s work.</p>
                   <div class="roi-layout">
@@ -433,16 +429,16 @@
                         <legend>1. Adjust the time savings</legend>
                         <div class="roi-fields roi-fields-three">
                           <div>
-                            <label for="customer-support-volume">Questions per month</label>
-                            <input id="customer-support-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="200" inputmode="numeric" />
+                            <label class="wt-label" for="customer-support-volume">Questions per month</label>
+                            <input class="wt-input" id="customer-support-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="200" inputmode="numeric" />
                           </div>
                           <div>
-                            <label for="customer-support-minutes">Minutes saved per question</label>
-                            <input id="customer-support-minutes" data-roi-input="minutes" type="number" min="0" max="1440" step="0.1" value="4" inputmode="decimal" />
+                            <label class="wt-label" for="customer-support-minutes">Minutes saved per question</label>
+                            <input class="wt-input" id="customer-support-minutes" data-roi-input="minutes" type="number" min="0" max="1440" step="0.1" value="4" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="customer-support-rate">Value of one hour ($)</label>
-                            <input id="customer-support-rate" data-roi-input="rate" type="number" min="0" max="100000" step="0.01" value="30" inputmode="decimal" />
+                            <label class="wt-label" for="customer-support-rate">Value of one hour ($)</label>
+                            <input class="wt-input" id="customer-support-rate" data-roi-input="rate" type="number" min="0" max="100000" step="0.01" value="30" inputmode="decimal" />
                           </div>
                         </div>
                         <p class="roi-field-note">Use the value of the owner’s time or the employee’s total hourly cost.</p>
@@ -451,8 +447,8 @@
                         <legend>2. Add your expected costs</legend>
                         <div class="roi-fields">
                           <div>
-                            <label for="customer-support-monthly-cost">Ongoing cost / month ($)</label>
-                            <input
+                            <label class="wt-label" for="customer-support-monthly-cost">Ongoing cost / month ($)</label>
+                            <input class="wt-input"
                               id="customer-support-monthly-cost"
                               data-roi-input="monthlyCost"
                               type="number"
@@ -465,8 +461,8 @@
                             />
                           </div>
                           <div>
-                            <label for="customer-support-setup-cost">One-time setup cost ($)</label>
-                            <input
+                            <label class="wt-label" for="customer-support-setup-cost">One-time setup cost ($)</label>
+                            <input class="wt-input"
                               id="customer-support-setup-cost"
                               data-roi-input="setupCost"
                               type="number"
@@ -480,7 +476,7 @@
                           </div>
                         </div>
                         <p class="roi-field-note" id="customer-support-cost-note">
-                          Include service and software fees, maintenance, and setup or training time. Enter 0 for a cost you do not expect. <a href="sign-up/">View service pricing ↗</a>
+                          Include service and software fees, maintenance, and setup or training time. Enter 0 for a cost you do not expect. <a class="wt-link" href="sign-up/">View service pricing</a>
                         </p>
                       </fieldset>
                     </div>
@@ -523,9 +519,9 @@
               <summary>
                 <div class="case-summary-grid">
                   <div class="case-heading-copy">
-                    <span class="case-category">Marketing · Local businesses</span>
-                    <h3 class="case-title">Turn useful content into new customer inquiries.</h3>
+                    <h3 class="wt-h4 case-title">Turn useful content into new customer inquiries.</h3>
                     <span class="case-preview">For the local business that wants a steadier flow of new customers.</span>
+                    <span class="case-category">Marketing · Local businesses</span>
                   </div>
                   <div class="case-estimate"><span data-roi-preview-label>Illustrative added revenue</span>
                     <span class="case-estimate-amount"><strong data-roi-preview>$1,500</strong><span data-roi-preview-unit> / month</span></span>
@@ -560,10 +556,10 @@
                 <section class="case-roi" data-roi data-roi-model="new-leads" data-unit="customers" aria-labelledby="consistent-marketing-roi-title">
                   <div class="roi-heading">
                     <div>
-                      <p class="roi-kicker">Illustrative projection · USD</p>
                       <h4 id="consistent-marketing-roi-title">What could more qualified inquiries add to sales?</h4>
+                      <p class="wt-caption roi-kicker">Illustrative projection · USD</p>
                     </div>
-                    <button class="roi-reset" type="button" hidden>Reset example</button>
+                    <button class="wt-button wt-button--secondary wt-button--sm roi-reset" type="button" hidden>Reset example</button>
                   </div>
                   <p class="roi-intro">Model the sales impact of qualified inquiries your new marketing actually generates. The sample volume is illustrative, not a forecast.</p>
                   <div class="roi-layout">
@@ -572,20 +568,20 @@
                         <legend>1. Adjust the sales assumptions</legend>
                         <div class="roi-fields roi-fields-revenue">
                           <div>
-                            <label for="consistent-marketing-volume">Additional qualified inquiries per month</label>
-                            <input id="consistent-marketing-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="20" inputmode="decimal" />
+                            <label class="wt-label" for="consistent-marketing-volume">Additional qualified inquiries per month</label>
+                            <input class="wt-input" id="consistent-marketing-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="20" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="consistent-marketing-closeRate">Inquiry-to-sale rate (%)</label>
-                            <input id="consistent-marketing-closeRate" data-roi-input="closeRate" type="number" min="0" max="100" step="0.01" value="25" inputmode="decimal" />
+                            <label class="wt-label" for="consistent-marketing-closeRate">Inquiry-to-sale rate (%)</label>
+                            <input class="wt-input" id="consistent-marketing-closeRate" data-roi-input="closeRate" type="number" min="0" max="100" step="0.01" value="25" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="consistent-marketing-avgSale">Average first-sale revenue ($)</label>
-                            <input id="consistent-marketing-avgSale" data-roi-input="avgSale" type="number" min="0" max="1000000000" step="0.01" value="300" inputmode="decimal" />
+                            <label class="wt-label" for="consistent-marketing-avgSale">Average first-sale revenue ($)</label>
+                            <input class="wt-input" id="consistent-marketing-avgSale" data-roi-input="avgSale" type="number" min="0" max="1000000000" step="0.01" value="300" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="consistent-marketing-margin">Gross margin on added sales (%)</label>
-                            <input id="consistent-marketing-margin" data-roi-input="margin" type="number" min="0" max="100" step="0.01" value="45" inputmode="decimal" />
+                            <label class="wt-label" for="consistent-marketing-margin">Gross margin on added sales (%)</label>
+                            <input class="wt-input" id="consistent-marketing-margin" data-roi-input="margin" type="number" min="0" max="100" step="0.01" value="45" inputmode="decimal" />
                           </div>
                         </div>
                         <p class="roi-field-note">Use your actual conversion rates, sale value, and margin when available. Gross margin is the share of sales left after direct delivery costs.</p>
@@ -594,15 +590,15 @@
                         <legend>2. Add your expected costs</legend>
                         <div class="roi-fields">
                           <div>
-                            <label for="consistent-marketing-monthly-cost">Ongoing cost / month ($)</label>
-                            <input id="consistent-marketing-monthly-cost" data-roi-input="monthlyCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="consistent-marketing-cost-note" />
+                            <label class="wt-label" for="consistent-marketing-monthly-cost">Ongoing cost / month ($)</label>
+                            <input class="wt-input" id="consistent-marketing-monthly-cost" data-roi-input="monthlyCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="consistent-marketing-cost-note" />
                           </div>
                           <div>
-                            <label for="consistent-marketing-setup-cost">One-time setup cost ($)</label>
-                            <input id="consistent-marketing-setup-cost" data-roi-input="setupCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="consistent-marketing-cost-note" />
+                            <label class="wt-label" for="consistent-marketing-setup-cost">One-time setup cost ($)</label>
+                            <input class="wt-input" id="consistent-marketing-setup-cost" data-roi-input="setupCost" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter your estimate" inputmode="decimal" aria-describedby="consistent-marketing-cost-note" />
                           </div>
                         </div>
-                        <p class="roi-field-note" id="consistent-marketing-cost-note">Include service, software, and other project costs. Enter 0 for a cost you do not expect. <a href="sign-up/">View service pricing ↗</a></p>
+                        <p class="roi-field-note" id="consistent-marketing-cost-note">Include service, software, and other project costs. Enter 0 for a cost you do not expect. <a class="wt-link" href="sign-up/">View service pricing</a></p>
                       </fieldset>
                     </div>
                     <div class="roi-results" aria-live="polite" aria-atomic="true">
@@ -630,9 +626,9 @@
               <summary>
                 <div class="case-summary-grid">
                   <div class="case-heading-copy">
-                    <span class="case-category">Reporting &amp; operations · Growing teams</span>
-                    <h3 class="case-title">Start the week with a clear picture of the business.</h3>
+                    <h3 class="wt-h4 case-title">Start the week with a clear picture of the business.</h3>
                     <span class="case-preview">For the owner piecing together sales, bookings, and unpaid invoices by hand.</span>
+                    <span class="case-category">Reporting &amp; operations · Growing teams</span>
                   </div>
                   <div class="case-estimate"><span data-roi-preview-label>Projected time value</span>
                     <span class="case-estimate-amount"><strong data-roi-preview>$360</strong><span data-roi-preview-unit> / month</span></span>
@@ -667,10 +663,10 @@
                 <section class="case-roi" data-roi data-unit="reviews" aria-labelledby="weekly-business-review-roi-title">
                   <div class="roi-heading">
                     <div>
-                      <p class="roi-kicker">Illustrative projection · USD</p>
                       <h4 id="weekly-business-review-roi-title">What could this be worth to you?</h4>
+                      <p class="wt-caption roi-kicker">Illustrative projection · USD</p>
                     </div>
-                    <button class="roi-reset" type="button" hidden>Reset example</button>
+                    <button class="wt-button wt-button--secondary wt-button--sm roi-reset" type="button" hidden>Reset example</button>
                   </div>
                   <p class="roi-intro">These sample assumptions are a starting point. Use time saved after reviewing and correcting AI’s work.</p>
                   <div class="roi-layout">
@@ -679,16 +675,16 @@
                         <legend>1. Adjust the time savings</legend>
                         <div class="roi-fields roi-fields-three">
                           <div>
-                            <label for="weekly-business-review-volume">Reviews per month</label>
-                            <input id="weekly-business-review-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="4" inputmode="numeric" />
+                            <label class="wt-label" for="weekly-business-review-volume">Reviews per month</label>
+                            <input class="wt-input" id="weekly-business-review-volume" data-roi-input="volume" type="number" min="0" max="1000000" step="1" value="4" inputmode="numeric" />
                           </div>
                           <div>
-                            <label for="weekly-business-review-minutes">Minutes saved per review</label>
-                            <input id="weekly-business-review-minutes" data-roi-input="minutes" type="number" min="0" max="1440" step="0.1" value="90" inputmode="decimal" />
+                            <label class="wt-label" for="weekly-business-review-minutes">Minutes saved per review</label>
+                            <input class="wt-input" id="weekly-business-review-minutes" data-roi-input="minutes" type="number" min="0" max="1440" step="0.1" value="90" inputmode="decimal" />
                           </div>
                           <div>
-                            <label for="weekly-business-review-rate">Value of one hour ($)</label>
-                            <input id="weekly-business-review-rate" data-roi-input="rate" type="number" min="0" max="100000" step="0.01" value="60" inputmode="decimal" />
+                            <label class="wt-label" for="weekly-business-review-rate">Value of one hour ($)</label>
+                            <input class="wt-input" id="weekly-business-review-rate" data-roi-input="rate" type="number" min="0" max="100000" step="0.01" value="60" inputmode="decimal" />
                           </div>
                         </div>
                         <p class="roi-field-note">Use the value of the owner’s time or the employee’s total hourly cost.</p>
@@ -697,8 +693,8 @@
                         <legend>2. Add your expected costs</legend>
                         <div class="roi-fields">
                           <div>
-                            <label for="weekly-business-review-monthly-cost">Ongoing cost / month ($)</label>
-                            <input
+                            <label class="wt-label" for="weekly-business-review-monthly-cost">Ongoing cost / month ($)</label>
+                            <input class="wt-input"
                               id="weekly-business-review-monthly-cost"
                               data-roi-input="monthlyCost"
                               type="number"
@@ -711,8 +707,8 @@
                             />
                           </div>
                           <div>
-                            <label for="weekly-business-review-setup-cost">One-time setup cost ($)</label>
-                            <input
+                            <label class="wt-label" for="weekly-business-review-setup-cost">One-time setup cost ($)</label>
+                            <input class="wt-input"
                               id="weekly-business-review-setup-cost"
                               data-roi-input="setupCost"
                               type="number"
@@ -726,7 +722,7 @@
                           </div>
                         </div>
                         <p class="roi-field-note" id="weekly-business-review-cost-note">
-                          Include service and software fees, maintenance, and setup or training time. Enter 0 for a cost you do not expect. <a href="sign-up/">View service pricing ↗</a>
+                          Include service and software fees, maintenance, and setup or training time. Enter 0 for a cost you do not expect. <a class="wt-link" href="sign-up/">View service pricing</a>
                         </p>
                       </fieldset>
                     </div>
@@ -767,77 +763,80 @@
           </div>
 
           <div class="case-next">
-            <div>
-              <h3>See a familiar problem?</h3>
+            <div class="case-next__copy">
+              <h3 class="wt-h3">See a familiar problem?</h3>
               <p>Bring us one task that takes too much of your week. We’ll help you find a practical place to start.</p>
             </div>
             <div class="case-next-actions">
-              <a class="button" href="#contact">Talk about your business <span aria-hidden="true">↗</span></a>
-              <a class="case-plans-link" href="sign-up/">View services &amp; pricing <span aria-hidden="true">↗</span></a>
+              <a class="wt-button wt-button--lg" href="#contact">Talk about your business</a>
+              <a class="wt-button wt-button--secondary wt-button--lg" href="sign-up/">View services &amp; pricing</a>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="adviser wrap" aria-labelledby="adviser-title">
-        <div>
-
-          <h2 id="adviser-title">People you can turn to.<br />Advice you can act on.</h2>
-        </div>
-        <p class="adviser-copy">
-          <strong>WyrmTech</strong> brings technology leadership experience across financial services and major media brands. We use the approach we teach: we run our own marketplace of AI plugins,
-          and we help you build one for your company, starting from ready-made plugins. We explain recommendations in plain language and help you weigh the expected value against the effort. You’ll
-          know what we recommend, why it matters, who will do the work, and what happens next. What your team builds is yours, and your marketplace keeps working if you ever leave.
-          <a href="sign-up/#terms-title">See what we promise, and what’s yours</a>.
-        </p>
-      </section>
-
-      <section class="contact wrap" aria-labelledby="contact">
-        <div class="contact-copy">
-
-          <h2 id="contact">Tell us what work you’d<br />like to make easier.</h2>
-          <p>
-            Share a challenge, an idea, or a process you want to improve. We’ll help you decide whether to have us guide you and your team or build it for you at one fixed price, with a maintenance
-            plan quoted before the build begins.
+      <section class="wt-section home-adviser" aria-labelledby="adviser-title">
+        <div class="wt-container wt-split home-split">
+          <h2 class="wt-h2" id="adviser-title">People you can turn to.<br />Advice you can act on.</h2>
+          <p class="home-adviser__copy">
+            <strong>WyrmTech</strong> brings technology leadership experience across financial services and major media brands. We use the approach we teach: we run our own marketplace of AI plugins,
+            and we help you build one for your company, starting from ready-made plugins. We explain recommendations in plain language and help you weigh the expected value against the effort. You’ll
+            know what we recommend, why it matters, who will do the work, and what happens next. What your team builds is yours, and your marketplace keeps working if you ever leave.
+            <a class="wt-link" href="sign-up/#terms-title">See what we promise, and what’s yours</a>.
           </p>
         </div>
-        <!-- FormSubmit emails sales@wyrmtech.com a one-time activation link after the first submission. -->
-        <form class="inquiry-form" id="inquiry-form" action="https://formsubmit.co/e24a814747aa52b7752536669e5e0fb4" method="post" aria-labelledby="contact">
-          <input type="hidden" name="_subject" value="WyrmTech AI Concierge — information request" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" id="inquiry-next" name="_next" value="https://wyrmtech.com/ai/thank-you/" />
-          <div class="form-fields">
-            <div class="form-field"><label for="inquiry-name">Your name</label><input id="inquiry-name" name="name" autocomplete="name" maxlength="120" required /></div>
-            <div class="form-field"><label for="inquiry-email">Email address</label><input id="inquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required /></div>
-            <div class="form-field form-field-wide">
-              <label for="inquiry-team-size">How many people on your team are interested in doing more with AI?</label>
-              <select id="inquiry-team-size" name="team_size">
-                <option value="1">1</option>
-                <option value="2-5">2 - 5</option>
-                <option value="6-10">6 - 10</option>
-                <option value="10+">10+</option>
-              </select>
-            </div>
-            <div class="form-field form-field-wide">
-              <label for="inquiry-comments">Anything else you’d like to share? (optional)</label
-              ><textarea
-                id="inquiry-comments"
-                name="comments"
-                rows="4"
-                placeholder="What would you like to make easier? Tell us a little about your business, an idea you have, or a question you’re working through."
-              ></textarea>
-            </div>
+      </section>
+
+      <section class="wt-section home-contact" aria-labelledby="contact">
+        <div class="wt-container wt-split home-split">
+          <div class="home-contact__copy">
+            <h2 class="wt-h2" id="contact">Tell us what work you’d<br />like to make easier.</h2>
+            <p class="wt-lead">
+              Share a challenge, an idea, or a process you want to improve. We’ll help you decide whether to have us guide you and your team or build it for you at one fixed price, with a maintenance
+              plan quoted before the build begins.
+            </p>
           </div>
-          <button class="button" id="inquiry-submit" type="submit" disabled>Send me more information</button>
-          <p class="form-note">We’ll use your details to respond to your inquiry. <a href="../privacy/">Privacy policy</a></p>
-          <p class="form-status" id="inquiry-status" role="status" hidden></p>
-          <noscript><p class="form-status">Please enable JavaScript to send your inquiry.</p></noscript>
-        </form>
+          <!-- FormSubmit emails sales@wyrmtech.com a one-time activation link after the first submission. -->
+          <form class="wt-panel home-form" id="inquiry-form" action="https://formsubmit.co/e24a814747aa52b7752536669e5e0fb4" method="post" aria-labelledby="contact">
+            <input type="hidden" name="_subject" value="WyrmTech AI Concierge — information request" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" id="inquiry-next" name="_next" value="https://wyrmtech.com/ai/thank-you/" />
+            <div class="home-form__fields">
+              <div class="wt-field"><label class="wt-label" for="inquiry-name">Your name</label><input class="wt-input" id="inquiry-name" name="name" autocomplete="name" maxlength="120" required /></div>
+              <div class="wt-field"><label class="wt-label" for="inquiry-email">Email address</label><input class="wt-input" id="inquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required /></div>
+              <div class="wt-field home-form__wide">
+                <label class="wt-label" for="inquiry-team-size">How many people on your team are interested in doing more with AI?</label>
+                <select class="wt-input" id="inquiry-team-size" name="team_size">
+                  <option value="1">1</option>
+                  <option value="2-5">2 - 5</option>
+                  <option value="6-10">6 - 10</option>
+                  <option value="10+">10+</option>
+                </select>
+              </div>
+              <div class="wt-field home-form__wide">
+                <label class="wt-label" for="inquiry-comments">Anything else you’d like to share? (optional)</label
+                ><textarea
+                  class="wt-input"
+                  id="inquiry-comments"
+                  name="comments"
+                  rows="4"
+                  placeholder="What would you like to make easier? Tell us a little about your business, an idea you have, or a question you’re working through."
+                ></textarea>
+              </div>
+            </div>
+            <button class="wt-button wt-button--lg" id="inquiry-submit" type="submit" disabled>Send me more information</button>
+            <p class="wt-caption">We’ll use your details to respond to your inquiry. <a class="wt-link" href="../privacy/">Privacy policy</a></p>
+            <p class="home-form__status" id="inquiry-status" role="status" hidden></p>
+            <noscript><p class="home-form__status">Please enable JavaScript to send your inquiry.</p></noscript>
+          </form>
+        </div>
       </section>
     </main>
-    <footer class="footer wrap">
-      <span>WyrmTech · AI Concierge. At your service.</span>
-      <div class="footer-links"><a href="../index.html">Home</a><a href="join-the-team/">Join the team</a><a href="../privacy/">Privacy</a></div>
+    <footer class="wt-footer">
+      <div class="wt-container wt-footer__inner">
+        <p>WyrmTech · AI Concierge. At your service.</p>
+        <nav class="wt-footer__links" aria-label="Footer"><a href="../index.html">Home</a><a href="join-the-team/">Join the team</a><a href="../privacy/">Privacy</a></nav>
+      </div>
     </footer>
     <script src="contact.js" defer></script>
     <script src="case-studies.js?v=20261027-summary-estimates" defer></script>

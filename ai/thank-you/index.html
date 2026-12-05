@@ -16,20 +16,32 @@
     <meta name="description" content="Thank you for contacting WyrmTech AI Concierge about our services for your business." />
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
     <title>Thank You | WyrmTech AI Concierge</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="../refresh.css?v=20261027-brief" />
+    <link rel="stylesheet" href="../design-system/tokens.css?v=20261205-system" />
+    <link rel="stylesheet" href="../design-system/components.css?v=20261205-system" />
+    <link rel="stylesheet" href="../thank-you/styles.css?v=20261205-system" />
   </head>
-  <body class="confirm-page">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="header wrap"><a class="brand" href="../../index.html" aria-label="WyrmTech home"><img src="../../world-dragon-simple.svg" alt="" width="53" height="30" />WyrmTech</a></header>
-    <main id="main">
-      <div class="confirmation-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6" /></svg></div>
-      <p class="eyebrow">Inquiry received</p>
-      <h1>Thanks for<span>reaching out.</span></h1>
-      <p class="intro">We’ve received your inquiry. Thanks for sharing what you’d like to make easier in your business.</p>
-      <section class="next-step" aria-labelledby="next-title"><h2 id="next-title">What happens next</h2><p>Our team will review what you sent and reach out by email soon to schedule an opportunity review. We’ll use that conversation to understand your priorities and explore where AI could help.</p></section>
-      <a class="button" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 12H5m6-6-6 6 6 6" /></svg>Back to AI Concierge</a>
+  <body class="wt confirm-page">
+    <a class="wt-skip-link" href="#main">Skip to content</a>
+    <header class="wt-header">
+      <div class="wt-container wt-header__inner">
+        <div class="wt-lockup">
+          <a class="wt-brand" href="../../index.html" aria-label="WyrmTech home"><img src="../../world-dragon-simple.svg" alt="" width="40" height="22" /><span class="wt-brand__name">WyrmTech</span></a>
+          <a class="wt-lockup__product" href="../">AI Concierge</a>
+        </div>
+      </div>
+    </header>
+    <main class="confirm" id="main">
+      <p class="confirm__status"><svg class="wt-icon" aria-hidden="true"><use href="../design-system/icons.svg#wt-check" /></svg><span>Inquiry received</span></p>
+      <h1 class="wt-display confirm__title">Thanks for<span>reaching out.</span></h1>
+      <p class="wt-lead confirm__intro">We’ve received your inquiry. Thanks for sharing what you’d like to make easier in your business.</p>
+      <section class="confirm__next" aria-labelledby="next-title"><h2 id="next-title">What happens next</h2><p>Our team will review what you sent and reach out by email soon to schedule an opportunity review. We’ll use that conversation to understand your priorities and explore where AI could help.</p></section>
+      <a class="wt-button wt-button--lg" href="../"><svg class="wt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5m6-6 -6 6 6 6" /></svg>Back to AI Concierge</a>
     </main>
-    <footer class="footer wrap"><span>WyrmTech · AI Concierge. At your service.</span><div class="footer-links"><a href="../../index.html">Home</a><a href="../../privacy/">Privacy</a></div></footer>
+    <footer class="wt-footer">
+      <div class="wt-container wt-footer__inner">
+        <p>WyrmTech · AI Concierge. At your service.</p>
+        <nav class="wt-footer__links" aria-label="Footer"><a href="../../index.html">Home</a><a href="../../privacy/">Privacy</a></nav>
+      </div>
+    </footer>
   </body>
 </html>
