@@ -1,0 +1,80 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "ai/sign-up/index.html"
+        ],
+        "createdAt": "2026-12-05T00:56:17.623Z",
+        "reason": "Claude, from rendered screenshots: h1 renders 72px and section h2s 48-52px against 15-18px body (over 4x), so the hierarchy is not flat; the static scan likely misses the clamp() sizes in sign-up/styles.css and refresh.css"
+      },
+      {
+        "rule": "em-dash-overuse",
+        "value": "*",
+        "files": [
+          "ai/design-system/index.html"
+        ],
+        "createdAt": "2026-12-05T01:34:43.513Z",
+        "reason": "Claude, from the source: the page contains no em dashes; the 59 matches are CSS custom property names such as --wt-surface-2 printed inside <code> as documentation"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "ai/design-system/index.html"
+        ],
+        "createdAt": "2026-12-05T01:35:52.003Z",
+        "reason": "Claude, from the rendered scan and screenshots: impeccable detect on the served page reports no cramped-padding, and the flagged accordion, type rows, ds-block and paper band render with 24px or larger padding from components.css and specimen.css; only the static file scan reports them"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "ai/index.html"
+        ],
+        "createdAt": "2026-12-05T01:54:20.135Z",
+        "reason": "Agent: static scan cannot see home.css/components.css padding (bands inset by .wt-container gutters; ledger rows are hairline rules with padding-block). Rendered scan of /ai/ is clean."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "ai/index.html"
+        ],
+        "createdAt": "2026-12-05T01:54:20.154Z",
+        "reason": "Agent: static scan cannot resolve the token type scale; rendered page uses display 64 / h2 52 / h4 25 / body 16 and the rendered scan is clean."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "ai/sign-up/index.html"
+        ],
+        "createdAt": "2026-12-05T02:00:20.125Z",
+        "reason": "Agent: static scan misses components.css; .wt-accordion's top rule sits above summaries with 24px padding-block. Rendered scan of /ai/sign-up/ is clean."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "ai/pitch-deck/index.html"
+        ],
+        "createdAt": "2026-12-05T02:11:53.799Z",
+        "reason": "Agent: static scan misses the deck stylesheet; journey steps and ledger rows are hairline-ruled rows with padding-block. Rendered scan has no cramped-padding."
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          "ai/pitch-deck/index.html"
+        ],
+        "createdAt": "2026-12-05T02:11:53.818Z",
+        "reason": "Agent: presentation cover slide; the brief allows deck titles above the page display size (display x1.3, capped by vh/vw), and lede, button and side panel stay in view at 1280x720 and 1440x900."
+      }
+    ]
+  }
+}

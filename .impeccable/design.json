@@ -1,0 +1,814 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "title": "Design System: WyrmTech AI Concierge",
+  "extensions": {
+    "colorMeta": {
+      "night-navy": {
+        "role": "neutral",
+        "displayName": "Night Navy",
+        "canonical": "#081421",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "surface-1": {
+        "role": "neutral",
+        "displayName": "Surface 1",
+        "canonical": "#0c1a29",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Surface 2",
+        "canonical": "#0f2132",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "surface-3": {
+        "role": "neutral",
+        "displayName": "Surface 3",
+        "canonical": "#152a3d",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "surface-4": {
+        "role": "neutral",
+        "displayName": "Surface 4",
+        "canonical": "#1c344a",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#24394d",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "#395164",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Frost",
+        "canonical": "#f3f7fa",
+        "tonalRamp": [
+          "#395164",
+          "#5b7083",
+          "#7f93a5",
+          "#9db0c0",
+          "#c6d4de",
+          "#dde6ec",
+          "#eef4f7",
+          "#f3f7fa"
+        ]
+      },
+      "text-2": {
+        "role": "neutral",
+        "displayName": "Slate 200",
+        "canonical": "#c6d4de",
+        "tonalRamp": [
+          "#395164",
+          "#5b7083",
+          "#7f93a5",
+          "#9db0c0",
+          "#c6d4de",
+          "#dde6ec",
+          "#eef4f7",
+          "#f3f7fa"
+        ]
+      },
+      "text-3": {
+        "role": "neutral",
+        "displayName": "Slate 300",
+        "canonical": "#9db0c0",
+        "tonalRamp": [
+          "#395164",
+          "#5b7083",
+          "#7f93a5",
+          "#9db0c0",
+          "#c6d4de",
+          "#dde6ec",
+          "#eef4f7",
+          "#f3f7fa"
+        ]
+      },
+      "text-4": {
+        "role": "neutral",
+        "displayName": "Slate 400",
+        "canonical": "#7f93a5",
+        "tonalRamp": [
+          "#395164",
+          "#5b7083",
+          "#7f93a5",
+          "#9db0c0",
+          "#c6d4de",
+          "#dde6ec",
+          "#eef4f7",
+          "#f3f7fa"
+        ]
+      },
+      "sky-accent": {
+        "role": "primary",
+        "displayName": "Pale Sky",
+        "canonical": "#a9dbf4",
+        "tonalRamp": [
+          "#123247",
+          "#1d4762",
+          "#24506b",
+          "#2f6585",
+          "#5c9ec2",
+          "#a9dbf4",
+          "#c3e8fa",
+          "#e4f4fc"
+        ]
+      },
+      "sky-accent-hover": {
+        "role": "primary",
+        "displayName": "Sky Mist",
+        "canonical": "#c3e8fa",
+        "tonalRamp": [
+          "#123247",
+          "#1d4762",
+          "#24506b",
+          "#2f6585",
+          "#5c9ec2",
+          "#a9dbf4",
+          "#c3e8fa",
+          "#e4f4fc"
+        ]
+      },
+      "on-accent": {
+        "role": "neutral",
+        "displayName": "Night Navy (on accent)",
+        "canonical": "#081421",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "gold-highlight": {
+        "role": "secondary",
+        "displayName": "Old Gold",
+        "canonical": "#dfc497",
+        "tonalRamp": [
+          "#3a2c10",
+          "#5a4417",
+          "#7a5a1e",
+          "#9e7c3e",
+          "#c2a26b",
+          "#dfc497",
+          "#ecdbbd",
+          "#f7efe1"
+        ]
+      },
+      "mint-success": {
+        "role": "tertiary",
+        "displayName": "Sea Mint",
+        "canonical": "#b0d9cc",
+        "tonalRamp": [
+          "#163a2f",
+          "#215044",
+          "#2f6b58",
+          "#4f8f7a",
+          "#82b8a6",
+          "#b0d9cc",
+          "#cde8df",
+          "#eaf6f2"
+        ]
+      },
+      "coral-danger": {
+        "role": "tertiary",
+        "displayName": "Soft Coral",
+        "canonical": "#f2a99c",
+        "tonalRamp": [
+          "#4a1810",
+          "#76291e",
+          "#a8402f",
+          "#cc6553",
+          "#e5877a",
+          "#f2a99c",
+          "#f8cdc5",
+          "#fde9e5"
+        ]
+      },
+      "paper-bg": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#eef4f7",
+        "tonalRamp": [
+          "#4d6276",
+          "#a9bccb",
+          "#c9d7e0",
+          "#e3ecf1",
+          "#eef4f7",
+          "#f5f9fb",
+          "#fafcfd",
+          "#ffffff"
+        ]
+      },
+      "paper-surface-1": {
+        "role": "neutral",
+        "displayName": "Paper Surface 1",
+        "canonical": "#e3ecf1",
+        "tonalRamp": [
+          "#4d6276",
+          "#a9bccb",
+          "#c9d7e0",
+          "#e3ecf1",
+          "#eef4f7",
+          "#f5f9fb",
+          "#fafcfd",
+          "#ffffff"
+        ]
+      },
+      "paper-surface-2": {
+        "role": "neutral",
+        "displayName": "Paper Card",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#4d6276",
+          "#a9bccb",
+          "#c9d7e0",
+          "#e3ecf1",
+          "#eef4f7",
+          "#f5f9fb",
+          "#fafcfd",
+          "#ffffff"
+        ]
+      },
+      "paper-surface-3": {
+        "role": "neutral",
+        "displayName": "Paper Hover",
+        "canonical": "#f5f9fb",
+        "tonalRamp": [
+          "#4d6276",
+          "#a9bccb",
+          "#c9d7e0",
+          "#e3ecf1",
+          "#eef4f7",
+          "#f5f9fb",
+          "#fafcfd",
+          "#ffffff"
+        ]
+      },
+      "paper-hairline": {
+        "role": "neutral",
+        "displayName": "Paper Hairline",
+        "canonical": "#c9d7e0",
+        "tonalRamp": [
+          "#4d6276",
+          "#a9bccb",
+          "#c9d7e0",
+          "#e3ecf1",
+          "#eef4f7",
+          "#f5f9fb",
+          "#fafcfd",
+          "#ffffff"
+        ]
+      },
+      "paper-hairline-strong": {
+        "role": "neutral",
+        "displayName": "Paper Hairline Strong",
+        "canonical": "#a9bccb",
+        "tonalRamp": [
+          "#4d6276",
+          "#a9bccb",
+          "#c9d7e0",
+          "#e3ecf1",
+          "#eef4f7",
+          "#f5f9fb",
+          "#fafcfd",
+          "#ffffff"
+        ]
+      },
+      "paper-text": {
+        "role": "neutral",
+        "displayName": "Paper Ink",
+        "canonical": "#081421",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "paper-text-2": {
+        "role": "neutral",
+        "displayName": "Paper Ink 2",
+        "canonical": "#2b4255",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "paper-text-3": {
+        "role": "neutral",
+        "displayName": "Paper Ink 3",
+        "canonical": "#4a6174",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "paper-text-4": {
+        "role": "neutral",
+        "displayName": "Paper Ink 4",
+        "canonical": "#4d6276",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "paper-accent": {
+        "role": "primary",
+        "displayName": "Harbour Blue",
+        "canonical": "#2f6585",
+        "tonalRamp": [
+          "#123247",
+          "#1d4762",
+          "#24506b",
+          "#2f6585",
+          "#5c9ec2",
+          "#a9dbf4",
+          "#c3e8fa",
+          "#e4f4fc"
+        ]
+      },
+      "paper-accent-hover": {
+        "role": "primary",
+        "displayName": "Harbour Blue Deep",
+        "canonical": "#24506b",
+        "tonalRamp": [
+          "#123247",
+          "#1d4762",
+          "#24506b",
+          "#2f6585",
+          "#5c9ec2",
+          "#a9dbf4",
+          "#c3e8fa",
+          "#e4f4fc"
+        ]
+      },
+      "paper-button": {
+        "role": "neutral",
+        "displayName": "Paper Button",
+        "canonical": "#081421",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "paper-button-hover": {
+        "role": "neutral",
+        "displayName": "Paper Button Hover",
+        "canonical": "#152a3d",
+        "tonalRamp": [
+          "#04090f",
+          "#081421",
+          "#0c1a29",
+          "#0f2132",
+          "#152a3d",
+          "#1c344a",
+          "#24394d",
+          "#395164"
+        ]
+      },
+      "paper-highlight": {
+        "role": "secondary",
+        "displayName": "Bronze",
+        "canonical": "#7a5a1e",
+        "tonalRamp": [
+          "#3a2c10",
+          "#5a4417",
+          "#7a5a1e",
+          "#9e7c3e",
+          "#c2a26b",
+          "#dfc497",
+          "#ecdbbd",
+          "#f7efe1"
+        ]
+      },
+      "paper-success": {
+        "role": "tertiary",
+        "displayName": "Deep Mint",
+        "canonical": "#2f6b58",
+        "tonalRamp": [
+          "#163a2f",
+          "#215044",
+          "#2f6b58",
+          "#4f8f7a",
+          "#82b8a6",
+          "#b0d9cc",
+          "#cde8df",
+          "#eaf6f2"
+        ]
+      },
+      "paper-danger": {
+        "role": "tertiary",
+        "displayName": "Brick",
+        "canonical": "#a8402f",
+        "tonalRamp": [
+          "#4a1810",
+          "#76291e",
+          "#a8402f",
+          "#cc6553",
+          "#e5877a",
+          "#f2a99c",
+          "#f8cdc5",
+          "#fde9e5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page title, centred in the title block. One per page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Plan names."
+      },
+      "title-sm": {
+        "displayName": "Title small",
+        "purpose": "Group headings, FAQ group titles, compare-table group toggles."
+      },
+      "price": {
+        "displayName": "Price",
+        "purpose": "Prices, with tabular lining figures."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Ledes under titles, max 58ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Checklists, tables, ledger details, notes, controls."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Captions, field labels, segmented options, price notes."
+      }
+    },
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 16px 40px -16px rgb(2 8 15 / 0.7), 0 2px 6px rgb(2 8 15 / 0.35)",
+        "purpose": "Only for content floating over content (menus, popovers). Cards never use it."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px color-mix(in srgb, var(--wt-focus) 30%, transparent)",
+        "purpose": "Input focus; coral at 30% when invalid."
+      },
+      {
+        "name": "segment-inset",
+        "value": "inset 0 0 0 1px var(--wt-border)",
+        "purpose": "Hairline on the segmented control's selected indicator."
+      },
+      {
+        "name": "badge-outline",
+        "value": "inset 0 0 0 1px currentColor",
+        "purpose": "Gold highlight badge outline."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default exponential ease-out for every state change."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "purpose": "Symmetric moves."
+      },
+      {
+        "name": "duration-fast",
+        "value": "140ms",
+        "purpose": "Hover and colour changes, button press."
+      },
+      {
+        "name": "duration-base",
+        "value": "240ms",
+        "purpose": "Segment label colour, accordion icon rotation, skip link."
+      },
+      {
+        "name": "duration-slow",
+        "value": "420ms",
+        "purpose": "Segmented indicator slide, tab panel entry (fade up from 6px blur and 10px offset), accordion height."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0ms",
+        "purpose": "All three durations drop to 0ms under prefers-reduced-motion; smooth scrolling and panel entry are disabled."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "plan-grid-2col",
+        "value": "1180px"
+      },
+      {
+        "name": "compare-scroll",
+        "value": "900px"
+      },
+      {
+        "name": "split-stack",
+        "value": "900px"
+      },
+      {
+        "name": "nav-collapse",
+        "value": "960px"
+      },
+      {
+        "name": "plan-grid-1col",
+        "value": "680px"
+      },
+      {
+        "name": "ledger-stack",
+        "value": "560px"
+      }
+    ],
+    "layout": {
+      "pageMax": "1296px",
+      "narrow": "680px",
+      "measure": "60ch",
+      "headerHeight": "64px"
+    },
+    "fonts": [
+      {
+        "family": "Source Serif 4",
+        "weights": "200 900",
+        "files": [
+          "assets/fonts/source-serif-4-latin.woff2",
+          "assets/fonts/source-serif-4-latin-ext.woff2"
+        ],
+        "license": "SIL OFL"
+      },
+      {
+        "family": "Hanken Grotesk",
+        "weights": "100 900",
+        "files": [
+          "assets/fonts/hanken-grotesk-latin.woff2",
+          "assets/fonts/hanken-grotesk-latin-ext.woff2"
+        ],
+        "license": "SIL OFL"
+      }
+    ],
+    "sources": {
+      "tokens": "ai/design-system/tokens.css",
+      "components": "ai/design-system/components.css",
+      "behaviour": "ai/design-system/components.js",
+      "specimen": "ai/design-system/index.html",
+      "optIn": "<body class=\"wt\">",
+      "lightScheme": ".wt-scheme-paper"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Sky fill, navy text. The one primary action per card or section.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Get Essential yearly</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:var(--wt-radius-sm,8px);font:500 15px/1.2 var(--wt-font-ui,'Hanken Grotesk',system-ui,sans-serif);text-decoration:none;cursor:pointer;transition:background-color 140ms cubic-bezier(0.16,1,0.3,1),border-color 140ms cubic-bezier(0.16,1,0.3,1),transform 140ms cubic-bezier(0.16,1,0.3,1);} .ds-btn:active{transform:translateY(1px);} .ds-btn:focus-visible{outline:2px solid var(--wt-focus,#a9dbf4);outline-offset:3px;} .ds-btn-primary{background:var(--wt-button-bg,#a9dbf4);color:var(--wt-button-text,#081421);} .ds-btn-primary:hover{background:var(--wt-button-bg-hover,#c3e8fa);}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Transparent with a strong hairline outline, for the second action.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Compare plans</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:var(--wt-radius-sm,8px);font:500 15px/1.2 var(--wt-font-ui,'Hanken Grotesk',system-ui,sans-serif);text-decoration:none;cursor:pointer;transition:background-color 140ms cubic-bezier(0.16,1,0.3,1),border-color 140ms cubic-bezier(0.16,1,0.3,1),transform 140ms cubic-bezier(0.16,1,0.3,1);} .ds-btn:active{transform:translateY(1px);} .ds-btn:focus-visible{outline:2px solid var(--wt-focus,#a9dbf4);outline-offset:3px;} .ds-btn-secondary{background:transparent;color:var(--wt-text,#f3f7fa);border-color:var(--wt-border-strong,#395164);} .ds-btn-secondary:hover{background:var(--wt-surface-3,#152a3d);border-color:var(--wt-text-4,#7f93a5);}"
+    },
+    {
+      "name": "Badge",
+      "kind": "chip",
+      "refersTo": "badge-highlight",
+      "description": "Neutral, gold highlight (limited availability only) and sky accent badges.",
+      "html": "<span class=\"ds-badge\">Beta Program</span> <span class=\"ds-badge ds-badge-highlight\">First 30 clients</span> <span class=\"ds-badge ds-badge-accent\">Free first consultation</span>",
+      "css": ".ds-badge{display:inline-flex;align-items:center;min-height:22px;padding:0 8px;border-radius:6px;background:var(--wt-surface-4,#1c344a);color:var(--wt-text,#f3f7fa);font:600 12px/1 var(--wt-font-ui,'Hanken Grotesk',system-ui,sans-serif);letter-spacing:0.01em;white-space:nowrap;} .ds-badge-highlight{background:transparent;color:var(--wt-highlight,#dfc497);box-shadow:inset 0 0 0 1px currentColor;} .ds-badge-accent{background:var(--wt-accent,#a9dbf4);color:var(--wt-on-accent,#081421);}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "nav",
+      "refersTo": "segmented",
+      "description": "Plans/Credits tabs: a sunken track with a raised selected segment.",
+      "html": "<div class=\"ds-seg\" role=\"tablist\"><button class=\"ds-seg-opt\" role=\"tab\" aria-selected=\"true\">Plans</button><button class=\"ds-seg-opt\" role=\"tab\" aria-selected=\"false\">Credits</button></div>",
+      "css": ".ds-seg{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--wt-border,#24394d);border-radius:12px;background:var(--wt-surface-1,#0c1a29);} .ds-seg-opt{min-height:32px;padding:0 16px;border:0;border-radius:8px;background:transparent;color:var(--wt-text-3,#9db0c0);font:500 13px/1 var(--wt-font-ui,'Hanken Grotesk',system-ui,sans-serif);letter-spacing:0.01em;cursor:pointer;transition:color 240ms cubic-bezier(0.16,1,0.3,1),background-color 240ms cubic-bezier(0.16,1,0.3,1);} .ds-seg-opt:hover{color:var(--wt-text,#f3f7fa);} .ds-seg-opt[aria-selected=\"true\"]{color:var(--wt-text,#f3f7fa);background:var(--wt-surface-3,#152a3d);box-shadow:inset 0 0 0 1px var(--wt-border,#24394d);} .ds-seg-opt:focus-visible{outline:2px solid var(--wt-focus,#a9dbf4);outline-offset:1px;}"
+    },
+    {
+      "name": "Plan Card",
+      "kind": "card",
+      "refersTo": "plan-card",
+      "description": "Tier mark, serif name, price, block button and checklist on surface 2 with a 24px radius.",
+      "html": "<article class=\"ds-plan\"><svg class=\"ds-mark\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path style=\"fill:var(--wt-surface-2,#0f2132)\" d=\"M15 13Q24 9.9 33 13Q33 28 24 35Q15 28 15 13Z\"/><path d=\"M24 17.8V26.6\"/></svg><h3 class=\"ds-plan-name\">Essential</h3><p class=\"ds-plan-tag\">We guide you, or build for you.</p><p class=\"ds-price\"><span>From</span> $250</p><p class=\"ds-price-note\">Per person / month, billed yearly.</p><button class=\"ds-plan-btn\">Get Essential yearly</button><ul class=\"ds-check\"><li><strong>300 credits</strong> a month per person</li><li>Answers in Slack within 24 hours</li></ul></article>",
+      "css": ".ds-plan{display:grid;gap:0;max-width:300px;padding:32px;border:1px solid var(--wt-border,#24394d);border-radius:24px;background:var(--wt-surface-2,#0f2132);color:var(--wt-text,#f3f7fa);font-family:var(--wt-font-ui,'Hanken Grotesk',system-ui,sans-serif);} .ds-mark{width:48px;height:48px;margin-bottom:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;} .ds-plan-name{margin:0;font:500 clamp(1.75rem,1.55rem + 0.6vw,2rem)/1.1 var(--wt-font-display,'Source Serif 4',Georgia,serif);letter-spacing:-0.012em;} .ds-plan-tag{margin:8px 0 24px;color:var(--wt-text-2,#c6d4de);font-size:15px;line-height:1.5;} .ds-price{margin:0;font-size:24px;font-weight:600;line-height:1.3;font-variant-numeric:lining-nums tabular-nums;} .ds-price span{color:var(--wt-text-2,#c6d4de);font-size:15px;font-weight:400;} .ds-price-note{margin:4px 0 24px;color:var(--wt-text-3,#9db0c0);font-size:13px;line-height:1.5;} .ds-plan-btn{min-height:40px;margin-bottom:32px;border:0;border-radius:8px;background:var(--wt-button-bg,#a9dbf4);color:var(--wt-button-text,#081421);font:500 15px/1.2 inherit;cursor:pointer;transition:background-color 140ms cubic-bezier(0.16,1,0.3,1);} .ds-plan-btn:hover{background:var(--wt-button-bg-hover,#c3e8fa);} .ds-plan-btn:focus-visible{outline:2px solid var(--wt-focus,#a9dbf4);outline-offset:3px;} .ds-check{display:grid;gap:10px;margin:0;padding:0;list-style:none;color:var(--wt-text-2,#c6d4de);font-size:15px;line-height:1.5;} .ds-check li{position:relative;padding-left:28px;} .ds-check li::before{content:'';position:absolute;left:0;top:0.18em;width:18px;height:18px;background:var(--wt-accent,#a9dbf4);-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E\") center/contain no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E\") center/contain no-repeat;} .ds-check strong{color:var(--wt-text,#f3f7fa);font-weight:600;}"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Sunken field with a hairline, 12px radius and a sky focus halo.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-label\">Find a feature</span><span class=\"ds-search\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"m16 16 4 4\"/></svg><input class=\"ds-input\" type=\"search\" placeholder=\"Find a feature\"></span></label>",
+      "css": ".ds-field{display:grid;gap:6px;max-width:320px;font-family:var(--wt-font-ui,'Hanken Grotesk',system-ui,sans-serif);} .ds-label{color:var(--wt-text-2,#c6d4de);font-size:13px;font-weight:600;letter-spacing:0.01em;} .ds-search{position:relative;} .ds-search svg{position:absolute;left:13px;top:50%;width:17px;height:17px;transform:translateY(-50%);fill:none;stroke:var(--wt-text-3,#9db0c0);stroke-width:1.75;stroke-linecap:round;} .ds-input{width:100%;min-height:44px;padding:0 14px 0 38px;border:1px solid var(--wt-border,#24394d);border-radius:12px;background:var(--wt-surface-1,#0c1a29);color:var(--wt-text,#f3f7fa);font:400 15px/1.4 inherit;transition:border-color 140ms cubic-bezier(0.16,1,0.3,1),box-shadow 140ms cubic-bezier(0.16,1,0.3,1);} .ds-input::placeholder{color:var(--wt-text-4,#7f93a5);} .ds-input:hover{border-color:var(--wt-border-strong,#395164);} .ds-input:focus-visible{outline:none;border-color:var(--wt-focus,#a9dbf4);box-shadow:0 0 0 3px color-mix(in srgb,var(--wt-focus,#a9dbf4) 30%,transparent);}"
+    },
+    {
+      "name": "Header Nav",
+      "kind": "nav",
+      "refersTo": "header",
+      "description": "Sticky 64px night-navy bar: dragon brand, quiet links, small primary button.",
+      "html": "<header class=\"ds-header\"><span class=\"ds-brand\">WyrmTech</span><nav class=\"ds-nav\"><a class=\"ds-nav-link\" href=\"#\" aria-current=\"page\">Plans</a><a class=\"ds-nav-link\" href=\"#\">Credits</a><a class=\"ds-nav-btn\" href=\"#\">Sign up</a></nav></header>",
+      "css": ".ds-header{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:64px;padding:0 24px;background:var(--wt-bg,#081421);border-bottom:1px solid var(--wt-border,#24394d);color:var(--wt-text,#f3f7fa);font-family:var(--wt-font-ui,'Hanken Grotesk',system-ui,sans-serif);} .ds-brand{font-size:18px;font-weight:700;letter-spacing:-0.01em;} .ds-nav{display:flex;align-items:center;gap:4px;} .ds-nav-link{padding:8px 12px;border-radius:8px;color:var(--wt-text-2,#c6d4de);font-size:15px;text-decoration:none;transition:color 140ms cubic-bezier(0.16,1,0.3,1),background-color 140ms cubic-bezier(0.16,1,0.3,1);} .ds-nav-link:hover{color:var(--wt-text,#f3f7fa);background:var(--wt-surface-2,#0f2132);} .ds-nav-link[aria-current=\"page\"]{color:var(--wt-text,#f3f7fa);} .ds-nav-link:focus-visible,.ds-nav-btn:focus-visible{outline:2px solid var(--wt-focus,#a9dbf4);outline-offset:3px;} .ds-nav-btn{display:inline-flex;align-items:center;min-height:32px;margin-left:12px;padding:0 12px;border-radius:8px;background:var(--wt-button-bg,#a9dbf4);color:var(--wt-button-text,#081421);font-size:13px;font-weight:500;text-decoration:none;} .ds-nav-btn:hover{background:var(--wt-button-bg-hover,#c3e8fa);}"
+    },
+    {
+      "name": "FAQ Accordion",
+      "kind": "custom",
+      "refersTo": "accordion",
+      "description": "Hairline-ruled questions with a plus that turns to a cross when open.",
+      "html": "<div class=\"ds-acc\"><details open><summary>How does yearly billing work?</summary><p>Yearly billing costs 10 monthly payments, and your credits still arrive every month.</p></details><details><summary>What isn’t included in the price?</summary><p>Third-party software fees are scoped separately.</p></details></div>",
+      "css": ".ds-acc{max-width:680px;border-top:1px solid var(--wt-border,#24394d);font-family:var(--wt-font-ui,'Hanken Grotesk',system-ui,sans-serif);} .ds-acc details{border-bottom:1px solid var(--wt-border,#24394d);} .ds-acc summary{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;color:var(--wt-text,#f3f7fa);font-weight:500;list-style:none;cursor:pointer;transition:color 140ms cubic-bezier(0.16,1,0.3,1);} .ds-acc summary::-webkit-details-marker{display:none;} .ds-acc summary:hover{color:var(--wt-accent-hover,#c3e8fa);} .ds-acc summary:focus-visible{outline:2px solid var(--wt-focus,#a9dbf4);outline-offset:4px;border-radius:2px;} .ds-acc summary::after{content:'';flex:none;width:18px;height:18px;background:var(--wt-text-2,#c6d4de);-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E\") center/contain no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E\") center/contain no-repeat;transition:transform 240ms cubic-bezier(0.16,1,0.3,1);} .ds-acc details[open]>summary::after{transform:rotate(45deg);} .ds-acc p{max-width:58ch;margin:0;padding-bottom:24px;color:var(--wt-text-2,#c6d4de);line-height:1.55;}"
+    },
+    {
+      "name": "Ledger",
+      "kind": "custom",
+      "refersTo": "ledger",
+      "description": "Item, detail and a right-aligned tabular value between hairlines; used for proof.",
+      "html": "<ul class=\"ds-ledger\"><li><span class=\"ds-l-item\">Invoice creation</span><span class=\"ds-l-detail\">Finance. Previously around half an hour.</span><span class=\"ds-l-value\">A couple of minutes</span></li><li><span class=\"ds-l-item\">Cloud deployment</span><span class=\"ds-l-detail\">Technology. Previously more than a week.</span><span class=\"ds-l-value\">Under an hour</span></li></ul>",
+      "css": ".ds-ledger{margin:0;padding:0;list-style:none;border-top:1px solid var(--wt-border,#24394d);font-family:var(--wt-font-ui,'Hanken Grotesk',system-ui,sans-serif);} .ds-ledger li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 32px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--wt-border,#24394d);} .ds-l-item{color:var(--wt-text,#f3f7fa);font-weight:600;} .ds-l-detail{grid-column:1;max-width:56ch;color:var(--wt-text-2,#c6d4de);font-size:15px;line-height:1.55;} .ds-l-value{grid-column:2;grid-row:1/span 2;color:var(--wt-text,#f3f7fa);font-size:15px;font-weight:600;font-variant-numeric:lining-nums tabular-nums;text-align:right;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Night Ledger",
+    "overview": "Every AI Concierge page speaks one calm, card-led pricing language: a centred serif title on deep night navy, plan cards that rise one surface step toward the reader, a comparison table that reads like a ledger, and a narrow FAQ column. The system is built so a small-business owner with no technical background can compare plans and choose without effort. Nothing shouts. Hierarchy comes from serif scale, tonal navy layering and hairline rules, not from colour or decoration.\n\nThe structure follows the pricing-page pattern the user pointed to (centred title, segmented Plans/Credits control, four plan cards, compare table, FAQ), rendered entirely in WyrmTech's own palette, fonts and marks. It replaces the previous flat, square-cornered editorial frame (Georgia headings, zero radius) in `ai/styles.css` and `ai/refresh.css`, and it equally refuses the gradient-hero look of SaaS pricing pages. Density is comfortable: generous section spacing, compact controls, 15px lists inside cards.\n\nA light paper scheme exists for proof and case-study bands and for print. It is a scheme, not a second system: the same components switch every role through one class.",
+    "keyCharacteristics": [
+      "Night navy page with four tonal navy surfaces and hairline navy borders.",
+      "One sky accent for primary actions, included-checks, focus and selection.",
+      "Source Serif 4 at weight 500 for every heading; Hanken Grotesk for everything else.",
+      "Large soft corners on cards (24px), small on buttons (8px), medium on controls and inputs (12px).",
+      "Flat by default; one shadow, reserved for things that float.",
+      "Line-drawn tier marks (egg, then one, three and six dragon scales) that grow with the tier.",
+      "Opt-in by `<body class=\"wt\">`; every component class starts with `wt-`."
+    ],
+    "rules": [
+      {
+        "name": "The Roles-Not-Palette Rule",
+        "body": "Pages reference role tokens (`--wt-bg`, `--wt-surface-2`, `--wt-text-2`, `--wt-accent`), never the raw `--wt-navy-*`, `--wt-slate-*` or `--wt-sky-*` palette, so the paper scheme can swap every role with one class.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Sky Rule",
+        "body": "Sky is the only accent. It marks what you can press, what a plan includes, and where focus is. Nothing decorative is sky.",
+        "section": "colors"
+      },
+      {
+        "name": "The Scarce Gold Rule",
+        "body": "Gold means limited availability and nothing else. If there is no real limit, there is no gold.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single Serif Weight Rule",
+        "body": "Every heading, from display to the compare-table plan names, is Source Serif 4 at weight 500 with optical sizing on. Hierarchy comes from size, never from bolding the serif.",
+        "section": "typography"
+      },
+      {
+        "name": "The Serif Above, Grotesk Below Rule",
+        "body": "Serif is for names and titles only. Prices, numbers, lists, buttons and labels are Hanken Grotesk, with tabular lining figures wherever numbers line up.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Surfaces are flat at rest. Lift a card by moving it one surface step and giving it a hairline, never by adding a shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Corner Scales With Size Rule",
+        "body": "The larger the container, the larger the radius: 24, 16, 12, 8, 6. Never put a card radius on a control, or a button radius on a card.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** opt a page in with `<body class=\"wt\">`, load `tokens.css` then `components.css`, and use only `wt-` classes.",
+      "**Do** reference role tokens (`--wt-surface-2`, `--wt-text-2`, `--wt-accent`), never the raw palette, so the paper scheme works.",
+      "**Do** set every heading in Source Serif 4 at weight 500 and every price, list and control in Hanken Grotesk.",
+      "**Do** express depth by stepping up one navy surface and adding a 1px hairline.",
+      "**Do** match radius to size: 24px cards, 16px callouts, 12px inputs and segmented control, 8px buttons, 6px badges.",
+      "**Do** keep text contrast on the measured ladder: frost for headings and body, Slate 200 for support, Slate 300 for notes, Slate 400 only for placeholders and the \"not included\" dash.",
+      "**Do** use the line-drawn tier marks (egg, one, three, six scales) to show tier progression.",
+      "**Do** keep tabular lining figures on prices, tables and ledger values."
+    ],
+    "donts": [
+      "**Don't** return to the old editorial frame: Georgia headings and square corners from `ai/styles.css` and `ai/refresh.css`.",
+      "**Don't** use gradient heroes or gradient-filled cards.",
+      "**Don't** introduce a second accent colour, or use sky for decoration.",
+      "**Don't** use gold for anything but genuine limited availability.",
+      "**Don't** put shadows on cards or panels; the float shadow is only for content that sits over other content.",
+      "**Don't** bold the serif or mix weights within the heading family.",
+      "**Don't** use Anthropic's fonts, marks, illustrations or copy."
+    ]
+  }
+}
