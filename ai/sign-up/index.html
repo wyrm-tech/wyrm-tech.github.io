@@ -82,7 +82,7 @@
             <p class="plan-tagline">We guide you, or build for you, with shared training on common AI concepts.</p>
             <p class="plan-price" data-monthly="$300" data-yearly="$250"><span class="plan-from">From</span> <b>$300</b></p>
             <p class="plan-billing" data-monthly="per person / month" data-yearly="per person / month, billed yearly ($3,000)">per person / month</p>
-            <a class="button plan-cta" href="#checkout">Choose Essential <span aria-hidden="true">↓</span></a>
+            <a class="button plan-cta js-checkout" data-plan="essential" href="https://buy.stripe.com/4gM9ATf4Rb9w6gc43H5kk00">Get Essential <span aria-hidden="true">↗</span></a>
             <p class="plan-list-lead">What you get:</p>
             <ul class="plan-list">
               <li>300 credits a month per person, shared across your team</li>
@@ -101,7 +101,7 @@
             <p class="plan-tagline">Room for a consultation most months, with training tailored to your workflows.</p>
             <p class="plan-price" data-monthly="$1,000" data-yearly="$833"><span class="plan-from">From</span> <b>$1,000</b></p>
             <p class="plan-billing" data-monthly="per person / month" data-yearly="per person / month, billed yearly ($10,000)">per person / month</p>
-            <a class="button plan-cta" href="#checkout">Choose Select <span aria-hidden="true">↓</span></a>
+            <a class="button plan-cta js-checkout" data-plan="select" href="https://buy.stripe.com/28E5kD3m991odIEcAd5kk02">Get Select <span aria-hidden="true">↗</span></a>
             <p class="plan-list-lead">Everything in Essential, plus:</p>
             <ul class="plan-list">
               <li>1,000 credits a month per person, shared across your team</li>
@@ -117,7 +117,7 @@
             <p class="plan-tagline">We build for you every month, with training tailored to your workflows.</p>
             <p class="plan-price" data-monthly="$4,000" data-yearly="$3,333"><span class="plan-from">From</span> <b>$4,000</b></p>
             <p class="plan-billing" data-monthly="per person / month" data-yearly="per person / month, billed yearly ($40,000)">per person / month</p>
-            <a class="button plan-cta" href="#checkout">Choose Signature <span aria-hidden="true">↓</span></a>
+            <a class="button plan-cta js-checkout" data-plan="signature" href="https://buy.stripe.com/7sY7sL5uhelIgUQas55kk04">Get Signature <span aria-hidden="true">↗</span></a>
             <p class="plan-list-lead">Everything in Select, plus:</p>
             <ul class="plan-list">
               <li>4,000 credits a month per person, shared across your team</li>
@@ -131,6 +131,16 @@
           <strong>Our guarantee:</strong> within your first 30 days your marketplace is set up and ready to use, and a ready-made plugin matched to your business is installed. If not, your
           next month is free. Yearly billing costs 10 monthly payments, saving two months, and your credits still arrive every month.
         </p>
+        <div class="checkout-note">
+          <p class="signup-payment-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="5" y="10" width="14" height="11" rx="2" />
+              <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3" /></svg
+            >Secure checkout powered by Stripe. Choose how many people at checkout.
+          </p>
+          <p class="signup-billing-note">Your subscription renews at the selected billing interval. Review the number of people, plan, and payment details at checkout.</p>
+          <a class="signup-text-link" href="../#contact">Need help choosing? Let’s talk <span aria-hidden="true">↗</span></a>
+        </div>
 
         <section class="compare" aria-labelledby="compare-title">
           <h2 id="compare-title">Compare plans</h2>
@@ -140,9 +150,9 @@
                 <tr>
                   <th scope="col"><span class="sr-only">Feature</span></th>
                   <th scope="col">Beta<a href="../#contact">Apply</a></th>
-                  <th scope="col">Essential<a href="#checkout">Choose</a></th>
-                  <th scope="col">Select<a href="#checkout">Choose</a></th>
-                  <th scope="col">Signature<a href="#checkout">Choose</a></th>
+                  <th scope="col">Essential<a class="js-checkout" data-plan="essential" href="https://buy.stripe.com/4gM9ATf4Rb9w6gc43H5kk00">Get Essential</a></th>
+                  <th scope="col">Select<a class="js-checkout" data-plan="select" href="https://buy.stripe.com/28E5kD3m991odIEcAd5kk02">Get Select</a></th>
+                  <th scope="col">Signature<a class="js-checkout" data-plan="signature" href="https://buy.stripe.com/7sY7sL5uhelIgUQas55kk04">Get Signature</a></th>
                 </tr>
               </thead>
               <tbody>
@@ -175,36 +185,6 @@
                 <tr><th scope="row">You own the plugins you build</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
               </tbody>
             </table>
-          </div>
-        </section>
-
-        <section class="signup-checkout" id="checkout" aria-labelledby="advisory-plan-title">
-          <div class="signup-checkout-heading">
-            <h2 id="advisory-plan-title">Choose your plan and how many people.</h2>
-            <p>
-              Prices are per person, starting from one. Choose how many people will take part in the Stripe table; every seat receives the rate for its size band, so the per-person rate falls as your group grows. Each person’s monthly credits go into one shared balance for your team.
-              Yearly billing costs 10 monthly payments, saving two months, and your credits still arrive every month.
-            </p>
-          </div>
-          <div class="signup-pricing">
-            <stripe-pricing-table
-              pricing-table-id="prctbl_1UTPacDWdsTPrWTu5h35IVRl"
-              publishable-key="pk_live_51RpqcPDWdsTPrWTuUmbSFGWi0fHQxeb47XZ9gPwHAhnETo4FN1yB07CtVy2JRhlqgfFaFvGnuyy9S4noTKeYH5AN00Z1s1KlRI"
-            ></stripe-pricing-table>
-            <p class="pricing-fallback">If the plans do not appear, <a href="../#contact">contact us for pricing and help signing up</a>.</p>
-            <noscript
-              ><p class="signup-no-script">Please enable JavaScript to view AI Advisory plans and sign up, or <a href="../#contact">contact us for help</a>.</p></noscript
-            >
-          </div>
-          <div class="signup-checkout-footer">
-            <p class="signup-payment-note">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <rect x="5" y="10" width="14" height="11" rx="2" />
-                <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3" /></svg
-              >Secure checkout powered by Stripe
-            </p>
-            <p class="signup-billing-note">Your subscription renews at the selected billing interval. Review the number of people, plan, and payment details at checkout.</p>
-            <a class="signup-text-link" href="../#contact">Need help choosing? Let’s talk <span aria-hidden="true">↗</span></a>
           </div>
         </section>
       </section>
@@ -392,7 +372,7 @@
           </p>
           <div class="closing-actions">
             <a class="button" href="../#contact">Apply for the beta <span aria-hidden="true">↗</span></a>
-            <a class="signup-text-link" href="#checkout">Choose an AI Advisory plan <span aria-hidden="true">↓</span></a>
+            <a class="signup-text-link" href="#plans">Choose an AI Advisory plan <span aria-hidden="true">↑</span></a>
           </div>
         </div>
       </aside>
@@ -438,6 +418,20 @@
         window.addEventListener("hashchange", fromHash);
         fromHash();
 
+        // Stripe Payment Links, one per plan and billing period. Customers choose how many people at checkout.
+        const checkout = {
+          essential: { monthly: "https://buy.stripe.com/4gM9ATf4Rb9w6gc43H5kk00", yearly: "https://buy.stripe.com/cNibJ11e1cdAbAwfMp5kk01" },
+          select: { monthly: "https://buy.stripe.com/28E5kD3m991odIEcAd5kk02", yearly: "https://buy.stripe.com/7sYaEX4qda5scEAdEh5kk03" },
+          signature: { monthly: "https://buy.stripe.com/7sY7sL5uhelIgUQas55kk04", yearly: "https://buy.stripe.com/8x200j1e1b9wcEA2ZD5kk05" },
+        };
+        function setCheckout(mode) {
+          document.querySelectorAll(".js-checkout").forEach((a) => {
+            const url = checkout[a.dataset.plan] && checkout[a.dataset.plan][mode];
+            if (url && url.startsWith("https://")) a.href = url;
+          });
+        }
+        setCheckout("monthly");
+
         const buttons = [...document.querySelectorAll(".billing-toggle button")];
         buttons.forEach((b) =>
           b.addEventListener("click", () => {
@@ -445,10 +439,10 @@
             buttons.forEach((x) => x.setAttribute("aria-pressed", x === b));
             document.querySelectorAll(".plan-price[data-monthly]").forEach((p) => (p.querySelector("b").textContent = p.dataset[mode]));
             document.querySelectorAll(".plan-billing[data-monthly]").forEach((p) => (p.textContent = p.dataset[mode]));
+            setCheckout(mode);
           })
         );
       }
     </script>
-    <script async src="https://js.stripe.com/v3/pricing-table.js"></script>
   </body>
 </html>
