@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- WyrmTech AI Concierge icons and tier marks. Use: <svg class="wt-icon" aria-hidden="true"><use href="/ai/design-system/icons.svg#wt-check" /></svg> -->
+  <symbol id="wt-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5" /></symbol>
+  <symbol id="wt-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></symbol>
+  <symbol id="wt-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></symbol>
+  <symbol id="wt-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4 4" /></symbol>
+  <symbol id="wt-shield" viewBox="0 0 24 24"><path d="M12 3.2 19 6v5.6c0 4.4-2.9 7.9-7 9.2-4.1-1.3-7-4.8-7-9.2V6l7-2.8Z" /><path d="m9 12.2 2.1 2.1L15.2 10" /></symbol>
+  <symbol id="wt-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.8v5M12 16.2v.1" /></symbol>
+  <symbol id="wt-mark-beta" viewBox="0 0 48 48">
+    <path d="M24 5C16.2 5 10 18 10 28c0 8.3 6.3 15 14 15s14-6.7 14-15C38 18 31.8 5 24 5Z" />
+    <path d="m10.4 25.5 5.4-2.9 4.2 4 4.8-4.8 4.3 4 4.1-3 4.4 2.3" />
+  </symbol>
+  <symbol id="wt-mark-essential" viewBox="0 0 48 48">
+    <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M10.5 9.5Q24 4.85 37.5 9.5Q37.5 32 24 42.5Q10.5 32 10.5 9.5Z" /><path d="M24 16.7V29.9" />
+  </symbol>
+  <symbol id="wt-mark-select" viewBox="0 0 48 48">
+    <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M15 18Q24 14.9 33 18Q33 33 24 40Q15 33 15 18Z" /><path d="M24 22.8V31.6" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M6 7Q15 3.9 24 7Q24 22 15 29Q6 22 6 7Z" /><path d="M15 11.8V20.6" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M24 7Q33 3.9 42 7Q42 22 33 29Q24 22 24 7Z" /><path d="M33 11.8V20.6" />
+  </symbol>
+  <symbol id="wt-mark-signature" viewBox="0 0 48 48">
+    <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M17 24Q24 21.6 31 24Q31 35.6 24 41Q17 35.6 17 24Z" /><path d="M24 27.7V34.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M10 15Q17 12.6 24 15Q24 26.6 17 32Q10 26.6 10 15Z" /><path d="M17 18.7V25.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M24 15Q31 12.6 38 15Q38 26.6 31 32Q24 26.6 24 15Z" /><path d="M31 18.7V25.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M3 6Q10 3.6 17 6Q17 17.6 10 23Q3 17.6 3 6Z" /><path d="M10 9.7V16.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M17 6Q24 3.6 31 6Q31 17.6 24 23Q17 17.6 17 6Z" /><path d="M24 9.7V16.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M31 6Q38 3.6 45 6Q45 17.6 38 23Q31 17.6 31 6Z" /><path d="M38 9.7V16.5" />
+  </symbol>
+</svg>

@@ -1,553 +1,120 @@
-.signup-main {
-  padding-bottom: 72px;
-}
-.signup-intro {
-  padding-block: 62px 50px;
-}
-.signup-intro .eyebrow,
-.signup-offering .eyebrow,
-.signup-checkout-heading .eyebrow,
-.signup-action .eyebrow {
-  color: var(--blue);
-  margin-bottom: 18px;
-}
-.signup-intro h1 {
-  font-size: clamp(42px, 4.8vw, 62px);
-  line-height: 1.08;
-}
-.signup-lead {
-  max-width: 800px;
-  margin-top: 24px;
-  color: var(--muted);
-  font-size: 18px;
-  line-height: 1.7;
-}
-.signup-choices {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 30px;
-}
-.signup-choices a {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  padding: 18px 20px;
-  border: 1px solid var(--line);
-  border-top: 2px solid var(--blue);
-  border-radius: 5px;
-  background: var(--panel);
-}
-.signup-choices a:hover {
-  border-color: var(--blue);
-}
-.signup-choices strong {
-  font-size: 17px;
-  letter-spacing: -0.02em;
-}
-.signup-choices span {
-  color: var(--muted);
-  font-size: 12px;
-}
-.signup-choices b {
-  margin-top: 12px;
-  color: var(--blue);
-  font-size: 13px;
-  font-weight: 600;
-}
-.signup-service-section {
-  display: grid;
-  gap: 20px;
-  align-items: start;
-}
-.signup-service-section + .signup-service-section {
-  margin-top: 44px;
-}
-.signup-offering {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 40px;
-  min-width: 0;
-  padding: 32px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--panel);
-}
-.signup-offering h2 {
-  font-size: clamp(30px, 3vw, 38px);
-  line-height: 1.14;
-}
-.signup-service-name {
-  margin-top: 7px;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-.signup-offering-promise {
-  margin-top: 20px;
-  color: var(--blue);
-  font-size: 19px;
-  font-weight: 500;
-  letter-spacing: -0.02em;
-}
-.signup-offering-copy {
-  margin-top: 16px;
-  color: var(--muted);
-  font-size: 15px;
-}
-.signup-included {
-  padding-top: 0;
-}
-.signup-included::before {
-  display: none;
-}
-.signup-included h3 {
-  margin-bottom: 22px;
-  color: var(--blue);
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: 0.03em;
-}
-.signup-benefits {
-  display: grid;
-  gap: 22px;
-  margin: 0;
+/*
+  Sign-up page: only what ../design-system/components.css doesn't cover.
+  Values come from ../design-system/tokens.css; nothing here uses a raw colour.
+*/
+
+/* Tabs wait for the page script. Without JavaScript the tabs stay hidden, both pricing panels show,
+   and each question group keeps its own heading. */
+html:not(.tabs-ready) .signup-tabs { display: none; }
+.tabs-ready .signup-faq-topic {
+  position: absolute;
+  width: 1px;
+  height: 1px;
   padding: 0;
-  list-style: none;
-}
-.signup-benefits li {
-  display: grid;
-  grid-template-columns: 24px minmax(0, 1fr);
-  gap: 15px;
-}
-.signup-benefits svg {
-  width: 22px;
-  height: 22px;
-  color: var(--blue);
-  margin-top: 1px;
-}
-.signup-benefits h4 {
-  margin: 0;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1.4;
-}
-.signup-benefits p {
-  margin-top: 5px;
-  color: var(--muted);
-  font-size: 14px;
-}
-.signup-checkout {
-  min-width: 0;
-  border: 1px solid #426074;
-  border-radius: 8px;
+  margin: -1px;
   overflow: hidden;
-  background: var(--ink);
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }
-.signup-checkout-heading {
-  padding: 30px 28px 25px;
-  background: var(--panel);
-  border-bottom: 1px solid var(--line);
+html:not(.tabs-ready) #credits-panel { padding-top: var(--wt-section); }
+
+/* Title. The lede is long, so it keeps a reading measure, and on phones the block reads from the left
+   rather than as a dozen centred lines. The line break in the title only helps on wide screens. */
+.signup-pricing .wt-title-block .wt-lead { max-width: 56ch; }
+.signup-intro { max-width: 64ch; margin-inline: auto; color: var(--wt-text-3); font-size: var(--wt-text-sm); line-height: var(--wt-leading-list); }
+@media (max-width: 680px) {
+  .signup-title br { display: none; }
+  .signup-pricing .wt-title-block { justify-items: start; text-align: start; }
+  .signup-intro { margin-inline: 0; }
 }
-.signup-checkout-heading .eyebrow {
-  margin-bottom: 12px;
+
+/* Lists and ledger details wrap like paragraphs, so a last line never holds a single word. */
+.wt-checklist li,
+.wt-ledger__detail { text-wrap: pretty; }
+
+/* Plan cards */
+.wt-plan__mark { stroke-width: 1.5; }
+.signup-plan-family { margin-top: var(--wt-space-1); }
+.signup-price-alt { display: block; margin-top: var(--wt-space-1); color: var(--wt-text-2); }
+.wt-plan__alt { display: inline-flex; align-items: center; gap: var(--wt-space-1); }
+.wt-plan__alt .wt-icon { width: 14px; height: 14px; }
+
+/* Under the plan cards: the guarantee beside the pricing and checkout notes. */
+.signup-plans-foot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--wt-space-5) var(--wt-space-7);
+  align-items: start;
+  margin-top: var(--wt-space-6);
 }
-.signup-checkout-heading h2 {
-  font-size: 29px;
-  line-height: 1.2;
+.signup-plans-foot .wt-callout { inline-size: auto; }
+.signup-notes { display: grid; gap: var(--wt-space-3); }
+@media (max-width: 900px) {
+  .signup-plans-foot { grid-template-columns: minmax(0, 1fr); }
 }
-.signup-checkout-heading > h2 + p {
-  color: var(--muted);
-  font-size: 14px;
-  margin-top: 9px;
+
+/* Compare table */
+.signup-after { padding-top: var(--wt-section); }
+.signup-compare-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--wt-space-5);
+  margin-bottom: var(--wt-space-5);
 }
-.signup-plan-summary {
+.signup-compare-find { flex: 0 1 300px; }
+.signup-compare-find .wt-search { max-width: none; }
+.signup-compare-status { min-height: 1.5em; margin-top: var(--wt-space-2); }
+@media (max-width: 560px) {
+  .signup-compare-find { flex-basis: 100%; }
+}
+/* While the table scrolls sideways, the one cell that spans every plan starts at the left so it stays in view. */
+@media (max-width: 900px) {
+  .wt-table .signup-compare-span { text-align: left; }
+}
+
+/* Credits */
+.signup-copy { max-width: var(--wt-measure); color: var(--wt-text-2); }
+.signup-spend { margin-top: var(--wt-space-4); }
+.signup-rules {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 9px;
-  margin: 20px 0 0;
-  padding: 0;
-  list-style: none;
+  gap: var(--wt-space-6);
+  margin-top: var(--wt-space-8);
+  padding-top: var(--wt-space-6);
+  border-top: 1px solid var(--wt-border);
 }
-.signup-plan-summary li {
-  display: flex;
-  flex-direction: column;
-  padding: 14px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: var(--ink);
-}
-.signup-plan-summary strong {
-  font-size: 14px;
-}
-.signup-plan-summary span {
-  min-height: 34px;
-  margin-top: 5px;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.4;
-}
-.signup-plan-summary b {
-  margin-top: 10px;
-  color: var(--blue);
-  font-size: 14px;
-  white-space: nowrap;
-}
-.signup-plan-summary small {
+.signup-rules p { color: var(--wt-text-2); font-size: var(--wt-text-sm); line-height: var(--wt-leading-list); }
+.signup-rules strong {
   display: block;
-  margin-top: 2px;
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 400;
-}
-.signup-pricing {
-  padding: 24px 12px 12px;
-}
-.signup-pricing stripe-pricing-table {
-  display: block;
-  width: 100%;
-}
-.signup-checkout-footer {
-  margin: 0 28px;
-  padding: 22px 0 26px;
-  border-top: 1px solid var(--line);
-}
-.signup-payment-note {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 12px;
-  color: var(--muted);
-}
-.signup-payment-note svg {
-  width: 15px;
-  height: 15px;
-  flex-shrink: 0;
-}
-.signup-billing-note {
-  color: var(--muted);
-  font-size: 12px;
-  margin-top: 10px;
-}
-.signup-text-link,
-.signup-no-script a {
-  color: var(--blue);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.signup-text-link {
-  display: inline-block;
-  font-size: 14px;
-  margin-top: 20px;
-}
-.signup-text-link:hover,
-.signup-no-script a:hover {
-  color: var(--text);
-}
-.signup-no-script {
-  padding: 20px 16px;
-  color: var(--muted);
-  font-size: 14px;
-}
-.signup-scope {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  padding: 20px 32px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--panel);
-}
-.signup-scope p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.6;
-}
-.signup-scope strong {
-  display: block;
-  margin-bottom: 4px;
-  color: var(--text);
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  margin-bottom: var(--wt-space-2);
+  color: var(--wt-text);
+  font-size: var(--wt-text-body);
+  font-weight: var(--wt-weight-semibold);
 }
 .signup-action {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 32px;
-  padding: 28px 32px;
-  border: 1px solid #426074;
-  border-radius: 8px;
-  background: var(--ink);
+  gap: var(--wt-space-5) var(--wt-space-7);
+  margin-top: var(--wt-space-8);
 }
-.signup-action .eyebrow {
-  margin-bottom: 10px;
+.signup-action p { max-width: var(--wt-measure); margin-top: var(--wt-space-3); color: var(--wt-text-2); }
+@media (max-width: 900px) {
+  .signup-rules { grid-template-columns: minmax(0, 1fr); gap: var(--wt-space-5); }
 }
-.signup-action h3 {
-  font-size: 26px;
-}
-.signup-action p:last-child {
-  max-width: 560px;
-  margin-top: 9px;
-  color: var(--muted);
-  font-size: 14px;
-}
-.signup-action .button {
-  flex-shrink: 0;
-}
-.signup-terms {
-  margin-top: 44px;
-}
-.signup-guarantee {
-  margin-top: 12px;
-  color: var(--muted);
-  font-size: 14px;
-}
-.signup-guarantee strong {
-  color: var(--text);
-}
-.signup-terms h2 {
-  font-size: 26px;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-}
-.signup-terms-lead {
-  max-width: 650px;
-  margin: 9px 0 20px;
-  color: var(--muted);
-  font-size: 14px;
-}
-.signup-first-conversation {
-  display: flex;
-  align-items: start;
-  gap: 18px;
-  margin-top: 44px;
-  padding: 28px 30px;
-  border-left: 2px solid var(--blue);
-  background: var(--panel);
-}
-.signup-small-mark {
-  color: var(--blue);
-  font-size: 24px;
-  line-height: 1;
-}
-.signup-first-conversation h2 {
-  font-size: 20px;
-  line-height: 1.3;
-  letter-spacing: -0.02em;
-}
-.signup-first-conversation p {
-  max-width: 900px;
-  margin-top: 9px;
-  color: var(--muted);
-  font-size: 14px;
-}
-@media (max-width: 1000px) {
-  .signup-offering {
-    padding: 26px;
-  }
-  .signup-checkout-heading {
-    padding-inline: 22px;
-  }
-  .signup-checkout-footer {
-    margin-inline: 22px;
-  }
-}
-@media (max-width: 800px) {
-  .signup-main {
-    max-width: 620px;
-    padding-bottom: 44px;
-  }
-  .signup-intro {
-    padding-block: 44px 34px;
-  }
-  .signup-intro h1 {
-    font-size: clamp(38px, 6.5vw, 52px);
-  }
-  .signup-lead {
-    font-size: 16px;
-    margin-top: 20px;
-  }
-  .signup-choices {
-    grid-template-columns: 1fr;
-    margin-top: 24px;
-  }
-  .signup-choices a {
-    padding: 16px 18px;
-  }
-  .signup-choices b {
-    margin-top: 4px;
-  }
-  .signup-offering {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-    padding: 28px;
-  }
-  .signup-service-section + .signup-service-section {
-    margin-top: 34px;
-  }
-  .signup-included {
-    padding-top: 28px;
-  }
-  .signup-included::before {
-    display: block;
-    height: 1px;
-    margin-bottom: 25px;
-    background: var(--line);
-    content: "";
-  }
-  .signup-plan-summary {
-    grid-template-columns: 1fr;
-  }
-  .signup-plan-summary li {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 2px 12px;
-  }
-  .signup-plan-summary span {
-    min-height: 0;
-  }
-  .signup-plan-summary b {
-    grid-column: 2;
-    grid-row: 1 / 3;
-    align-self: center;
-    margin-top: 0;
-    text-align: right;
-  }
-  .signup-scope {
-    grid-template-columns: 1fr;
-    gap: 15px;
-    padding: 22px 26px;
-  }
-  .signup-action {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-    padding: 26px;
-  }
-  .signup-first-conversation {
-    margin-top: 32px;
-    padding: 23px;
-    gap: 12px;
-  }
-  .footer {
-    flex-wrap: wrap;
-    gap: 14px;
-  }
-}
-@media (max-width: 380px) {
-  .signup-intro h1 {
-    font-size: 34px;
-  }
-  .signup-pricing {
-    padding-inline: 0;
-  }
-  .signup-offering {
-    padding: 22px;
-  }
-  .signup-plan-summary li {
-    display: flex;
-  }
-  .signup-plan-summary b {
-    align-self: flex-start;
-    margin-top: 8px;
-    text-align: left;
-  }
+@media (max-width: 680px) {
+  .signup-action { flex-direction: column; align-items: flex-start; }
 }
 
-/* Pricing layout (Dec 2026): tabs, plan cards, compare table, FAQ. */
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.pricing-page .pricing-intro { padding-block: 75px 0; }
-.pricing-page .pricing-intro h1 { font-size: clamp(46px, 5.2vw, 72px); }
-.pricing-page .signup-lead { color: #d0dee7; }
-.pricing-tabs { display: inline-flex; margin-top: 40px; padding: 4px; background: var(--brief-panel); }
-.pricing-tabs a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 26px; font-size: 15px; font-weight: 600; color: #d0dee7; }
-.pricing-tabs a[aria-selected="true"] { background: var(--brief-accent); color: var(--brief-ink); }
-html:not(.tabs-ready) .pricing-tabs { display: none; }
-.pricing-tabs-wrap { display: flex; justify-content: center; }
-.pricing-panel { padding-top: 36px; }
-.pricing-panel[hidden] { display: none; }
-.pricing-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 20px 32px; flex-wrap: wrap; margin-bottom: 22px; }
-.pricing-toolbar p { max-width: 640px; color: #d0dee7; font-size: 15px; }
-.plan-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: #395164; border: 1px solid #395164; }
-.plan-card { display: flex; flex-direction: column; padding: 30px 26px 34px; background: var(--brief-panel); scroll-margin-top: 24px; }
-.plan-card:first-child { background: var(--brief-panel-light); }
-.plan-family { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: #c3e8fa; font-size: 14px; font-weight: 600; }
-.plan-badge { padding: 2px 8px; border: 1px solid var(--brief-accent); color: var(--brief-accent); font-size: 12px; font-weight: 500; }
-.pricing-page .plan-card h2 { margin-top: 8px; font-size: clamp(32px, 2.8vw, 40px); line-height: 1.05; }
-.plan-tagline { min-height: 3.2em; margin-top: 12px; color: #d0dee7; font-size: 15px; line-height: 1.55; }
-.plan-price { margin-top: 22px; display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
-.plan-price b { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: clamp(38px, 3.4vw, 48px); letter-spacing: -0.03em; line-height: 1; }
-.plan-from { color: #d0dee7; font-size: 14px; }
-.plan-billing { min-height: 4.5em; margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.5; }
-.pricing-page .plan-cta { width: 100%; margin-top: 18px; }
-.plan-billing-alt { display: block; margin-top: 4px; color: #d0dee7; }
-.plan-cta-alt { display: block; min-height: 22px; margin-top: 12px; color: var(--brief-accent); font-size: 14px; font-weight: 600; text-align: center; }
-.plan-cta-alt:hover { text-decoration: underline; }
-.plan-list-lead { margin-top: 26px; font-size: 14px; font-weight: 600; }
-.plan-list { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
-.plan-list li { position: relative; padding-left: 24px; color: #d0dee7; font-size: 14px; line-height: 1.5; }
-.plan-list li::before { content: ""; position: absolute; left: 2px; top: 6px; width: 10px; height: 5px; border-left: 1.5px solid var(--brief-accent); border-bottom: 1.5px solid var(--brief-accent); transform: rotate(-45deg); }
-.pricing-footnote { margin-top: 18px; max-width: 900px; color: var(--muted); font-size: 13px; line-height: 1.6; }
-.pricing-footnote strong { color: var(--text); }
+/* Questions */
+.signup-faq-head { margin-bottom: 0; }
+.signup-faq-note { margin-bottom: var(--wt-space-5); }
 
-.compare { margin-top: 80px; }
-.pricing-page .compare h2, .pricing-page .faq > h2 { font-size: clamp(34px, 3.4vw, 48px); margin-bottom: 26px; }
-.compare-scroll { overflow-x: auto; }
-.compare-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
-.compare-table thead th { position: sticky; top: 0; z-index: 1; padding: 16px 12px; background: var(--brief-ink); border-bottom: 1px solid #395164; text-align: center; font-size: 16px; font-weight: 600; }
-.compare-table thead th a { display: block; margin-top: 6px; color: #c3e8fa; font-size: 13px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
-.compare-table tbody th { padding: 13px 12px 13px 0; text-align: left; font-weight: 400; color: #d0dee7; width: 34%; }
-.compare-table td { padding: 13px 12px; text-align: center; color: var(--text); white-space: nowrap; }
-.compare-table tbody tr { border-bottom: 1px solid var(--line); }
-.compare-table .compare-span { color: #d0dee7; }
-.compare-group th { padding: 30px 0 10px !important; color: var(--text) !important; font-weight: 600 !important; font-size: 15px; }
-
-.pricing-page .signup-checkout { margin-top: 80px; }
-.credits-head { max-width: 820px; }
-.pricing-page .credits-head h2 { font-size: clamp(37px, 3.7vw, 52px); }
-.credits-head .signup-offering-copy { margin-top: 14px; color: #d0dee7; }
-.credits-subhead { margin-top: 44px; font-size: 18px; }
-.credit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin-top: 16px; background: #395164; border: 1px solid #395164; }
-.credit-grid article { padding: 24px; background: var(--brief-panel); }
-.credit-grid h4 { margin: 0; font-size: 17px; }
-.credit-grid p { margin-top: 8px; color: #d0dee7; font-size: 14px; }
-.pricing-page .credit-rules { margin-top: 24px; border-radius: 0; }
-.pricing-page #credits-panel .signup-action { margin-top: 24px; border-radius: 0; }
-
-.faq { margin-top: 90px; }
-.faq-group { display: grid; grid-template-columns: 260px minmax(0, 1fr); column-gap: 40px; padding-block: 26px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
-.faq-group h3 { grid-row: span 20; font-size: 18px; }
-.faq-note { color: var(--muted); font-size: 14px; margin-bottom: 8px; }
-.faq details { border-bottom: 1px solid var(--line); }
-.faq details:last-child { border-bottom: 0; }
-.faq summary { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; cursor: pointer; font-size: 16px; font-weight: 600; list-style: none; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; color: var(--brief-accent); font-size: 22px; font-weight: 400; }
-.faq details[open] summary::after { content: "−"; }
-.faq details p { max-width: 760px; padding-bottom: 14px; color: #d0dee7; font-size: 15px; line-height: 1.65; }
-.closing-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 28px; margin-top: 22px; }
-
-@media (max-width: 1080px) {
-  .plan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 800px) {
-  .pricing-page .pricing-intro { padding-block: 55px 0; }
-  .credit-grid { grid-template-columns: 1fr; }
-  .faq-group { grid-template-columns: 1fr; }
-  .faq-group h3 { grid-row: auto; margin-bottom: 6px; }
-}
-@media (max-width: 600px) {
-  .plan-grid { grid-template-columns: 1fr; }
-  .plan-tagline, .plan-billing { min-height: 0; }
-  .pricing-tabs { display: flex; }
-  .pricing-tabs a { flex: 1; justify-content: center; }
-    }
-.checkout-note { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; margin-top: 14px; color: var(--muted); font-size: 13px; }
-.checkout-note .signup-payment-note { display: inline-flex; align-items: center; gap: 8px; }
-.checkout-note svg { width: 16px; height: 16px; }
+/* Closing: the heading beside the invitation and its two actions. */
+.signup-closing { row-gap: var(--wt-space-5); align-items: end; }
+.signup-closing__body { display: grid; justify-items: start; gap: var(--wt-space-5); }
+.signup-closing__body p { max-width: var(--wt-measure); color: var(--wt-text-2); }
+.signup-actions { display: flex; flex-wrap: wrap; gap: var(--wt-space-3) var(--wt-space-4); }

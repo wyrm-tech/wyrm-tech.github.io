@@ -1,0 +1,202 @@
+/*
+  WyrmTech AI Concierge design system: tokens.
+  Load this file first, then components.css. Every value a page needs comes from here.
+  Fonts: Source Serif 4 and Hanken Grotesk, both SIL Open Font License, self-hosted in /assets/fonts.
+*/
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../../assets/fonts/source-serif-4-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../../assets/fonts/source-serif-4-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../../assets/fonts/hanken-grotesk-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../../assets/fonts/hanken-grotesk-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  color-scheme: dark;
+
+  /* Palette: WyrmTech night navy, slate text, one sky accent. Use the roles below, not these. */
+  --wt-navy-950: #081421;
+  --wt-navy-900: #0c1a29;
+  --wt-navy-850: #0f2132;
+  --wt-navy-800: #152a3d;
+  --wt-navy-700: #1c344a;
+  --wt-navy-600: #24394d;
+  --wt-navy-500: #395164;
+  --wt-slate-400: #7f93a5;
+  --wt-slate-300: #9db0c0;
+  --wt-slate-200: #c6d4de;
+  --wt-slate-50: #f3f7fa;
+  --wt-sky-300: #a9dbf4;
+  --wt-sky-200: #c3e8fa;
+  --wt-sky-700: #2f6585;
+  --wt-paper-100: #eef4f7;
+  --wt-paper-200: #e3ecf1;
+  --wt-paper-300: #c9d7e0;
+  --wt-paper-400: #a9bccb;
+  --wt-gold-300: #dfc497;
+  --wt-mint-300: #b0d9cc;
+  --wt-coral-300: #f2a99c;
+  --wt-coral-700: #a8402f;
+
+  /* Surfaces: each step up is one layer closer to the reader. */
+  --wt-bg: var(--wt-navy-950);            /* page */
+  --wt-surface-1: var(--wt-navy-900);     /* tracks, inputs, sunken bands */
+  --wt-surface-2: var(--wt-navy-850);     /* cards and panels */
+  --wt-surface-3: var(--wt-navy-800);     /* hover, the selected segment */
+  --wt-surface-4: var(--wt-navy-700);     /* badges, pressed */
+  --wt-border: var(--wt-navy-600);        /* card edges, table rules */
+  --wt-border-strong: var(--wt-navy-500); /* secondary buttons, input hover */
+
+  /* Text: contrast measured on --wt-surface-2. */
+  --wt-text: var(--wt-slate-50);          /* 15.2:1, headings and body */
+  --wt-text-2: var(--wt-slate-200);       /* 10.8:1, supporting copy, feature lists */
+  --wt-text-3: var(--wt-slate-300);       /* 7.3:1, row labels, notes */
+  --wt-text-4: var(--wt-slate-400);       /* 5.2:1, placeholders and "not included" marks only */
+
+  /* Accent and status */
+  --wt-accent: var(--wt-sky-300);         /* primary actions, included checks, focus, selection */
+  --wt-accent-hover: var(--wt-sky-200);
+  --wt-on-accent: var(--wt-navy-950);     /* 12.5:1 on --wt-accent */
+  --wt-link: var(--wt-sky-300);
+  --wt-highlight: var(--wt-gold-300);     /* limited availability: the Beta Program's 30 places */
+  --wt-success: var(--wt-mint-300);
+  --wt-danger: var(--wt-coral-300);
+  --wt-focus: var(--wt-sky-300);
+
+  /* Buttons */
+  --wt-button-bg: var(--wt-accent);
+  --wt-button-bg-hover: var(--wt-accent-hover);
+  --wt-button-text: var(--wt-on-accent);
+
+  /* Type */
+  --wt-font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --wt-font-ui: "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wt-font-code: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --wt-text-display: clamp(2.75rem, 1.55rem + 3.2vw, 4rem);     /* 44 to 64: page title */
+  --wt-text-h2: clamp(2.125rem, 1.45rem + 1.9vw, 3.25rem);       /* 34 to 52: section title */
+  --wt-text-h3: clamp(1.75rem, 1.55rem + 0.6vw, 2rem);           /* 28 to 32: plan name */
+  --wt-text-h4: clamp(1.375rem, 1.27rem + 0.3vw, 1.5625rem);     /* 22 to 25: group heading */
+  --wt-text-price: 1.5rem;     /* 24: prices */
+  --wt-text-lead: 1.125rem;    /* 18: ledes */
+  --wt-text-body: 1rem;        /* 16: body */
+  --wt-text-sm: 0.9375rem;     /* 15: lists, tables, controls */
+  --wt-text-xs: 0.8125rem;     /* 13: captions, badges, segmented control */
+
+  --wt-leading-display: 1.08;
+  --wt-leading-heading: 1.15;
+  --wt-leading-snug: 1.35;
+  --wt-leading-body: 1.55;
+  --wt-leading-list: 1.6;
+
+  --wt-tracking-display: -0.018em;
+  --wt-tracking-heading: -0.012em;
+  --wt-tracking-caption: 0.01em;
+
+  --wt-weight-display: 500;
+  --wt-weight-regular: 400;
+  --wt-weight-medium: 500;
+  --wt-weight-semibold: 600;
+  --wt-weight-bold: 700;
+
+  /* Space: a 4px base. Groups use 8 to 24, sections 64 and up. */
+  --wt-space-1: 4px;
+  --wt-space-2: 8px;
+  --wt-space-3: 12px;
+  --wt-space-4: 16px;
+  --wt-space-5: 24px;
+  --wt-space-6: 32px;
+  --wt-space-7: 48px;
+  --wt-space-8: 64px;
+  --wt-space-9: 96px;
+  --wt-space-10: 128px;
+  --wt-section: clamp(64px, 4rem + 4vw, 128px);
+
+  /* Layout */
+  --wt-page-max: 1296px;
+  --wt-gutter: clamp(20px, 5vw, 72px);
+  --wt-narrow: 680px;   /* FAQ and reading columns */
+  --wt-measure: 60ch;
+  --wt-header-height: 64px;
+
+  /* Radius */
+  --wt-radius-xs: 6px;    /* badges, tags */
+  --wt-radius-sm: 8px;    /* buttons */
+  --wt-radius-md: 12px;   /* inputs, segmented control */
+  --wt-radius-lg: 16px;   /* callouts, small panels */
+  --wt-radius-xl: 24px;   /* plan cards, large panels */
+  --wt-radius-pill: 999px;
+
+  /* Depth: flat by default; shadows only for things that float over content. */
+  --wt-shadow-float: 0 16px 40px -16px rgb(2 8 15 / 0.7), 0 2px 6px rgb(2 8 15 / 0.35);
+
+  /* Motion: exponential ease-out from a visible default. */
+  --wt-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --wt-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --wt-duration-fast: 140ms;
+  --wt-duration-base: 240ms;
+  --wt-duration-slow: 420ms;
+}
+
+/* Paper scheme: for proof and case-study bands, and print. Apply to any section. */
+.wt-scheme-paper {
+  color-scheme: light;
+  --wt-bg: var(--wt-paper-100);
+  --wt-surface-1: var(--wt-paper-200);
+  --wt-surface-2: #ffffff;
+  --wt-surface-3: #f5f9fb;
+  --wt-surface-4: var(--wt-paper-200);
+  --wt-border: var(--wt-paper-300);
+  --wt-border-strong: var(--wt-paper-400);
+  --wt-text: var(--wt-navy-950);
+  --wt-text-2: #2b4255;
+  --wt-text-3: #4a6174;
+  --wt-text-4: #4d6276;
+  --wt-accent: var(--wt-sky-700);
+  --wt-accent-hover: #24506b;
+  --wt-on-accent: #ffffff;
+  --wt-link: var(--wt-sky-700);
+  --wt-highlight: #7a5a1e;
+  --wt-success: #2f6b58;
+  --wt-danger: var(--wt-coral-700);
+  --wt-focus: var(--wt-sky-700);
+  --wt-button-bg: var(--wt-navy-950);
+  --wt-button-bg-hover: var(--wt-navy-800);
+  --wt-button-text: var(--wt-slate-50);
+  background: var(--wt-bg);
+  color: var(--wt-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --wt-duration-fast: 0ms;
+    --wt-duration-base: 0ms;
+    --wt-duration-slow: 0ms;
+  }
+}

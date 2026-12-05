@@ -116,16 +116,17 @@
   document.addEventListener("fullscreenchange", () => {
     const active = Boolean(document.fullscreenElement);
     fullscreenToggle.setAttribute("aria-pressed", String(active));
-    fullscreenToggle.textContent = active ? "Exit full screen ⤢" : "Full screen ⤢";
+    fullscreenToggle.textContent = active ? "Exit full screen" : "Full screen";
   });
   document.getElementById("print-deck").addEventListener("click", () => window.print());
 
-  // Pricing snapshot verified against Stripe on 2026-10-21. Volume tiers apply
-  // the selected per-seat rate to every seat. Annual prices are 10× monthly.
+  // Monthly per-person rates from the live Stripe catalog, checked 2026-12-04.
+  // Volume tiers in bands of three people (1–3, 4–6, … 16+) apply the band's
+  // rate to every seat. Yearly prices are 10× monthly; credits arrive monthly.
   const advisoryPrices = {
-    essential: [100, 95, 90, 85, 80, 75],
-    select: [300, 285, 270, 255, 240, 225],
-    signature: [1000, 950, 900, 850, 800, 750],
+    essential: [300, 285, 270, 255, 240, 225],
+    select: [1000, 950, 900, 850, 800, 750],
+    signature: [4000, 3800, 3600, 3400, 3200, 3000],
   };
   const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
   function updateAdvisory() {
