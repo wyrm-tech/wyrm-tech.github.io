@@ -3,8 +3,7 @@
   Values come from ../design-system/tokens.css; nothing here uses a raw colour.
 */
 
-/* Tabs wait for the page script. Without JavaScript the tabs stay hidden, both pricing panels show,
-   and each question group keeps its own heading. */
+/* Tabs wait for the page script. Without JavaScript the tabs stay hidden and each question group shows with its own heading. */
 html:not(.tabs-ready) .signup-tabs { display: none; }
 .tabs-ready .signup-faq-topic {
   position: absolute;
@@ -17,7 +16,6 @@ html:not(.tabs-ready) .signup-tabs { display: none; }
   white-space: nowrap;
   border: 0;
 }
-html:not(.tabs-ready) #credits-panel { padding-top: var(--wt-section); }
 
 /* Title. The lede is long, so it keeps a reading measure, and on phones the block reads from the left
    rather than as a dozen centred lines. The line break in the title only helps on wide screens. */
@@ -73,40 +71,6 @@ html:not(.tabs-ready) #credits-panel { padding-top: var(--wt-section); }
 /* While the table scrolls sideways, the one cell that spans every plan starts at the left so it stays in view. */
 @media (max-width: 900px) {
   .wt-table .signup-compare-span { text-align: left; }
-}
-
-/* Credits */
-.signup-copy { max-width: var(--wt-measure); color: var(--wt-text-2); }
-.signup-spend { margin-top: var(--wt-space-4); }
-.signup-rules {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--wt-space-6);
-  margin-top: var(--wt-space-8);
-  padding-top: var(--wt-space-6);
-  border-top: 1px solid var(--wt-border);
-}
-.signup-rules p { color: var(--wt-text-2); font-size: var(--wt-text-sm); line-height: var(--wt-leading-list); }
-.signup-rules strong {
-  display: block;
-  margin-bottom: var(--wt-space-2);
-  color: var(--wt-text);
-  font-size: var(--wt-text-body);
-  font-weight: var(--wt-weight-semibold);
-}
-.signup-action {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--wt-space-5) var(--wt-space-7);
-  margin-top: var(--wt-space-8);
-}
-.signup-action p { max-width: var(--wt-measure); margin-top: var(--wt-space-3); color: var(--wt-text-2); }
-@media (max-width: 900px) {
-  .signup-rules { grid-template-columns: minmax(0, 1fr); gap: var(--wt-space-5); }
-}
-@media (max-width: 680px) {
-  .signup-action { flex-direction: column; align-items: flex-start; }
 }
 
 /* Questions */

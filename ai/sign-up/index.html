@@ -21,7 +21,7 @@
     <link rel="preload" href="../../assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../design-system/tokens.css" />
     <link rel="stylesheet" href="../design-system/components.css" />
-    <link rel="stylesheet" href="styles.css?v=20261205-system" />
+    <link rel="stylesheet" href="styles.css?v=20261211-faq" />
     <script src="../design-system/components.js" defer></script>
   </head>
   <body class="wt signup-page">
@@ -49,14 +49,10 @@
               We get you there with your company’s own marketplace of AI plugins, set up for you and ready to use within 30 days. Every plan also includes credits each month, which you spend on the help you
               choose: a consultation, answers in Slack, or plugins we build for you. New here? The Beta Program is the place to start.
             </p>
-            <div class="wt-segmented signup-tabs" role="tablist" aria-label="Plans or credits" data-wt-tabs>
-              <a class="wt-segmented__option" href="#plans" role="tab" id="tab-plans" aria-controls="plans" aria-selected="true">Plans</a>
-              <a class="wt-segmented__option" href="#credits" role="tab" id="tab-credits" aria-controls="credits-panel" aria-selected="false">Credits</a>
-            </div>
           </div>
 
           <!-- PLANS -->
-          <div class="wt-tabpanel" id="plans" role="tabpanel" aria-labelledby="tab-plans">
+          <div id="plans">
             <div class="wt-plan-grid">
               <article class="wt-plan" id="beta" aria-labelledby="beta-name">
                 <div class="wt-plan__top">
@@ -78,7 +74,7 @@
                 <div>
                   <p class="wt-plan__lead">What you get:</p>
                   <ul class="wt-checklist">
-                    <li><strong>100 credits</strong> a month per person</li>
+                    <li><strong>200 credits</strong> a month per person</li>
                     <li>Your plugin marketplace set up within 30 days, with introductory lessons</li>
                     <li>A ready-made plugin matched to your business, installed in your first month</li>
                     <li>A free 60-minute consultation and a written action plan</li>
@@ -109,9 +105,9 @@
                 <div>
                   <p class="wt-plan__lead">What you get:</p>
                   <ul class="wt-checklist">
-                    <li><strong>300 credits</strong> a month per person, shared across your team</li>
+                    <li><strong>600 credits</strong> a month per person, shared across your team</li>
                     <li>Your plugin marketplace set up within 30 days, and a ready-made plugin installed</li>
-                    <li>A free first consultation, then a 60-minute consultation any month, 800 credits per person attending</li>
+                    <li>A free first consultation, then a 60-minute consultation any month, 1,600 credits per person attending</li>
                     <li>Answers in Slack within 24 hours, paid from your credits</li>
                     <li>Tools connected, plugins fixed, and new ones built for you, priced in credits</li>
                     <li>Training on common AI concepts</li>
@@ -140,7 +136,7 @@
                 <div>
                   <p class="wt-plan__lead">Everything in Essential, plus:</p>
                   <ul class="wt-checklist">
-                    <li><strong>1,000 credits</strong> a month per person, shared across your team</li>
+                    <li><strong>2,000 credits</strong> a month per person, shared across your team</li>
                     <li>Each person’s credits cover about one consultation a month</li>
                     <li>Or a new plugin built for you about every four months</li>
                     <li>Training tailored to your workflows</li>
@@ -168,7 +164,7 @@
                 <div>
                   <p class="wt-plan__lead">Everything in Select, plus:</p>
                   <ul class="wt-checklist">
-                    <li><strong>4,000 credits</strong> a month per person, shared across your team</li>
+                    <li><strong>8,000 credits</strong> a month per person, shared across your team</li>
                     <li>Each person’s credits cover about one new plugin built for you a month</li>
                     <li>Or a larger workflow build about every six weeks</li>
                   </ul>
@@ -226,8 +222,8 @@
                   </tbody>
                   <tbody>
                     <tr class="wt-table__group"><th colspan="5" scope="rowgroup"><button class="wt-table__toggle" type="button" aria-expanded="true">Credits and help</button></th></tr>
-                    <tr><th scope="row">Credits a month, per person</th><td>100</td><td>300</td><td>1,000</td><td>4,000</td></tr>
-                    <tr><th scope="row">60-minute consultation after the first</th><td class="signup-compare-span" colspan="4">800 credits per person attending</td></tr>
+                    <tr><th scope="row">Credits a month, per person</th><td>200</td><td>600</td><td>2,000</td><td>8,000</td></tr>
+                    <tr><th scope="row">60-minute consultation after the first</th><td class="signup-compare-span" colspan="4">1,600 credits per person attending</td></tr>
                     <tr><th scope="row">Answers in Slack within 24 hours</th><td>With credits</td><td>With credits</td><td>With credits</td><td>With credits</td></tr>
                     <tr><th scope="row">Tools connected and plugins built for you</th><td>With credits</td><td>With credits</td><td>With credits</td><td>With credits</td></tr>
                     <tr><th scope="row">Check-ins at one, three, and six months</th><td><span class="wt-mark-yes"></span><span class="wt-sr-only">Included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td><td><span class="wt-mark-no"></span><span class="wt-sr-only">Not included</span></td></tr>
@@ -254,51 +250,6 @@
               </div>
             </section>
           </div>
-
-          <!-- CREDITS -->
-          <div class="wt-tabpanel" id="credits-panel" role="tabpanel" aria-labelledby="tab-credits">
-            <div class="wt-split">
-              <div>
-                <h2 class="wt-h2" id="credits">Credits with every plan</h2>
-                <p class="wt-lead">Use your credits on the help that matters most to you.</p>
-                <p class="signup-copy">
-                  When you choose a plan, you get credits each month to spend on whatever help you need: a consultation one month, a new plugin the next. If you need more, buy a top-up any
-                  time from your dashboard.
-                </p>
-              </div>
-              <div>
-                <h3 class="wt-h4">What to spend them on</h3>
-                <ul class="wt-ledger signup-spend">
-                  <li class="wt-ledger__row"><span class="wt-ledger__item">Consultations</span><span class="wt-ledger__detail">A 60-minute session with a written action plan for what to hand to AI next, priced per person attending</span></li>
-                  <li class="wt-ledger__row"><span class="wt-ledger__item">Answers in Slack</span><span class="wt-ledger__detail">Quick questions, how-tos, and fixes walked through with you</span></li>
-                  <li class="wt-ledger__row"><span class="wt-ledger__item">Connecting your tools</span><span class="wt-ledger__detail">Google Drive, Microsoft 365, and the other tools you already use</span></li>
-                  <li class="wt-ledger__row"><span class="wt-ledger__item">Improving your plugins</span><span class="wt-ledger__detail">Fixes and changes to plugins you already have</span></li>
-                  <li class="wt-ledger__row"><span class="wt-ledger__item">Training</span><span class="wt-ledger__detail">Sessions for you and your team, priced per person attending</span></li>
-                  <li class="wt-ledger__row"><span class="wt-ledger__item">Plugins built for you</span><span class="wt-ledger__detail">From a single new plugin to larger workflow automation</span></li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="signup-rules">
-              <p><strong>How many you get</strong> Each plan includes a set number of credits a month per person, shown with each plan. On a team, everyone’s credits go into one shared balance.</p>
-              <p>
-                <strong>If you run out</strong> Buy a top-up any time. Until you do, new requests pause, and we still reply in Slack within 24 hours to let you know. Your marketplace and plugins
-                keep working.
-              </p>
-              <p>
-                <strong>How long they last</strong> Included credits last six months, so you can save toward a consultation. Credits you buy as a top-up last as long as your subscription
-                is active. We use your oldest included credits first.
-              </p>
-            </div>
-
-            <div class="wt-panel signup-action">
-              <div>
-                <h3 class="wt-h3">Tell us what work you want to make easier.</h3>
-                <p>We’ll scope it with you and quote it in credits before any work starts.</p>
-              </div>
-              <a class="wt-button wt-button--lg" href="../#contact">Scope a build</a>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -310,6 +261,7 @@
             <h2 class="wt-h2" id="faq-title">Frequently asked questions</h2>
             <div class="wt-segmented signup-tabs" role="tablist" aria-label="Question topics" data-wt-tabs>
               <button class="wt-segmented__option" role="tab" id="tab-faq-plans" aria-selected="true" aria-controls="faq-plans" type="button">Plans</button>
+              <button class="wt-segmented__option" role="tab" id="tab-faq-credits" aria-selected="false" aria-controls="faq-credits" type="button">Credits</button>
               <button class="wt-segmented__option" role="tab" id="tab-faq-beta" aria-selected="false" aria-controls="faq-beta" type="button">Beta Program</button>
               <button class="wt-segmented__option" role="tab" id="tab-faq-billing" aria-selected="false" aria-controls="faq-billing" type="button">Billing</button>
             </div>
@@ -323,8 +275,8 @@
                 <div class="wt-accordion__body">
                   <p>New here? The Beta Program is the place to start. It’s our starting plan, for one person or a whole team, offered for a limited time to our first 30 clients.</p>
                   <p>
-                    AI Advisory is for owners and teams who want AI taking routine work off their plates, with private guidance tied to their own work. Essential includes 300 credits a month per
-                    person and shared training on common concepts. Select includes 1,000 credits and Signature 4,000, each a month per person, with training tailored to your workflows.
+                    AI Advisory is for owners and teams who want AI taking routine work off their plates, with private guidance tied to their own work. Essential includes 600 credits a month per
+                    person and shared training on common concepts. Select includes 2,000 credits and Signature 8,000, each a month per person, with training tailored to your workflows.
                   </p>
                 </div>
               </details>
@@ -343,7 +295,7 @@
                 <div class="wt-accordion__body">
                   <p>
                     Each consultation defines your next plugin and updates the roadmap for your company, and you get the action plan in writing afterwards. Your first one is free. After that, each
-                    costs 800 credits for each person attending, and you decide month by month. Save your monthly credits toward one, or top up any time.
+                    costs 1,600 credits for each person attending, and you decide month by month. Save your monthly credits toward one, or top up any time.
                   </p>
                 </div>
               </details>
@@ -360,6 +312,62 @@
                 <summary>Do I need a technical background?</summary>
                 <div class="wt-accordion__body">
                   <p>No. You can build your first plugin yourself, no technical background needed, and you can ask questions in Slack and get a response within 24 hours, paid from your credits.</p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="wt-tabpanel wt-faq__group" id="faq-credits" role="tabpanel" aria-labelledby="tab-faq-credits">
+            <h3 class="wt-h4 signup-faq-topic" id="credits">Credits</h3>
+            <div class="wt-accordion">
+              <details>
+                <summary>How do credits work?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    Every plan comes with credits each month, so you can use them on the help that matters most to you: a consultation one month, a new plugin the next. If you need more, buy a
+                    top-up any time from your dashboard.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>What can I spend credits on?</summary>
+                <div class="wt-accordion__body">
+                  <ul class="wt-checklist">
+                    <li><strong>Consultations:</strong> a 60-minute session with a written action plan for what to hand to AI next, priced per person attending</li>
+                    <li><strong>Answers in Slack:</strong> quick questions, how-tos, and fixes walked through with you</li>
+                    <li><strong>Connecting your tools:</strong> Google Drive, Microsoft 365, and the other tools you already use</li>
+                    <li><strong>Improving your plugins:</strong> fixes and changes to plugins you already have</li>
+                    <li><strong>Training:</strong> sessions for you and your team, priced per person attending</li>
+                    <li><strong>Plugins built for you:</strong> from a single new plugin to larger workflow automation</li>
+                  </ul>
+                </div>
+              </details>
+              <details>
+                <summary>How many credits do I get?</summary>
+                <div class="wt-accordion__body">
+                  <p>Each plan includes a set number of credits a month per person, shown with each plan. On a team, everyone’s credits go into one shared balance.</p>
+                </div>
+              </details>
+              <details>
+                <summary>What happens if I run out?</summary>
+                <div class="wt-accordion__body">
+                  <p>Buy a top-up any time. Until you do, new requests pause, and we still reply in Slack within 24 hours to let you know. Your marketplace and plugins keep working.</p>
+                </div>
+              </details>
+              <details>
+                <summary>How long do credits last?</summary>
+                <div class="wt-accordion__body">
+                  <p>
+                    Included credits last six months, so you can save toward a consultation. Credits you buy as a top-up last as long as your subscription is active. We use your oldest included
+                    credits first.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>How do I know what a build will cost?</summary>
+                <div class="wt-accordion__body">
+                  <p>Tell us what work you want to make easier. We’ll scope it with you and quote it in credits before any work starts.</p>
+                  <p><a class="wt-link" href="../#contact">Scope a build</a></p>
                 </div>
               </details>
             </div>
@@ -513,7 +521,7 @@
       /*
         Tabs: components.js (deferred) handles clicks, arrow keys and the sliding highlight.
         This script runs first. It hides the panels that aren't selected, opens the panel the address points to
-        (#credits, #credits-panel, #plans, #advisory, #beta), and keeps the address in step with the Plans/Credits tabs.
+        (#credits opens the Credits questions), and switches panels when the address changes.
         Without JavaScript the tabs stay hidden and every panel shows.
       */
       {
@@ -524,8 +532,6 @@
           const panel = target && target.closest('[role="tabpanel"]');
           return panel ? tabFor(panel) : null;
         };
-        const pricingTabs = [document.getElementById("tab-plans"), document.getElementById("tab-credits")];
-        let following = false;
 
         const initial = tabForTarget(decodeURIComponent(location.hash.slice(1)));
         if (initial) {
@@ -535,19 +541,11 @@
           const panel = document.getElementById(t.getAttribute("aria-controls"));
           if (panel) panel.hidden = t.getAttribute("aria-selected") !== "true";
         });
-
-        pricingTabs.forEach((t) => {
-          t.addEventListener("click", () => {
-            if (!following) history.replaceState(null, "", t.id === "tab-credits" ? "#credits" : "#plans");
-          });
-        });
         window.addEventListener("hashchange", () => {
           const id = decodeURIComponent(location.hash.slice(1));
-          const tab = id ? tabForTarget(id) : pricingTabs[0];
+          const tab = id ? tabForTarget(id) : null;
           if (!tab || tab.getAttribute("aria-selected") === "true") return;
-          following = true;
           tab.click();
-          following = false;
           const target = id && document.getElementById(id);
           if (target) {
             // A link jumps straight to its target, so the panel appears in place rather than sliding up.
