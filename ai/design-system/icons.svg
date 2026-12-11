@@ -19,4 +19,13 @@
   <symbol id="wt-mark-signature" viewBox="0 0 48 48">
     <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M17 24Q24 21.6 31 24Q31 35.6 24 41Q17 35.6 17 24Z" /><path d="M24 27.7V34.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M10 15Q17 12.6 24 15Q24 26.6 17 32Q10 26.6 10 15Z" /><path d="M17 18.7V25.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M24 15Q31 12.6 38 15Q38 26.6 31 32Q24 26.6 24 15Z" /><path d="M31 18.7V25.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M3 6Q10 3.6 17 6Q17 17.6 10 23Q3 17.6 3 6Z" /><path d="M10 9.7V16.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M17 6Q24 3.6 31 6Q31 17.6 24 23Q17 17.6 17 6Z" /><path d="M24 9.7V16.5" /><path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M31 6Q38 3.6 45 6Q45 17.6 38 23Q31 17.6 31 6Z" /><path d="M38 9.7V16.5" />
   </symbol>
+  <symbol id="wt-mark-pack-1" viewBox="0 0 48 48">
+    <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M9 21V27A15 6 0 0 0 39 27V21" /><ellipse style="fill: var(--wt-mark-fill, var(--wt-surface-2))" cx="24" cy="21" rx="15" ry="6" />
+  </symbol>
+  <symbol id="wt-mark-pack-2" viewBox="0 0 48 48">
+    <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M9 18V30A15 6 0 0 0 39 30V18" /><path d="M9 24A15 6 0 0 0 39 24" /><ellipse style="fill: var(--wt-mark-fill, var(--wt-surface-2))" cx="24" cy="18" rx="15" ry="6" />
+  </symbol>
+  <symbol id="wt-mark-pack-3" viewBox="0 0 48 48">
+    <path style="fill: var(--wt-mark-fill, var(--wt-surface-2))" d="M9 15V33A15 6 0 0 0 39 33V15" /><path d="M9 21A15 6 0 0 0 39 21" /><path d="M9 27A15 6 0 0 0 39 27" /><ellipse style="fill: var(--wt-mark-fill, var(--wt-surface-2))" cx="24" cy="15" rx="15" ry="6" />
+  </symbol>
 </svg>

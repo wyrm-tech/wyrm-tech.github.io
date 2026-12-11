@@ -21,7 +21,7 @@
     <link rel="preload" href="../../assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../design-system/tokens.css" />
     <link rel="stylesheet" href="../design-system/components.css" />
-    <link rel="stylesheet" href="styles.css?v=20261211-faq" />
+    <link rel="stylesheet" href="styles.css?v=20261211-packs" />
     <script src="../design-system/components.js" defer></script>
   </head>
   <body class="wt signup-page">
@@ -49,10 +49,14 @@
               We get you there with your company’s own marketplace of AI plugins, set up for you and ready to use within 30 days. Every plan also includes credits each month, which you spend on the help you
               choose: a consultation, answers in Slack, or plugins we build for you. New here? The Beta Program is the place to start.
             </p>
+            <div class="wt-segmented signup-tabs" role="tablist" aria-label="Plans or top-ups" data-wt-tabs>
+              <a class="wt-segmented__option" href="#plans" role="tab" id="tab-plans" aria-controls="plans" aria-selected="true">Plans</a>
+              <a class="wt-segmented__option" href="#top-ups" role="tab" id="tab-top-ups" aria-controls="top-ups-panel" aria-selected="false">Top-ups</a>
+            </div>
           </div>
 
           <!-- PLANS -->
-          <div id="plans">
+          <div class="wt-tabpanel" id="plans" role="tabpanel" aria-labelledby="tab-plans">
             <div class="wt-plan-grid">
               <article class="wt-plan" id="beta" aria-labelledby="beta-name">
                 <div class="wt-plan__top">
@@ -249,6 +253,101 @@
                 </table>
               </div>
             </section>
+          </div>
+
+          <!-- TOP-UPS -->
+          <div class="wt-tabpanel" id="top-ups-panel" role="tabpanel" aria-labelledby="tab-top-ups">
+            <div class="wt-plan-grid signup-pack-grid" id="top-ups">
+              <article class="wt-plan" aria-labelledby="pack-500-name">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-pack-1" /></svg>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="pack-500-name">500 credits</h2>
+                  <p class="wt-caption signup-plan-family">Top-up</p>
+                  <p class="wt-plan__tagline">A little extra help for a busy month.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price">$500</p>
+                  <p class="wt-plan__price-note">one payment, no subscription</p>
+                </div>
+                <div class="wt-plan__action">
+                  <p class="signup-pack-where">Buy it from your dashboard</p>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">Enough for:</p>
+                  <ul class="wt-checklist">
+                    <li>Five quick answers in Slack</li>
+                    <li>Or one worked answer and two quick ones</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="wt-plan" aria-labelledby="pack-1050-name">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-pack-2" /></svg>
+                  <span class="wt-badge">5% extra</span>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="pack-1050-name">1,050 credits</h2>
+                  <p class="wt-caption signup-plan-family">Top-up</p>
+                  <p class="wt-plan__tagline">For a job you’ve been meaning to hand off.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price">$1,000</p>
+                  <p class="wt-plan__price-note">one payment, no subscription</p>
+                </div>
+                <div class="wt-plan__action">
+                  <p class="signup-pack-where">Buy it from your dashboard</p>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">Enough for:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>50 extra credits</strong> included</li>
+                    <li>A tool connection or a plugin fix</li>
+                    <li>Or ten quick answers in Slack</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="wt-plan" aria-labelledby="pack-2750-name">
+                <div class="wt-plan__top">
+                  <svg class="wt-icon wt-plan__mark" aria-hidden="true"><use href="../design-system/icons.svg#wt-mark-pack-3" /></svg>
+                  <span class="wt-badge">10% extra</span>
+                </div>
+                <div class="wt-plan__header">
+                  <h2 class="wt-plan__name" id="pack-2750-name">2,750 credits</h2>
+                  <p class="wt-caption signup-plan-family">Top-up</p>
+                  <p class="wt-plan__tagline">For a bigger push, like a new workflow.</p>
+                </div>
+                <div class="wt-plan__price">
+                  <p class="wt-price">$2,500</p>
+                  <p class="wt-plan__price-note">one payment, no subscription</p>
+                </div>
+                <div class="wt-plan__action">
+                  <p class="signup-pack-where">Buy it from your dashboard</p>
+                </div>
+                <div>
+                  <p class="wt-plan__lead">Enough for:</p>
+                  <ul class="wt-checklist">
+                    <li><strong>250 extra credits</strong> included</li>
+                    <li>A consultation and a tool connection</li>
+                    <li>Or two plugin fixes, plus answers in Slack</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <div class="signup-plans-foot">
+              <div class="signup-notes">
+                <p class="wt-note">Top-ups are for teams on a plan. The credits go into your team’s shared balance alongside your monthly credits, and we use your included credits first.</p>
+                <p class="wt-note">Credits you buy as a top-up last as long as your subscription is active.</p>
+              </div>
+              <div class="signup-notes">
+                <p class="wt-note">Choose a pack in your dashboard and pay once with secure checkout powered by Stripe. The credits are ready to use straight away.</p>
+                <p class="wt-note"><a class="wt-link" href="#plans">Not on a plan yet? See plans</a></p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -521,7 +620,7 @@
       /*
         Tabs: components.js (deferred) handles clicks, arrow keys and the sliding highlight.
         This script runs first. It hides the panels that aren't selected, opens the panel the address points to
-        (#credits opens the Credits questions), and switches panels when the address changes.
+        (#plans, #top-ups, #credits for the Credits questions), and keeps the address in step with the Plans/Top-ups tabs.
         Without JavaScript the tabs stay hidden and every panel shows.
       */
       {
@@ -532,6 +631,8 @@
           const panel = target && target.closest('[role="tabpanel"]');
           return panel ? tabFor(panel) : null;
         };
+        const pricingTabs = [document.getElementById("tab-plans"), document.getElementById("tab-top-ups")];
+        let following = false;
 
         const initial = tabForTarget(decodeURIComponent(location.hash.slice(1)));
         if (initial) {
@@ -541,11 +642,18 @@
           const panel = document.getElementById(t.getAttribute("aria-controls"));
           if (panel) panel.hidden = t.getAttribute("aria-selected") !== "true";
         });
+        pricingTabs.forEach((t) => {
+          t.addEventListener("click", () => {
+            if (!following) history.replaceState(null, "", t.id === "tab-top-ups" ? "#top-ups" : "#plans");
+          });
+        });
         window.addEventListener("hashchange", () => {
           const id = decodeURIComponent(location.hash.slice(1));
-          const tab = id ? tabForTarget(id) : null;
+          const tab = id ? tabForTarget(id) : pricingTabs[0];
           if (!tab || tab.getAttribute("aria-selected") === "true") return;
+          following = true;
           tab.click();
+          following = false;
           const target = id && document.getElementById(id);
           if (target) {
             // A link jumps straight to its target, so the panel appears in place rather than sliding up.
