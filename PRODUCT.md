@@ -18,25 +18,25 @@ WyrmTech AI Concierge has a real team set AI up for a business and guide its peo
 
 ## Positioning
 
-People, not a self-serve tool: WyrmTech starts with the client's business, picks the work to hand to AI first together with them, and builds and maintains the plugins. Every plan pays in monthly credits, and the client chooses how to spend them: a consultation, answers in Slack, or plugins built for them. The client owns the plugins they build.
+People, not a self-serve tool: WyrmTech starts with the client's business, picks the work to hand to AI first together with them, and builds and maintains the plugins. Every plan pays in monthly credits, and the client chooses how to spend them: a consultation, guidance while they build, or plugins built for them. The client owns the plugins they build.
 
 ## Operating Context
 
 - Visitors find WyrmTech through the AI Concierge home page (`ai/`), compare plans on the sign-up page (`ai/sign-up/`), and pay through Stripe Checkout. They pick the number of people at checkout.
 - After purchase they land on `ai/order-confirmed/` or `ai/thank-you/`.
-- Clients get help in Slack, with answers within 24 hours, and in 60-minute consultations.
+- Clients get guidance while they build, asking in Slack with a response within 24 hours, and 60-minute consultations.
 - WyrmTech also has a pitch deck (`ai/pitch-deck/`) for presenting the offer.
 
 ## Capabilities and Constraints
 
 - **Plans:** prices are per person per month, and the rate falls as a team grows.
-  - **Beta Program:** for the first 30 clients only. From $100, with a 12-month minimum term and 100 credits a month. A working plugin by month six, or WyrmTech finishes it.
-  - **AI Advisory Essential:** from $250 billed yearly ($300 monthly). 300 credits.
-  - **AI Advisory Select:** from $833 billed yearly ($1,000 monthly). 1,000 credits.
-  - **AI Advisory Signature:** from $3,333 billed yearly ($4,000 monthly). 4,000 credits.
+  - **Beta Program:** for the first 30 clients only. From $100, month to month, with 200 credits a month. A working plugin within three months, or WyrmTech finishes it.
+  - **AI Advisory Essential:** from $250 billed yearly ($300 monthly). 600 credits.
+  - **AI Advisory Select:** from $833 billed yearly ($1,000 monthly). 2,000 credits.
+  - **AI Advisory Signature:** from $3,333 billed yearly ($4,000 monthly). 8,000 credits.
 - **Billing:** yearly billing costs 10 monthly payments, and credits still arrive every month.
 - **Guarantee:** if the marketplace isn't set up, with a matched plugin installed, within the first 30 days, the next month is free.
-- **Credits:** a consultation is 800 credits per person attending. Slack answers, connecting tools, fixing plugins and building new ones are all priced in credits.
+- **Credits:** a consultation is 1,600 credits per person attending. Guidance, connecting tools, fixing plugins and building new ones are all priced in credits.
 - **AI Implementation (confirmed 2026-12-04):** it is no longer sold as a separate service. Building plugins is part of AI Advisory, paid in credits. The join-the-team page and the pitch deck were updated to match on the same day.
 - **Stack:** the site is static HTML, CSS and small vanilla JS files, served from the repository root (it has a CNAME). There is no build step.
 

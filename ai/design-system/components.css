@@ -438,6 +438,7 @@ a.wt-lockup__product:hover { color: var(--wt-text); }
 .wt-plan__alt { color: var(--wt-text-2); font-size: var(--wt-text-xs); text-decoration: underline; text-underline-offset: 0.24em; }
 .wt-plan__alt:hover { color: var(--wt-text); }
 .wt-plan__lead { margin-bottom: var(--wt-space-3); font-size: var(--wt-text-sm); font-weight: var(--wt-weight-semibold); }
+.wt-plan__lead--follow { margin-top: var(--wt-space-5); }
 
 /* ---------- Checklist ---------- */
 .wt-checklist {
