@@ -30,7 +30,7 @@ People, not a self-serve tool: WyrmTech starts with the client's business, picks
 ## Capabilities and Constraints
 
 - **Plans:** prices are per person per month, and the rate falls as a team grows.
-  - **Beta Program:** limited to 50 seats total across all teams. From $100, month to month, with 200 credits a month. A working plugin within three months, or WyrmTech finishes it.
+  - **Beta Program:** limited to 50 seats total across all teams. Approve applications and secure seats before requesting payment. Seats released after early cancellation can be reused. Beta ends at contract completion. From $100, month to month, with 200 credits a month. A working plugin within three months, or WyrmTech finishes it.
   - **AI Advisory Essential:** from $250 billed yearly ($300 monthly). 600 credits.
   - **AI Advisory Select:** from $833 billed yearly ($1,000 monthly). 2,000 credits.
   - **AI Advisory Signature:** from $3,333 billed yearly ($4,000 monthly). 8,000 credits.
