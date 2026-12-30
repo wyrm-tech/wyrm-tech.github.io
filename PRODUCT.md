@@ -22,7 +22,7 @@ People, not a self-serve tool: WyrmTech starts with the client's business, picks
 
 ## Operating Context
 
-- Visitors find WyrmTech through the AI Concierge home page (`ai/`), compare plans on the sign-up page (`ai/sign-up/`), and pay through Stripe Checkout. They pick the number of people at checkout.
+- Visitors find WyrmTech through the AI Concierge home page (`ai/`), compare plans on the sign-up page (`ai/sign-up/`), and inquire about Beta. Inquiries never reserve seats or authorize payment. Essential, Select and Signature are Coming Soon with public checkout disabled.
 - After purchase they land on `ai/order-confirmed/` or `ai/thank-you/`.
 - Clients get guidance while they build, asking in Slack with a response within 24 hours, and 60-minute consultations.
 - WyrmTech also has a pitch deck (`ai/pitch-deck/`) for presenting the offer.
@@ -30,7 +30,7 @@ People, not a self-serve tool: WyrmTech starts with the client's business, picks
 ## Capabilities and Constraints
 
 - **Plans:** prices are per person per month, and the rate falls as a team grows.
-  - **Beta Program:** for the first 30 clients only. From $100, month to month, with 200 credits a month. A working plugin within three months, or WyrmTech finishes it.
+  - **Beta Program:** limited to 50 seats total across all teams. Approval reserves seats for 24 hours or until enrollment closes, whichever comes first. Activate only after successful payment. Eligible Beta customers can privately upgrade immediately after confirming and paying a prorated amount. Reuse released seats only within the enrollment window from January 15, 2027 at 9 a.m. Eastern to April 15, 2027 at 9 a.m. Eastern. Closing enrollment prevents all new seats and leaves existing contracts in effect until they end. Continuing after six months requires an explicit regular plan choice. From $100, month to month for up to six months, with 200 credits a month. A working plugin within three months, or WyrmTech finishes it.
   - **AI Advisory Essential:** from $250 billed yearly ($300 monthly). 600 credits.
   - **AI Advisory Select:** from $833 billed yearly ($1,000 monthly). 2,000 credits.
   - **AI Advisory Signature:** from $3,333 billed yearly ($4,000 monthly). 8,000 credits.
