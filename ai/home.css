@@ -319,6 +319,7 @@
   justify-self: stretch;
 }
 .home-form__wide { grid-column: 1 / -1; }
+.home-form__wide[hidden] { display: none; }
 .home-form__status {
   justify-self: stretch;
   padding: var(--wt-space-3) var(--wt-space-4);
