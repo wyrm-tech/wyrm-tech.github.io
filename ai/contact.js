@@ -13,9 +13,13 @@
   const interest = document.getElementById('inquiry-interest');
   const seatsField = document.getElementById('inquiry-seats-field');
   const seats = document.getElementById('inquiry-seats');
+  const teamField = document.getElementById('inquiry-team-size-field');
+  const teamSize = document.getElementById('inquiry-team-size');
   function updateBetaSeats() {
     const isBeta = interest.value === 'Beta seat request';
     seatsField.hidden = !isBeta;
+    teamField.hidden = isBeta;
+    teamSize.disabled = isBeta;
     seats.disabled = !isBeta;
     seats.required = isBeta;
     if (!isBeta) seats.value = '';
