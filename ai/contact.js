@@ -10,6 +10,19 @@
     document.getElementById('inquiry-next').value = new URL('thank-you/', window.location.href).href;
   }
 
+  const interest = document.getElementById('inquiry-interest');
+  const seatsField = document.getElementById('inquiry-seats-field');
+  const seats = document.getElementById('inquiry-seats');
+  function updateBetaSeats() {
+    const isBeta = interest.value === 'Beta seat request';
+    seatsField.hidden = !isBeta;
+    seats.disabled = !isBeta;
+    seats.required = isBeta;
+    if (!isBeta) seats.value = '';
+  }
+  interest.addEventListener('change', updateBetaSeats);
+  updateBetaSeats();
+
   button.disabled = !isConfigured;
 
   if (!isConfigured) {

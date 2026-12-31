@@ -805,6 +805,19 @@
               <div class="wt-field"><label class="wt-label" for="inquiry-name">Your name</label><input class="wt-input" id="inquiry-name" name="name" autocomplete="name" maxlength="120" required /></div>
               <div class="wt-field"><label class="wt-label" for="inquiry-email">Email address</label><input class="wt-input" id="inquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required /></div>
               <div class="wt-field home-form__wide">
+                <label class="wt-label" for="inquiry-interest">What are you interested in?</label>
+                <select class="wt-input" id="inquiry-interest" name="interest" required>
+                  <option value="">Please choose</option>
+                  <option value="AI Concierge information">AI Concierge information</option>
+                  <option value="Beta seat request">Beta seat request</option>
+                </select>
+              </div>
+              <div class="wt-field home-form__wide" id="inquiry-seats-field" hidden>
+                <label class="wt-label" for="inquiry-seats">How many Beta seats would you like to reserve?</label>
+                <input class="wt-input" id="inquiry-seats" name="beta_seats_requested" type="number" min="1" max="50" step="1" inputmode="numeric" disabled />
+                <p class="wt-caption">We’ll contact you about your request. Submitting this form does not guarantee seats.</p>
+              </div>
+              <div class="wt-field home-form__wide">
                 <label class="wt-label" for="inquiry-team-size">How many people on your team are interested in doing more with AI?</label>
                 <select class="wt-input" id="inquiry-team-size" name="team_size">
                   <option value="1">1</option>
